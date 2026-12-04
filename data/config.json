@@ -1,11 +1,11 @@
 {
   "site": {
     "name": "Nordic Operations",
-    "tagline": "Digitale løsninger der skaber værdi",
-    "description": "Vi udvikler hjemmesider, apps og digitale værktøjer, som gør hverdagen enklere for lager, logistik, produktion, foreninger og SMV'er.",
-    "url": "https://johnfinmann-ctrl.github.io/nordic-operations/",
+    "tagline": "Vi udvikler. Du ejer.",
+    "description": "Professionelle hjemmesider, intelligente web-apps og digitale løsninger til virksomheder, golfklubber og foreninger.",
+    "url": "https://johnfinmann-ctrl.github.io/Nordic-OP/",
     "language": "da",
-    "themeColor": "#030712",
+    "themeColor": "#07111f",
     "organizationId": "nordic-operations"
   },
   "branding": {
@@ -14,14 +14,14 @@
     "logoImage": "assets/img/logo.svg",
     "favicon": "assets/icons/favicon.svg",
     "colors": {
-      "bg": "#030712",
-      "bgElevated": "#0b1220",
-      "bgCard": "#0f172a",
-      "border": "#1e293b",
+      "bg": "#07111f",
+      "bgElevated": "#0c1a2e",
+      "bgCard": "#0e2038",
+      "border": "#1f3550",
       "text": "#e5e7eb",
       "textMuted": "#94a3b8",
-      "accent": "#3b82f6",
-      "accentSoft": "#1d4ed8",
+      "accent": "#c9a84c",
+      "accentSoft": "#11505e",
       "success": "#22c55e",
       "warning": "#f59e0b"
     },
@@ -61,12 +61,7 @@
       },
       {
         "label": "Produkter",
-        "href": "pages/produkter.html",
-        "children": []
-      },
-      {
-        "label": "Projekter",
-        "href": "pages/projekter.html"
+        "href": "pages/produkter.html"
       },
       {
         "label": "Brancheløsninger",
@@ -92,7 +87,21 @@
       },
       {
         "label": "Cases",
-        "href": "pages/cases.html"
+        "href": "pages/projekter.html",
+        "children": [
+          {
+            "label": "Referenceprojekter",
+            "href": "pages/projekter.html"
+          },
+          {
+            "label": "Kundecases",
+            "href": "pages/cases.html"
+          }
+        ]
+      },
+      {
+        "label": "Dit ejerskab",
+        "href": "pages/dit-ejerskab.html"
       },
       {
         "label": "Drift & Sikkerhed",
@@ -101,12 +110,13 @@
       {
         "label": "Om os",
         "href": "pages/om-os.html"
+      },
+      {
+        "label": "Kontakt",
+        "href": "pages/kontakt.html"
       }
     ],
-    "cta": {
-      "label": "Book en samtale",
-      "href": "pages/kontakt.html"
-    }
+    "cta": null
   },
   "footer": {
     "description": "Vi udvikler apps, hjemmesider og AI-drevne løsninger, der optimerer den europæiske B2B- og foreningsdrift.",
@@ -257,8 +267,8 @@
     "kenBurns": true,
     "slides": [
       {
-        "heading": "Digitalisering.",
-        "subheading": "Med praktisk erfaring.",
+        "heading": "Vi udvikler.",
+        "subheading": "Du ejer.",
         "theme": "warehouse",
         "photo": "assets/img/story/lager.webp",
         "cta": {
@@ -268,7 +278,7 @@
       },
       {
         "heading": "Din hjemmeside.",
-        "subheading": "Din app. Dit ejerskab.",
+        "subheading": "Din app. Én løsning.",
         "theme": "technology",
         "photo": "assets/img/story/teknologi.webp",
         "cta": {
@@ -316,7 +326,7 @@
   "homeIntro": {
     "eyebrow": "Nordic Operations",
     "heading": "Vi viser, hvad vi kan udvikle.",
-    "text": "Hjemmesider, apps og digitale værktøjer til virksomheder og foreninger, bygget på mange års praktisk erfaring fra lager, logistik, drift og ledelse."
+    "text": "Professionelle hjemmesider, intelligente web-apps og digitale løsninger til virksomheder, golfklubber og foreninger."
   },
   "deviceShowcase": {
     "eyebrow": "Én løsning",

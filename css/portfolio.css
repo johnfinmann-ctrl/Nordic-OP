@@ -117,3 +117,10 @@
   .np-cards--home .np-card { flex:0 0 82%; scroll-snap-align:start; }
   .np-cards--home .np-card-media { aspect-ratio: 16/7; }
 }
+
+.np-chip--concept { color:#cbd5e1; border-color:rgba(203,213,225,.4); background:rgba(203,213,225,.08); }
+.section-warm .np-chip--customer { color:#0c4a5a; border-color:#0c4a5a; background:rgba(12,74,90,.08); }
+.section-warm .np-chip--pilot { color:#0c4a5a; border-color:#0c4a5a; background:rgba(12,74,90,.08); }
+.section-warm .np-chip--demo { color:#5b3fa8; border-color:#5b3fa8; background:rgba(91,63,168,.08); }
+.section-warm .np-chip--concept { color:#475569; border-color:#475569; background:rgba(71,85,105,.08); }
+.section-warm .np-headrow h2 { color:#0c1a2e; }

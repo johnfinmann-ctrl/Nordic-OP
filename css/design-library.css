@@ -56,11 +56,11 @@
   .dl-photo.dl-kenburns img { animation: none; }
 }
 
-.dl-theme-warehouse    .dl-photo-fallback { background: linear-gradient(135deg,#0b1220 0%,#1e293b 45%,#334155 100%); }
-.dl-theme-logistics    .dl-photo-fallback { background: linear-gradient(135deg,#0b1220 0%,#1d4ed8 60%,#3b82f6 100%); }
+.dl-theme-warehouse    .dl-photo-fallback { background: linear-gradient(135deg,#0c1a2e 0%,#1e293b 45%,#334155 100%); }
+.dl-theme-logistics    .dl-photo-fallback { background: linear-gradient(135deg,#0c1a2e 0%,#11505e 60%,#c9a84c 100%); }
 .dl-theme-business     .dl-photo-fallback { background: linear-gradient(135deg,#0f172a 0%,#1e293b 50%,#475569 100%); }
-.dl-theme-technology   .dl-photo-fallback { background: linear-gradient(135deg,#030712 0%,#1d4ed8 55%,#22c55e 130%); }
-.dl-theme-association  .dl-photo-fallback { background: linear-gradient(135deg,#0b1220 0%,#334155 45%,#1d4ed8 100%); }
+.dl-theme-technology   .dl-photo-fallback { background: linear-gradient(135deg,#07111f 0%,#11505e 55%,#22c55e 130%); }
+.dl-theme-association  .dl-photo-fallback { background: linear-gradient(135deg,#0c1a2e 0%,#334155 45%,#11505e 100%); }
 .dl-photo-fallback::after {
   content: '';
   position: absolute; inset: 0;
@@ -301,3 +301,6 @@
   .dl-oa-grid { grid-template-columns: repeat(2, 1fr); }
   .dl-oa-btn { min-height: 92px; }
 }
+
+/* V5.0: kontrolpanel må ikke overlappe CTA på mobil */
+@media (max-width: 700px) { .dl-ch-slides { padding-bottom: 4.5rem; } }

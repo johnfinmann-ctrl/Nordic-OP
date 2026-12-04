@@ -12,6 +12,10 @@
     "demo": {
       "label": "Demonstration",
       "note": "Bygget for at vise, hvad løsningen kan. Ikke en kundeleverance."
+    },
+    "concept": {
+      "label": "Koncept",
+      "note": "Idé eller skitse under udvikling. Ikke en færdig løsning."
     }
   },
   "intro": {
@@ -252,7 +256,7 @@
         "QR-kobling mellem kunde og reol",
         "Skadesregistrering med foto og underskrift",
         "Fungerer også uden forbindelse på lageret",
-        "Adminpanel bag PIN-kode"
+        "Adminpanel med PIN-kode (enkel afskærmning, ikke sikker login)"
       ],
       "statusText": "Pilotprojekt (pilotklar). Ikke en færdig standardløsning.",
       "demo": {
@@ -268,6 +272,177 @@
       "visibility": "hold",
       "holdReason": "Ingen oplysninger om DriverTalk findes i materialet (ingen beskrivelse, adresse, status eller skærmbilleder). Mangler alt.",
       "status": "demo",
+      "statusChecked": "2026-12-04",
+      "approval": {
+        "confirmed": false
+      },
+      "summary": "",
+      "screenshots": {}
+    },
+    {
+      "visibility": "public",
+      "statusChecked": "2026-12-04",
+      "approval": {
+        "confirmed": false,
+        "basis": "Ikke markeret som godkendt kundeleverance."
+      },
+      "demo": {
+        "available": true,
+        "label": "Book en demonstration"
+      },
+      "screenshots": {},
+      "features": [
+        "Kalender over arrangementer",
+        "Booking af firmaarrangementer",
+        "Sponsorside",
+        "GolfBox-integration",
+        "Installerbar som app (PWA)"
+      ],
+      "id": "lyg-erhvervsklub",
+      "name": "Lyngbygaard Erhvervsklub",
+      "headline": "Firmaarrangementer og tilmelding samlet i én app",
+      "category": "Golfklub · erhvervsklub",
+      "tone": "navy",
+      "status": "pilot",
+      "summary": "Kalender, booking af firmaarrangementer og sponsorside i en installerbar app.",
+      "challenge": "En erhvervsklub skal præsentere arrangementer, tage imod tilmeldinger og synliggøre sponsorer uden manuelt papirarbejde.",
+      "built": "En installerbar app med kalender, booking af firmaarrangementer, sponsorside og GolfBox-integration.",
+      "statusText": "Pilotprojekt under videreudvikling. Ikke markeret som godkendt kundeleverance."
+    },
+    {
+      "visibility": "public",
+      "statusChecked": "2026-12-04",
+      "approval": {
+        "confirmed": false,
+        "basis": "Ikke markeret som godkendt kundeleverance."
+      },
+      "demo": {
+        "available": true,
+        "label": "Book en demonstration"
+      },
+      "screenshots": {},
+      "features": [
+        "Historiesider",
+        "Fotoalbum pr. år med lightbox",
+        "Datadrevet bestyrelsessektion"
+      ],
+      "id": "ebeltoft-marineforening",
+      "name": "Ebeltoft Marineforening",
+      "headline": "En forenings historie og hverdag på én hjemmeside",
+      "category": "Forening · hjemmeside",
+      "tone": "navy",
+      "status": "demo",
+      "summary": "Landingpage-demo med foreningens historie, album og bestyrelse.",
+      "challenge": "En forening med lang historie har brug for en hjemmeside, der viser både fortid og aktuelt liv.",
+      "built": "En hjemmeside med historiesider, årsbaserede fotoalbum og datadrevet bestyrelsesvisning.",
+      "statusText": "Demonstration bygget med indhold fra foreningens egen hjemmeside. Ikke en godkendt kundeleverance."
+    },
+    {
+      "visibility": "public",
+      "statusChecked": "2026-12-04",
+      "approval": {
+        "confirmed": false,
+        "basis": "Ikke markeret som godkendt kundeleverance."
+      },
+      "demo": {
+        "available": true,
+        "label": "Book en demonstration"
+      },
+      "screenshots": {},
+      "features": [
+        "Aktivitetsoversigt",
+        "Enkel tilmelding",
+        "Installerbar som app (PWA)"
+      ],
+      "id": "djurslands-veteraner",
+      "name": "Djurslands Veteraner",
+      "headline": "Aktiviteter og tilmelding for en veteranforening",
+      "category": "Forening · aktivitetsplatform",
+      "tone": "green",
+      "status": "pilot",
+      "summary": "Informations- og aktivitetsplatform med tilmelding til arrangementer.",
+      "challenge": "En frivillig forening skal samle information og aktiviteter, uden at administrationen bliver en byrde.",
+      "built": "En platform med aktivitetsoversigt og enkel tilmelding, designet til at foreningen selv kan eje og drive løsningen.",
+      "statusText": "Pilotprojekt under udvikling. Nyt design afventer godkendelse."
+    },
+    {
+      "visibility": "public",
+      "statusChecked": "2026-12-04",
+      "approval": {
+        "confirmed": false,
+        "basis": "Ikke markeret som godkendt kundeleverance."
+      },
+      "demo": {
+        "available": true,
+        "label": "Book en demonstration"
+      },
+      "screenshots": {},
+      "features": [
+        "Hurtig registrering",
+        "Kategori og prioritet",
+        "Flersproget demoversion",
+        "Installerbar som app (PWA)"
+      ],
+      "id": "safetyscan",
+      "name": "SafetyScan",
+      "headline": "Sikkerhedsobservationer indberettet på få sekunder",
+      "category": "Sikkerhed · rapportering",
+      "tone": "petrol",
+      "status": "demo",
+      "summary": "App til indberetning af sikkerhedsobservationer – også i flersproget demoversion.",
+      "challenge": "Sikkerhedsobservationer går tabt, når indberetning er besværlig eller foregår på papir.",
+      "built": "En app til hurtig registrering af observationer med kategori, prioritet og opfølgning. Mennesker beslutter altid; forslag er kun forslag.",
+      "statusText": "Demonstration, herunder en flersproget demoversion. Ikke en godkendt kundeleverance."
+    },
+    {
+      "id": "djursland-matcher",
+      "name": "Djursland Matcher",
+      "category": "",
+      "visibility": "hold",
+      "holdReason": "Ingen oplysninger i materialet.",
+      "status": "concept",
+      "statusChecked": "2026-12-04",
+      "approval": {
+        "confirmed": false
+      },
+      "summary": "",
+      "screenshots": {}
+    },
+    {
+      "id": "company-day",
+      "name": "Company Day",
+      "category": "",
+      "visibility": "hold",
+      "holdReason": "Ingen oplysninger i materialet.",
+      "status": "concept",
+      "statusChecked": "2026-12-04",
+      "approval": {
+        "confirmed": false
+      },
+      "summary": "",
+      "screenshots": {}
+    },
+    {
+      "id": "golfstart-ebeltoft",
+      "name": "GolfStart Ebeltoft",
+      "category": "",
+      "visibility": "hold",
+      "holdReason": "Uklart om projektet findes ud over GolfStart – begyndergolf. Ingen oplysninger.",
+      "status": "concept",
+      "statusChecked": "2026-12-04",
+      "approval": {
+        "confirmed": false
+      },
+      "summary": "",
+      "screenshots": {}
+    },
+    {
+      "id": "tange-so-golf",
+      "name": "Tange Sø Golf",
+      "category": "",
+      "visibility": "hold",
+      "holdReason": "Behandlet sammen med Morten Paulsen – Tange Sø Golf. Ingen selvstændige oplysninger.",
+      "status": "concept",
       "statusChecked": "2026-12-04",
       "approval": {
         "confirmed": false

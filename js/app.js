@@ -5,7 +5,7 @@
    Forventer <html data-root="./"> på forsiden og <html data-root="../">
    på sider i /pages/ og /admin/, så alle data- og asset-stier virker
    uanset om platformen ligger i domænets rod eller i en undermappe
-   (fx GitHub Pages-projektsider: /nordic-operations/).
+   (fx GitHub Pages-projektsider: /Nordic-OP/).
    ========================================================================== */
 
 window.NordicPlatform = (function () {
@@ -114,8 +114,15 @@ window.NordicPlatform = (function () {
     if (!('serviceWorker' in navigator)) return;
     // Kun forsøg registrering hvis en service-worker.js rent faktisk findes ved ROOT.
     // Eksplicit scope sikrer korrekt opførsel både i domænets rod og under en
-    // undermappe (fx GitHub Pages-projektsider: /nordic-operations/).
-    navigator.serviceWorker.register(ROOT + 'service-worker.js', { scope: ROOT }).catch(() => {
+    // undermappe (fx GitHub Pages-projektsider: /Nordic-OP/).
+    // Hvis en ny service worker overtager, genindlæses siden én gang, så ingen
+    // fastholdes i en gammel version (sessionStorage forhindrer loop).
+    var hadController = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener('controllerchange', function () {
+      try { if (!hadController || sessionStorage.getItem('nop-sw-reloaded')) return; sessionStorage.setItem('nop-sw-reloaded', '1'); } catch (e) { return; }
+      location.reload();
+    });
+    navigator.serviceWorker.register(ROOT + 'service-worker.js', { scope: ROOT }).then(function (reg) { reg.update(); }).catch(() => {
       // Stille fejl — fx hvis siden køres uden for GitHub Pages/HTTPS-kontekst.
     });
   }

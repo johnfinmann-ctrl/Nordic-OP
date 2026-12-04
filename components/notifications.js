@@ -27,7 +27,7 @@ window.NordicNotify = (function () {
   const COLORS = {
     success: 'var(--success, #22c55e)',
     error: 'var(--warning, #f59e0b)',
-    info: 'var(--accent, #3b82f6)'
+    info: 'var(--accent, #c9a84c)'
   };
 
   /** type: 'success' | 'error' | 'info' */

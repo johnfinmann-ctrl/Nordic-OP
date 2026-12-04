@@ -1,151 +1,111 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/</loc>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/hjemmeside.html</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/losninger.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/medlemsloesning.html</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/hjemmeside.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/scanapps.html</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/medlemsloesning.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/businesscase.html</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/scanapps.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/ai-agent.html</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/businesscase.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/produkter.html</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/ai-agent.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/brancheloesninger.html</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/produkter.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/cases.html</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/brancheloesninger.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/drift-sikkerhed.html</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/cases.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/om-os.html</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/projekter.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/kontakt.html</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/dit-ejerskab.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/produkt.html?id=corporate-screening</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/drift-sikkerhed.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/produkt.html?id=safetyscan</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/om-os.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/produkt.html?id=freshscan</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/kontakt.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/produkt.html?id=layoutscan</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/produkt.html?id=reolscan</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/produkt.html?id=inventoryscan</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/produkt.html?id=cleantask</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/produkt.html?id=notescan</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/produkt.html?id=surveyscan</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/produkt.html?id=quick-roi</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/produkt.html?id=business-case-engine</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/produkt.html?id=leadradar</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/produkt.html?id=smartpack-ai</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/produkt.html?id=politik-app</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/produkt.html?id=golf-apps</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/produkt.html?id=foreningsloesninger</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/projekter.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/projekt.html?id=kystforeningen-djursland</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/projekt.html?id=kystforeningen-djursland</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/projekt.html?id=hasnaes-vejlaug</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/projekt.html?id=hasnaes-vejlaug</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/projekt.html?id=besog-hasnaes</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/projekt.html?id=besog-hasnaes</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/projekt.html?id=golfstart-begyndergolf</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/projekt.html?id=golfstart-begyndergolf</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/projekt.html?id=peter-kroyer</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/projekt.html?id=peter-kroyer</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/projekt.html?id=morten-paulsen-tange-so-golf</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/projekt.html?id=morten-paulsen-tange-so-golf</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/projekt.html?id=retailpackpro</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/projekt.html?id=retailpackpro</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/nordic-operations/pages/projekt.html?id=reolscan</loc>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/projekt.html?id=reolscan</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/projekt.html?id=lyg-erhvervsklub</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/projekt.html?id=ebeltoft-marineforening</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/projekt.html?id=djurslands-veteraner</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/projekt.html?id=safetyscan</loc>
     <priority>0.6</priority>
   </url>
 </urlset>

@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
-Disallow: /admin/
+Disallow: /Nordic-OP/admin/
+Disallow: /Nordic-OP/pages/designbibliotek.html
 
-Sitemap: https://johnfinmann-ctrl.github.io/nordic-operations/sitemap.xml
+Sitemap: https://johnfinmann-ctrl.github.io/Nordic-OP/sitemap.xml

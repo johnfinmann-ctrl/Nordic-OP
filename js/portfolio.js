@@ -10,7 +10,7 @@
 window.NordicPortfolio = (function () {
   const esc = (s) => window.NordicPlatform.escapeHTML(s);
   const WAVE = '<svg class="np-wave" viewBox="0 0 600 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14 C 50 0, 100 28, 150 14 S 250 0, 300 14 S 400 28, 450 14 S 550 0, 600 14" fill="none" stroke="currentColor" stroke-width="1"/></svg>';
-  const TONES = { navy: ['#0c2038', '#143a63', '#1d5a8f'], green: ['#0b2b22', '#12463a', '#1b6b57'], petrol: ['#0b2d36', '#11505e', '#1a7a8c'] };
+  const TONES = { navy: ['#0c2038', '#15304d', '#21495f'], green: ['#0b2b22', '#12463a', '#1b6b57'], petrol: ['#0b2d36', '#11505e', '#1a7a8c'] };
 
   let dataPromise = null;
   function load(root) {
@@ -100,7 +100,7 @@ window.NordicPortfolio = (function () {
     const mount = document.getElementById(mountId); if (!mount) return;
     return load(root).then((data) => {
       const pub = (data.projects || []).filter(isPublic);
-      const legend = Object.keys(data.statusTypes || {}).map((k) => '<div><strong>' + esc(data.statusTypes[k].label) + '</strong>' + esc(data.statusTypes[k].note) + '</div>').join('');
+      const legend = Object.keys(data.statusTypes || {}).filter((k) => pub.some((p) => p.status === k)).map((k) => '<div><strong>' + esc(data.statusTypes[k].label) + '</strong>' + esc(data.statusTypes[k].note) + '</div>').join('');
       const heads = { customer: 'Kundeløsninger i drift', pilot: 'Pilotprojekter under afprøvning', demo: 'Demonstrationer af, hvad vi kan bygge' };
       const groups = ['customer', 'pilot', 'demo'].map((k) => {
         const items = pub.filter((p) => p.status === k); if (!items.length) return '';
@@ -131,6 +131,7 @@ window.NordicPortfolio = (function () {
         return;
       }
       document.title = p.name + ' | Projekter | Nordic Operations';
+      let cn=document.querySelector('link[rel="canonical"]'); if(cn) cn.setAttribute('href', cn.getAttribute('href') + '?id=' + encodeURIComponent(p.id));
       const md = document.querySelector('meta[name="description"]'); if (md) md.setAttribute('content', p.name + ': ' + p.summary);
       const ext = safeExternal(p.url); const st = statusInfo(data, p);
       const visual = hasShot(p) ? devices(p, root) + '<div class="np-caption">' + esc(p.screenshotNote || '') + '</div>' : '<div class="np-row-media np-geo-big">' + geo(p) + demoBadge(p) + '</div>';

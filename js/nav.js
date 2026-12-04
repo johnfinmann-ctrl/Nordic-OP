@@ -39,13 +39,20 @@ window.NordicNav = (function () {
         '</button>' +
         '<ul class="nav-links" id="nav-links">' +
           items +
-          '<li><a class="btn btn-primary" href="' + root + esc(config.nav.cta.href) + '">' + esc(config.nav.cta.label) + '</a></li>' +
+          (config.nav.cta ? '<li><a class="btn btn-primary" href="' + root + esc(config.nav.cta.href) + '">' + esc(config.nav.cta.label) + '</a></li>' : '') +
         '</ul>' +
       '</div>';
 
     const toggle = document.getElementById('nav-toggle');
     const links = document.getElementById('nav-links');
     if (toggle && links) {
+      links.addEventListener('click', (e) => {
+        if (e.target.closest && e.target.closest('a') && links.classList.contains('is-open')) {
+          const a = e.target.closest('a');
+          if (a.nextElementSibling && a.nextElementSibling.classList.contains('nav-dropdown')) return;
+          links.classList.remove('is-open'); toggle.setAttribute('aria-expanded', 'false');
+        }
+      });
       toggle.addEventListener('click', () => {
         const isOpen = links.classList.toggle('is-open');
         toggle.setAttribute('aria-expanded', String(isOpen));
