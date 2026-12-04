@@ -80,13 +80,12 @@
       document.getElementById('contact-person').innerHTML =
         '<h3>' + esc(c.personName) + '</h3>' +
         '<p class="muted">' + esc(c.personTitle) + ' · ' + esc(c.company) + '</p>' +
-        '<p>📱 <a href="tel:' + esc(c.phone.replace(/\s/g, '')) + '">' + esc(c.phone) + '</a></p>' +
         '<p>✉️ <a href="mailto:' + esc(c.email) + '">' + esc(c.email) + '</a></p>';
     });
 
     document.getElementById('contact-form').addEventListener('submit', function (e) {
       e.preventDefault();
-      alert('Tak! Formularen er endnu ikke koblet til et backend-endpoint — kontakt os venligst direkte via telefon eller e-mail indtil videre.');
+      alert('Tak! Formularen er endnu ikke koblet til et backend-endpoint — skriv venligst direkte til os på e-mail.');
     });
   </script>
   <script src="../components/nordic-ai.js"></script>

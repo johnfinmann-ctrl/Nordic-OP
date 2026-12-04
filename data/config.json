@@ -187,7 +187,6 @@
     "personName": "John Finmann",
     "personTitle": "Grundlægger & Direktør",
     "company": "Nordic Operations",
-    "phone": "+45 00 00 00 00",
     "email": "hej@nordicoperations.dk",
     "linkedin": "#"
   },
@@ -313,8 +312,9 @@
     "heading": "Vi bygger løsninger, vi selv ville have ønsket fandtes.",
     "body": "Nordic Operations er skabt på baggrund af mange års erfaring fra lager, logistik, produktion, arbejdsmiljø og ledelse. Vi ved, hvor meget tid der går tabt på manuelle processer, regneark og systemer, der ikke arbejder sammen. Derfor udvikler vi enkle digitale løsninger, som medarbejdere faktisk har lyst til at bruge. Vi tror på, at god digitalisering skal gøre arbejdet lettere – ikke mere kompliceret.",
     "theme": "business",
-    "photo": "assets/img/story/virksomhed.webp",
-    "brandLabel": "Nordic Operations"
+    "photo": "assets/img/showcase/kystforeningen-pc.webp",
+    "brandLabel": "Nordic Operations",
+    "photoAlt": "Kystforeningen Djurslands hjemmeside – en løsning udviklet af Nordic Operations"
   },
   "campaignPopup": {
     "enabled": false,
@@ -415,5 +415,70 @@
       "accent": "som er til at forstå.",
       "max": 3
     }
+  },
+  "kenBurnsHero": {
+    "eyebrow": "Nordic Operations",
+    "intervalMs": 4000,
+    "caption": "Autentiske skærmbilleder af kystforeningendjursland.dk, optaget 3. december 2026.",
+    "slides": [
+      {
+        "image": "assets/img/showcase/kystforeningen-pc.webp",
+        "alt": "Kystforeningen Djurslands hjemmeside på computer",
+        "heading": "Vi udvikler. Du ejer.",
+        "sub": "Professionelle hjemmesider og web-apps til virksomheder, golfklubber og foreninger.",
+        "cta": {
+          "label": "Se vores løsninger",
+          "href": "pages/produkter.html"
+        }
+      },
+      {
+        "image": "assets/img/showcase/kystforeningen-pc-top.webp",
+        "alt": "Forsiden af Kystforeningen Djurslands hjemmeside",
+        "heading": "Din hjemmeside.",
+        "sub": "Bygget til at blive fundet – og nem at holde opdateret selv.",
+        "cta": {
+          "label": "Se hjemmesider",
+          "href": "pages/hjemmeside.html"
+        },
+        "h": 520
+      },
+      {
+        "image": "assets/img/showcase/kystforeningen-mobil.webp",
+        "alt": "Kystforeningen Djurslands hjemmeside på mobil",
+        "heading": "Din app.",
+        "sub": "Samme indhold på mobilen – installerbar som app.",
+        "cta": {
+          "label": "Se apps og PWA",
+          "href": "pages/scanapps.html"
+        },
+        "fit": "contain",
+        "w": 351,
+        "h": 712
+      },
+      {
+        "image": "assets/img/showcase/kystforeningen-ipad.webp",
+        "alt": "Kystforeningen Djurslands hjemmeside på iPad",
+        "heading": "Én løsning.",
+        "sub": "Computer, tablet og mobil viser det samme – med samme administration.",
+        "cta": {
+          "label": "Se mulighederne",
+          "href": "pages/losninger.html"
+        },
+        "fit": "contain",
+        "w": 541,
+        "h": 735
+      },
+      {
+        "image": "assets/img/showcase/kystforeningen-pc-bund.webp",
+        "alt": "Indhold fra Kystforeningen Djurslands hjemmeside",
+        "heading": "Fra idé til digital virkelighed.",
+        "sub": "Se, hvad vi har bygget, og hvilken status hvert projekt har.",
+        "cta": {
+          "label": "Se projekterne",
+          "href": "pages/projekter.html"
+        },
+        "h": 340
+      }
+    ]
   }
 }

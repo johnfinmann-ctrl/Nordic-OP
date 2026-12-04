@@ -142,3 +142,9 @@ html.nai-on .site-footer { padding-bottom: calc(var(--space-3, 1.5rem) + var(--n
 @media (forced-colors: active) {
   .nai-launcher, .nai-panel, .nai-card { border: 1px solid CanvasText; }
 }
+
+/* V5.1: diskret på mobil – kun kugle, så den ikke dækker indhold */
+@media (max-width: 700px) {
+  .nai-launcher:not([aria-expanded="true"]) .nai-launcher-text { display: none; }
+  .nai-launcher { padding: 6px; min-width: 52px; justify-content: center; }
+}

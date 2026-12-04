@@ -10,7 +10,7 @@
    ========================================================================== */
 
 const CACHE_PREFIX = 'nordic-ops-';
-const CACHE_VERSION = CACHE_PREFIX + 'v5-0-master';
+const CACHE_VERSION = CACHE_PREFIX + 'v5-1-final-master';
 
 const SHELL_FILES = [
   './',
@@ -23,6 +23,10 @@ const SHELL_FILES = [
   './css/premium-focus.css',
   './js/premium-focus.js',
   './js/portfolio.js',
+  './js/ken-burns-hero.js',
+  './css/ken-burns-hero.css',
+  './assets/img/showcase/kystforeningen-pc-top.webp',
+  './assets/img/showcase/kystforeningen-pc-bund.webp',
   './data/portfolio.json',
   './assets/img/showcase/kystforeningen-pc.webp',
   './assets/img/showcase/kystforeningen-ipad.webp',

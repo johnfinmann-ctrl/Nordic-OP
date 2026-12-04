@@ -286,7 +286,7 @@ section { padding: var(--space-6) 0; }
 .section-warm { background:#f5efe3; color:#1b2a3a; }
 .section-warm h2, .section-warm h3 { color:#0c1a2e; }
 .section-warm p, .section-warm .np-card-name { color:#3d4b5c; }
-.section-warm .np-eyebrow { color:#8a6d1f; }
+.section-warm .np-eyebrow { color:#6b5210; }
 .section-warm .np-card { background:#fffaf0; border-color:#e4d8bd; }
 .section-warm .np-card-body p { color:#3d4b5c; }
 .section-warm .btn-secondary { color:#0c1a2e; border-color:#0c1a2e; }
