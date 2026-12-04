@@ -1,0 +1,409 @@
+{
+  "site": {
+    "name": "Nordic Operations",
+    "tagline": "Digitale løsninger der skaber værdi",
+    "description": "Vi udvikler hjemmesider, apps og digitale værktøjer, som gør hverdagen enklere for lager, logistik, produktion, foreninger og SMV'er.",
+    "url": "https://johnfinmann-ctrl.github.io/nordic-operations/",
+    "language": "da",
+    "themeColor": "#030712",
+    "organizationId": "nordic-operations"
+  },
+  "branding": {
+    "logoText": "Nordic",
+    "logoAccent": "Operations",
+    "logoImage": "assets/img/logo.svg",
+    "favicon": "assets/icons/favicon.svg",
+    "colors": {
+      "bg": "#030712",
+      "bgElevated": "#0b1220",
+      "bgCard": "#0f172a",
+      "border": "#1e293b",
+      "text": "#e5e7eb",
+      "textMuted": "#94a3b8",
+      "accent": "#3b82f6",
+      "accentSoft": "#1d4ed8",
+      "success": "#22c55e",
+      "warning": "#f59e0b"
+    },
+    "fonts": {
+      "display": "'Manrope', 'Inter', system-ui, sans-serif",
+      "body": "'Inter', system-ui, sans-serif",
+      "mono": "'JetBrains Mono', monospace"
+    }
+  },
+  "nav": {
+    "primary": [
+      {
+        "label": "Forside",
+        "href": "index.html"
+      },
+      {
+        "label": "Løsninger",
+        "href": "pages/losninger.html",
+        "children": [
+          {
+            "label": "Hjemmesider",
+            "href": "pages/hjemmeside.html"
+          },
+          {
+            "label": "Medlemsløsninger",
+            "href": "pages/medlemsloesning.html"
+          },
+          {
+            "label": "Apps & PWA",
+            "href": "pages/scanapps.html"
+          },
+          {
+            "label": "Digitale værktøjer",
+            "href": "pages/businesscase.html"
+          }
+        ]
+      },
+      {
+        "label": "Produkter",
+        "href": "pages/produkter.html",
+        "children": []
+      },
+      {
+        "label": "Projekter",
+        "href": "pages/projekter.html"
+      },
+      {
+        "label": "Brancheløsninger",
+        "href": "pages/brancheloesninger.html",
+        "children": [
+          {
+            "label": "Logistik & Lager",
+            "href": "pages/brancheloesninger.html#logistik"
+          },
+          {
+            "label": "Golf",
+            "href": "pages/brancheloesninger.html#golf"
+          },
+          {
+            "label": "Politik",
+            "href": "pages/brancheloesninger.html#politik"
+          },
+          {
+            "label": "Foreninger",
+            "href": "pages/brancheloesninger.html#foreninger"
+          }
+        ]
+      },
+      {
+        "label": "Cases",
+        "href": "pages/cases.html"
+      },
+      {
+        "label": "Drift & Sikkerhed",
+        "href": "pages/drift-sikkerhed.html"
+      },
+      {
+        "label": "Om os",
+        "href": "pages/om-os.html"
+      }
+    ],
+    "cta": {
+      "label": "Book en samtale",
+      "href": "pages/kontakt.html"
+    }
+  },
+  "footer": {
+    "description": "Vi udvikler apps, hjemmesider og AI-drevne løsninger, der optimerer den europæiske B2B- og foreningsdrift.",
+    "columns": [
+      {
+        "title": "Produkter",
+        "links": [
+          {
+            "label": "SafetyScan",
+            "href": "pages/produkt.html?id=safetyscan"
+          },
+          {
+            "label": "FreshScan",
+            "href": "pages/produkt.html?id=freshscan"
+          },
+          {
+            "label": "CleanTask",
+            "href": "pages/produkt.html?id=cleantask"
+          },
+          {
+            "label": "ReolScan",
+            "href": "pages/produkt.html?id=reolscan"
+          }
+        ]
+      },
+      {
+        "title": "Navigation",
+        "links": [
+          {
+            "label": "Løsninger",
+            "href": "pages/losninger.html"
+          },
+          {
+            "label": "Cases",
+            "href": "pages/cases.html"
+          },
+          {
+            "label": "Drift & Sikkerhed",
+            "href": "pages/drift-sikkerhed.html"
+          },
+          {
+            "label": "Kontakt",
+            "href": "pages/kontakt.html"
+          }
+        ]
+      },
+      {
+        "title": "Retningslinjer",
+        "links": [
+          {
+            "label": "Privatlivspolitik",
+            "href": "pages/privatliv.html"
+          },
+          {
+            "label": "Cookiepolitik",
+            "href": "pages/cookies.html"
+          },
+          {
+            "label": "AI-Etik & Compliance",
+            "href": "pages/compliance.html"
+          }
+        ]
+      }
+    ],
+    "copyright": "© 2026 Nordic Operations. Alle rettigheder forbeholdes. Udviklet med fokus på WCAG 2.1 & GDPR."
+  },
+  "contact": {
+    "personName": "John Finmann",
+    "personTitle": "Grundlægger & Direktør",
+    "company": "Nordic Operations",
+    "phone": "+45 00 00 00 00",
+    "email": "hej@nordicoperations.dk",
+    "linkedin": "#"
+  },
+  "_complianceNote": "Ikke i brug pt. Bevidst forsigtige formuleringer — se docs/v3-fundament-aendringsoversigt.md. Undgå at ændre til kategoriske claims som 'GDPR-sikret' eller 'NIS2-compliant', medmindre det er teknisk dokumenteret.",
+  "compliance": [
+    {
+      "icon": "shield",
+      "label": "GDPR tænkes ind fra start"
+    },
+    {
+      "icon": "lock",
+      "label": "Sikker adgangsstyring kan etableres"
+    },
+    {
+      "icon": "gear",
+      "label": "Sikkerhed indtænkt i udviklingen"
+    },
+    {
+      "icon": "brain",
+      "label": "Ansvarlig brug af AI"
+    },
+    {
+      "icon": "chart-down",
+      "label": "Dataminimering som princip"
+    },
+    {
+      "icon": "refresh",
+      "label": "Backup kan etableres pr. projekt"
+    },
+    {
+      "icon": "code",
+      "label": "Sikker udviklingspraksis"
+    },
+    {
+      "icon": "rocket",
+      "label": "Stabil drift"
+    }
+  ],
+  "categories": [
+    {
+      "id": "hjemmesider",
+      "icon": "💻",
+      "title": "Hjemmesider",
+      "summary": "Flere henvendelser og et stærkere førstehåndsindtryk.",
+      "href": "pages/hjemmeside.html",
+      "theme": "technology"
+    },
+    {
+      "id": "medlemsloesninger",
+      "icon": "👥",
+      "title": "Medlemsløsninger",
+      "summary": "Mindre administration for bestyrelsen, bedre service for medlemmerne.",
+      "href": "pages/medlemsloesning.html",
+      "theme": "association"
+    },
+    {
+      "id": "apps",
+      "icon": "📱",
+      "title": "Apps og PWA",
+      "summary": "Hurtigere registreringer, mindre papirarbejde.",
+      "href": "pages/scanapps.html",
+      "theme": "logistics"
+    },
+    {
+      "id": "vaerktojer",
+      "icon": "🛠️",
+      "title": "Digitale værktøjer",
+      "summary": "Bedre beslutninger på et solidt regnestykke.",
+      "href": "pages/businesscase.html",
+      "theme": "business"
+    }
+  ],
+  "_designLibraryNote": "V4.1 — nyt, additivt afsnit til Premium Design System (css/design-library.css + js/design-library.js). Rører ikke øvrige nøgler ovenfor. 'photo' peger på en WebP-fil der endnu ikke er leveret/godkendt — indtil da vises et tema-pladsholder automatisk, se docs/design-library.md.",
+  "cinematicHero": {
+    "eyebrow": "Nordic Operations",
+    "autoplayMs": 6000,
+    "kenBurns": true,
+    "slides": [
+      {
+        "heading": "Digitalisering.",
+        "subheading": "Med praktisk erfaring.",
+        "theme": "warehouse",
+        "photo": "assets/img/story/lager.webp",
+        "cta": {
+          "label": "Se vores løsninger",
+          "href": "pages/produkter.html"
+        }
+      },
+      {
+        "heading": "Din hjemmeside.",
+        "subheading": "Din app. Dit ejerskab.",
+        "theme": "technology",
+        "photo": "assets/img/story/teknologi.webp",
+        "cta": {
+          "label": "Se Hjemmesider",
+          "href": "pages/hjemmeside.html"
+        }
+      },
+      {
+        "heading": "Mindre administration.",
+        "subheading": "Mere overblik.",
+        "theme": "association",
+        "photo": "assets/img/story/foreningsliv.webp",
+        "cta": {
+          "label": "Se Medlemsløsninger",
+          "href": "pages/medlemsloesning.html"
+        }
+      },
+      {
+        "heading": "Fra idé til digital løsning.",
+        "subheading": "",
+        "theme": "logistics",
+        "photo": "assets/img/story/logistik.webp",
+        "cta": {
+          "label": "Book en uforpligtende gennemgang",
+          "href": "pages/kontakt.html"
+        }
+      }
+    ]
+  },
+  "premiumStory": {
+    "eyebrow": "Derfor Nordic Operations",
+    "heading": "Vi bygger løsninger, vi selv ville have ønsket fandtes.",
+    "body": "Nordic Operations er skabt på baggrund af mange års erfaring fra lager, logistik, produktion, arbejdsmiljø og ledelse. Vi ved, hvor meget tid der går tabt på manuelle processer, regneark og systemer, der ikke arbejder sammen. Derfor udvikler vi enkle digitale løsninger, som medarbejdere faktisk har lyst til at bruge. Vi tror på, at god digitalisering skal gøre arbejdet lettere – ikke mere kompliceret.",
+    "theme": "business",
+    "photo": "assets/img/story/virksomhed.webp",
+    "brandLabel": "Nordic Operations"
+  },
+  "campaignPopup": {
+    "enabled": false,
+    "_note": "Bevidst slået fra som standard, så den aldrig forstyrrer den daglige bruger (krav fra V4.1-briefet). Sæt enabled:true og udfyld messages for at aktivere ved en konkret kampagne.",
+    "rotateMs": 4000,
+    "dismissKey": "no_cp_dismissed",
+    "messages": []
+  },
+  "homeIntro": {
+    "eyebrow": "Nordic Operations",
+    "heading": "Vi viser, hvad vi kan udvikle.",
+    "text": "Hjemmesider, apps og digitale værktøjer til virksomheder og foreninger, bygget på mange års praktisk erfaring fra lager, logistik, drift og ledelse."
+  },
+  "deviceShowcase": {
+    "eyebrow": "Én løsning",
+    "headingPlain": "Din hjemmeside.",
+    "headingAccent": "Din app. Én løsning.",
+    "text": "Samme indhold, samme administration – uanset om dine brugere anvender computer, tablet eller mobil.",
+    "cta": {
+      "label": "Se mulighederne",
+      "href": "pages/hjemmeside.html"
+    },
+    "projectId": "kystforeningen-djursland"
+  },
+  "homeProjects": {
+    "eyebrow": "Projekter",
+    "heading": "Fra idé til digital virkelighed.",
+    "max": 3,
+    "moreLabel": "Se flere løsninger",
+    "moreHref": "pages/projekter.html",
+    "featured": [
+      "kystforeningen-djursland",
+      "golfstart-begyndergolf",
+      "reolscan"
+    ]
+  },
+  "homeContact": {
+    "heading": "Har I en opgave eller idé?",
+    "text": "Tag en snak med mig — helt uforpligtende.",
+    "cta": {
+      "label": "Book en uforpligtende gennemgang",
+      "href": "pages/kontakt.html"
+    }
+  },
+  "premiumFocus": {
+    "home": {
+      "items": [
+        {
+          "icon": "key",
+          "tone": "navy",
+          "title": "Dit fulde ejerskab",
+          "text": "Du ejer løsningen. Vilkårene for overdragelse aftales for hvert projekt.",
+          "href": "pages/hjemmeside.html",
+          "cta": "Se hjemmesider og apps"
+        },
+        {
+          "icon": "flow",
+          "tone": "green",
+          "title": "Arbejdsprocesser, der kan bruges",
+          "text": "Mobile værktøjer til eftersyn, registrering og dokumentation i hverdagen.",
+          "href": "pages/scanapps.html",
+          "cta": "Se scanløsninger"
+        },
+        {
+          "icon": "nodes",
+          "tone": "petrol",
+          "title": "Automatik, hvor det betaler sig",
+          "text": "Vi vurderer behovet først og lover ikke besparelser på forhånd.",
+          "href": "pages/ai-agent.html",
+          "cta": "Se AI og automatisering"
+        }
+      ],
+      "compact": true
+    },
+    "oneSolution": {
+      "eyebrow": "Hjemmeside og app",
+      "title": "Én løsning,",
+      "accent": "alle skærme.",
+      "wide": true,
+      "items": [
+        {
+          "icon": "devices",
+          "tone": "navy",
+          "title": "Hjemmeside og app i én løsning",
+          "text": "Appen er hjemmesiden, installeret på telefonen. Du retter tekster, billeder og nyheder ét sted.",
+          "points": [
+            "Ét indhold, én administration",
+            "Kan installeres som app (PWA)"
+          ],
+          "href": "pages/projekter.html",
+          "cta": "Se et eksempel"
+        }
+      ]
+    },
+    "products": {
+      "eyebrow": "Udvalgte løsninger",
+      "title": "Fordele,",
+      "accent": "som er til at forstå.",
+      "max": 3
+    }
+  }
+}

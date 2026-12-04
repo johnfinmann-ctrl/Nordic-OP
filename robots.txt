@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+Sitemap: https://johnfinmann-ctrl.github.io/nordic-operations/sitemap.xml

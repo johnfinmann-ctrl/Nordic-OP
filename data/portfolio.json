@@ -1,0 +1,279 @@
+{
+  "_note": "Projektporteføljen. visibility 'public' vises; 'hold' vises ikke. Skærmbilleder er valgfrie, men må kun være autentiske optagelser. Demoer skal markeres som demo. Opfind ikke adresser, funktioner, kunder eller skærmbilleder. Sæt kun status 'customer' efter kundens accept.",
+  "statusTypes": {
+    "customer": {
+      "label": "Kundeløsning",
+      "note": "Live løsning, vist med kundens accept."
+    },
+    "pilot": {
+      "label": "Pilotprojekt",
+      "note": "Afprøves i et afgrænset forløb. Ikke en færdig kundeleverance."
+    },
+    "demo": {
+      "label": "Demonstration",
+      "note": "Bygget for at vise, hvad løsningen kan. Ikke en kundeleverance."
+    }
+  },
+  "intro": {
+    "eyebrow": "Referenceprojekter",
+    "heading": "Fra idé til digital virkelighed.",
+    "text": "Her viser vi, hvad vi har bygget. Hvert projekt er tydeligt markeret som kundeløsning, pilotprojekt eller demonstration. Autentiske skærmbilleder vises, hvor de findes."
+  },
+  "projects": [
+    {
+      "id": "kystforeningen-djursland",
+      "name": "Kystforeningen Djursland",
+      "category": "Forening · hjemmeside og app",
+      "visibility": "public",
+      "status": "customer",
+      "statusChecked": "2026-12-04",
+      "approval": {
+        "confirmed": true,
+        "basis": "Valgt som showcase af John Finmann i V4.2-briefet (3. december 2026). Anbefaling: bekræft over for foreningen, før siden går i produktion."
+      },
+      "url": "https://kystforeningendjursland.dk/",
+      "summary": "Nyheder, dokumentarkiv og formidling af kystnære projekter.",
+      "challenge": "En forening skal formidle kystnære sager, dokumenter og høringssvar til medlemmer og borgere, og indholdet skal være lige let at finde på computer, tablet og mobil.",
+      "built": "En hjemmeside, der også kan installeres som app. Indholdet administreres ét sted og vises ens på alle tre enheder.",
+      "value": "Samme indhold og samme administration, uanset hvilken enhed brugerne vælger. Foreningen har ét sted at vedligeholde.",
+      "features": [
+        "Aktuelle sager med baggrund, nyt, høringer og kilder",
+        "Dokumenter og høringssvar samlet i et arkiv",
+        "Radar, der samler nyheder om foreningens sager med filter pr. sag",
+        "Bestyrelse, kontaktoplysninger og information om medlemskab",
+        "Kan installeres som app på Android, Windows, Mac og iOS",
+        "Responsivt layout til computer, tablet og mobil"
+      ],
+      "statusText": "Live kundeløsning. Funktionerne ovenfor er kontrolleret på den offentlige side den 3. december 2026.",
+      "demo": {
+        "available": true,
+        "label": "Book en demonstration"
+      },
+      "screenshots": {
+        "pc": "assets/img/showcase/kystforeningen-pc.webp",
+        "ipad": "assets/img/showcase/kystforeningen-ipad.webp",
+        "mobile": "assets/img/showcase/kystforeningen-mobil.webp"
+      },
+      "screenshotNote": "Autentiske skærmbilleder af kystforeningendjursland.dk, optaget 3. december 2026.",
+      "headline": "Sager, dokumenter og nyheder samlet ét sted",
+      "tone": "navy"
+    },
+    {
+      "id": "hasnaes-vejlaug",
+      "name": "Hasnæs Vejlaug",
+      "headline": "Nyt, dokumenter og vejmeddelelser samlet i lommen",
+      "category": "Forening · medlemsapp",
+      "tone": "green",
+      "visibility": "public",
+      "status": "demo",
+      "statusChecked": "2026-12-04",
+      "approval": {
+        "confirmed": false,
+        "basis": "Vises som demonstration. Ikke markeret som godkendt kundeleverance."
+      },
+      "summary": "Medlemsapp med nyheder, dokumenter, bestyrelse og vejmeddelelser.",
+      "challenge": "Et vejlaug skal holde medlemmerne orienteret om nyheder, dokumenter og forhold på vejen.",
+      "built": "En installerbar medlemsapp, hvor indholdet opdateres uden at ændre selve appen.",
+      "value": "Medlemmerne finder nyheder, dokumenter og vejmeddelelser samlet ét sted.",
+      "features": [
+        "Nyheder",
+        "Dokumenter",
+        "Bestyrelsesmedlemmer",
+        "Vejmeddelelser",
+        "15 km/t-markering som hurtig påmindelse",
+        "Installerbar som app (PWA)"
+      ],
+      "statusText": "Vises som demonstration af en medlemsapp. Ikke markeret som godkendt kundeleverance.",
+      "demo": {
+        "available": true,
+        "label": "Book en demonstration"
+      },
+      "screenshots": {}
+    },
+    {
+      "id": "besog-hasnaes",
+      "name": "Besøg Hasnæs",
+      "headline": "Gæster finder vej på seks sprog",
+      "category": "Turisme · app",
+      "tone": "petrol",
+      "visibility": "public",
+      "status": "demo",
+      "statusChecked": "2026-12-04",
+      "approval": {
+        "confirmed": false,
+        "basis": "Vises som demonstration. Ikke markeret som godkendt kundeleverance."
+      },
+      "summary": "Digital turistinformation med natur, oplevelser og lokal formidling.",
+      "challenge": "Gæster fra flere lande skal hurtigt kunne finde natur, oplevelser og praktisk information.",
+      "built": "En turistapp på seks sprog, der kan installeres på telefonen.",
+      "value": "Gæsterne får informationen på deres eget sprog, direkte på telefonen.",
+      "features": [
+        "Seks sprog: dansk, engelsk, tysk, hollandsk, norsk og svensk",
+        "Placering via GPS",
+        "Genvej til alarmnummer 112",
+        "Installerbar som app (PWA)"
+      ],
+      "statusText": "Demonstrationsprojekt. Den offentlige adresse blev ikke kunnet åbne ved kontrol den 4. december 2026, så der vises intet link.",
+      "demo": {
+        "available": true,
+        "label": "Book en demonstration"
+      },
+      "screenshots": {}
+    },
+    {
+      "id": "golfstart-begyndergolf",
+      "name": "GolfStart – begyndergolf",
+      "headline": "Nye golfspillere har hele forløbet samlet i én app",
+      "category": "Golf · medlemsrejse",
+      "tone": "green",
+      "visibility": "public",
+      "status": "pilot",
+      "statusChecked": "2026-12-04",
+      "approval": {
+        "confirmed": false,
+        "basis": "Pilotprojekt. Ikke markeret som færdig kundeleverance."
+      },
+      "url": "https://johnfinmann-ctrl.github.io/LYG-Begynder/",
+      "summary": "Digital information, undervisningsprogrammer og medlemsrejsen for nye golfspillere.",
+      "challenge": "Nye golfspillere skal introduceres til klub, undervisning og program uden at det bliver uoverskueligt.",
+      "built": "En installerbar app til et begynderforløb med information, tilmelding og overblik.",
+      "value": "Begynderne har informationen samlet i telefonen i stedet for spredt på mails og opslag.",
+      "features": [
+        "Installerbar som app (PWA)",
+        "Tilmelding via formular",
+        "Navigation med fire hovedpunkter og en Oversigt",
+        "Afslutningsskærm ved gennemført forløb",
+        "Funktionen Mit Hold / Næste aktivitet afprøves som pilot"
+      ],
+      "statusText": "Pilotprojekt. Appen er live og bruges i et begynderforløb. Den kaldes ikke en færdig kundeleverance.",
+      "demo": {
+        "available": true,
+        "label": "Book en demonstration"
+      },
+      "screenshots": {}
+    },
+    {
+      "id": "peter-kroyer",
+      "name": "Peter Krøyer",
+      "headline": "Golfundervisning og træningstilbud samlet online",
+      "category": "Golf · personlig branding",
+      "tone": "navy",
+      "visibility": "public",
+      "status": "demo",
+      "statusChecked": "2026-12-04",
+      "approval": {
+        "confirmed": false,
+        "basis": "Vises som demonstration."
+      },
+      "summary": "Personlig branding, golfundervisning og træningstilbud.",
+      "built": "Et digitalt udstillingsvindue for en golfunderviser: personlig præsentation, undervisning og træningstilbud.",
+      "statusText": "Demonstrationsprojekt. Funktioner og indhold vises ved en demonstration.",
+      "demo": {
+        "available": true,
+        "label": "Book en demonstration"
+      },
+      "screenshots": {}
+    },
+    {
+      "id": "morten-paulsen-tange-so-golf",
+      "name": "Morten Paulsen – Tange Sø Golf",
+      "headline": "Undervisning, træningspakker og booking samlet",
+      "category": "Golf · undervisning og booking",
+      "tone": "petrol",
+      "visibility": "public",
+      "status": "demo",
+      "statusChecked": "2026-12-04",
+      "approval": {
+        "confirmed": false,
+        "basis": "Vises som demonstration."
+      },
+      "summary": "Golfundervisning, træningspakker, fitting og booking.",
+      "built": "En digital præsentation af golfundervisning, træningspakker og fitting med mulighed for at booke.",
+      "features": [
+        "Golfundervisning",
+        "Træningspakker",
+        "Fitting",
+        "Booking"
+      ],
+      "statusText": "Demonstrationsprojekt. Funktioner og indhold vises ved en demonstration.",
+      "demo": {
+        "available": true,
+        "label": "Book en demonstration"
+      },
+      "screenshots": {}
+    },
+    {
+      "id": "retailpackpro",
+      "name": "RetailPackPro",
+      "headline": "Samme pakkevejledning til alle — på tværs af kunder",
+      "category": "Detail · digital pakkevejledning",
+      "tone": "green",
+      "visibility": "public",
+      "status": "demo",
+      "statusChecked": "2026-12-04",
+      "approval": {
+        "confirmed": false,
+        "basis": "Vises som demonstration under udvikling. Ingen kundenavne vises."
+      },
+      "summary": "Digital vejledning til pakning af paller: Scan. Se. Pak.",
+      "challenge": "Pallepakning skal udføres ens hver gang, uanset hvem der pakker.",
+      "built": "En platform til flere kunder (white-label) med en trin-for-trin pakkevejledning.",
+      "features": [
+        "Scan. Se. Pak.",
+        "Flere kunder i samme platform (multi-tenant)",
+        "Versionering af pakkevejledninger"
+      ],
+      "statusText": "Demonstrationsprojekt under udvikling. Endnu ikke valideret i drift.",
+      "demo": {
+        "available": true,
+        "label": "Book en demonstration"
+      },
+      "screenshots": {}
+    },
+    {
+      "id": "reolscan",
+      "name": "ReolScan",
+      "headline": "Reoleftersyn uden papir og bilagsrod",
+      "category": "Lager · eftersyn og dokumentation",
+      "tone": "petrol",
+      "visibility": "public",
+      "status": "pilot",
+      "statusChecked": "2026-12-04",
+      "approval": {
+        "confirmed": false,
+        "basis": "Pilotklar ifølge produktregisteret. Ingen kundenavne vises."
+      },
+      "summary": "Dokumenterede reoleftersyn — uden papir og uden bilagsrod.",
+      "challenge": "Reolinspektioner på papir er svære at følge op på og svære at fremvise som dokumentation, når det tæller.",
+      "built": "En guidet gennemgang fører brugeren fra stamdata til underskrift, og alt gemmes struktureret undervejs.",
+      "value": "Ingen papirrod; Dokumenterede eftersyn; Hurtigere opfølgning på skader.",
+      "features": [
+        "Guidet inspektionsflow (wizard)",
+        "QR-kobling mellem kunde og reol",
+        "Skadesregistrering med foto og underskrift",
+        "Fungerer også uden forbindelse på lageret",
+        "Adminpanel bag PIN-kode"
+      ],
+      "statusText": "Pilotprojekt (pilotklar). Ikke en færdig standardløsning.",
+      "demo": {
+        "available": true,
+        "label": "Book en demonstration"
+      },
+      "screenshots": {}
+    },
+    {
+      "id": "drivertalk",
+      "name": "DriverTalk",
+      "category": "",
+      "visibility": "hold",
+      "holdReason": "Ingen oplysninger om DriverTalk findes i materialet (ingen beskrivelse, adresse, status eller skærmbilleder). Mangler alt.",
+      "status": "demo",
+      "statusChecked": "2026-12-04",
+      "approval": {
+        "confirmed": false
+      },
+      "summary": "",
+      "screenshots": {}
+    }
+  ]
+}

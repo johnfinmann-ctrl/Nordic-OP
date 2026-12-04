@@ -1,0 +1,50 @@
+/* ==========================================================================
+   NORDIC OPERATIONS PLATFORM — premium-focus.css  (Designmodul 8: Premium Focus)
+   Mørke, elegante flader i marineblå, mørkegrøn og petroleum. Guld er kun
+   selektiv kontrastfarve (tynde linjer, ikonlinjer, ét nøgleord).
+   Ramme i rammen: ydre kort + indre tynd ramme. Ingen orange (reserveret til
+   opmærksomhed/advarsler i operationelle apps), ingen emojis, ingen robotikoner.
+   ========================================================================== */
+.pf { --pf-gold:#c9a84c; --pf-gold-line:rgba(201,168,76,.38); --pf-gold-faint:rgba(201,168,76,.16); }
+.pf-head { max-width:680px; margin:0 auto var(--space-4); text-align:center; }
+.pf-eyebrow { font-size:var(--fs-xs); letter-spacing:.14em; text-transform:uppercase; color:var(--pf-gold); font-weight:700; margin-bottom:var(--space-1); }
+.pf-title { font-size:var(--fs-3xl); line-height:1.1; margin:0; }
+.pf-title em { font-style:normal; color:var(--pf-gold); }
+.pf-grid { display:grid; gap:var(--space-3); grid-template-columns:repeat(var(--pf-cols,3),minmax(0,1fr)); }
+.pf-card { position:relative; border-radius:24px; padding:10px; border:1px solid var(--pf-gold-faint); background:var(--pf-bg); box-shadow:0 14px 40px rgba(0,0,0,.35); }
+.pf-card--navy    { --pf-bg:linear-gradient(155deg,#0c2038 0%,#091525 100%); }
+.pf-card--green   { --pf-bg:linear-gradient(155deg,#0b2b22 0%,#081a16 100%); }
+.pf-card--petrol  { --pf-bg:linear-gradient(155deg,#0b2d36 0%,#08181d 100%); }
+.pf-inner { position:relative; height:100%; border:1px solid var(--pf-gold-line); border-radius:16px; padding:var(--space-4) var(--space-3) var(--space-3); display:flex; flex-direction:column; gap:.7rem; }
+.pf-inner::before { content:""; position:absolute; left:var(--space-3); top:0; width:44px; height:2px; background:var(--pf-gold); }
+.pf-icon { width:46px; height:46px; border-radius:50%; border:1px solid var(--pf-gold-line); display:grid; place-items:center; color:var(--pf-gold); background:rgba(201,168,76,.07); }
+.pf-icon svg { width:24px; height:24px; }
+.pf-card h3 { margin:0; font-size:var(--fs-xl); line-height:1.2; }
+.pf-card p { margin:0; font-size:var(--fs-sm); color:#b4c2d4; }
+.pf-points { margin:0; padding:0; list-style:none; display:flex; flex-direction:column; gap:.35rem; }
+.pf-points li { font-size:var(--fs-sm); color:#b4c2d4; padding-left:1.1rem; position:relative; }
+.pf-points li::before { content:""; position:absolute; left:0; top:.55em; width:7px; height:1px; background:var(--pf-gold); }
+.pf-link { margin-top:auto; padding-top:.4rem; font-weight:600; font-size:var(--fs-sm); color:var(--text); text-decoration:none; align-self:flex-start; border-bottom:1px solid var(--pf-gold-line); padding-bottom:2px; }
+.pf-link:hover { color:var(--pf-gold); }
+.pf-chip { align-self:flex-start; font-size:var(--fs-xs); font-weight:700; letter-spacing:.04em; padding:.15rem .6rem; border-radius:999px; border:1px solid var(--pf-gold-line); color:var(--pf-gold); }
+.pf-wide { --pf-cols:1; }
+.pf-wide .pf-inner { flex-direction:row; align-items:center; gap:var(--space-4); }
+.pf-wide .pf-inner > div { flex:1; display:flex; flex-direction:column; gap:.6rem; }
+@media (max-width:900px) {
+  .pf-grid { grid-template-columns:1fr; }
+  .pf-wide .pf-inner { flex-direction:column; align-items:flex-start; }
+  .pf-title { font-size:var(--fs-2xl); }
+}
+
+/* Kompakt variant: ikon + overskrift på én linje (bruges på forsiden, så siden ikke bliver længere) */
+.pf-compact .pf-inner { padding: var(--space-3) var(--space-3) var(--space-2); gap:.5rem; }
+.pf-compact .pf-row { display:flex; align-items:center; gap:.8rem; }
+.pf-compact .pf-icon { width:40px; height:40px; flex:none; }
+.pf-compact .pf-icon svg { width:21px; height:21px; }
+.pf-compact h3 { font-size:var(--fs-lg); }
+
+/* Mobil: kompakte paneler som vandret stryge-række (holder forsiden kort) */
+@media (max-width:900px) {
+  .pf-grid.pf-compact { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; gap:var(--space-2); padding-bottom:6px; -webkit-overflow-scrolling:touch; }
+  .pf-grid.pf-compact .pf-card { flex:0 0 84%; scroll-snap-align:start; }
+}

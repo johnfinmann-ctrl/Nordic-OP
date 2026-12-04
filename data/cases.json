@@ -1,0 +1,44 @@
+{
+  "cases": [
+    {
+      "id": "anlaegsvirksomhed",
+      "name": "Anlægsvirksomhed",
+      "status": "live",
+      "statusLabel": "Aktiv løsning",
+      "summary": "Digital pladsstyring direkte fra marken.",
+      "description": "En mobil arbejdsgang til pladsstyring erstattede papirbaserede rutiner med digital registrering direkte fra marken."
+    },
+    {
+      "id": "politisk-lokalforening",
+      "name": "Politisk lokalforening",
+      "status": "live",
+      "statusLabel": "Aktiv løsning",
+      "summary": "Samlet kampagneportal og strategimateriale.",
+      "description": "En samlet kampagneportal og strategipakke til forberedelse af kommunalvalg, inklusive analyse, kandidatpipeline og kommunikationsmateriale."
+    },
+    {
+      "id": "golfklub",
+      "name": "Golfklub",
+      "status": "live",
+      "statusLabel": "Aktiv løsning",
+      "summary": "Digital baneguide og medlemsdashboard.",
+      "description": "En fuld digital platform med baneguide, medlemsdashboard og bestillingsløsning til klubbens café."
+    },
+    {
+      "id": "safetyscan-suite",
+      "name": "SafetyScan Suite",
+      "status": "upcoming",
+      "statusLabel": "Kommer snart",
+      "summary": "Udrulning i industriel skala.",
+      "description": "Udvidelse af SafetyScan til flerlokations-drift med central rapportering."
+    },
+    {
+      "id": "freshscan-core",
+      "name": "FreshScan Core",
+      "status": "upcoming",
+      "statusLabel": "Kommer snart",
+      "summary": "Opgraderet prognosemodel til logistiksegmentet.",
+      "description": "En ny, AI-drevet prognosemodel til FreshScan målrettet det bredere logistikled."
+    }
+  ]
+}

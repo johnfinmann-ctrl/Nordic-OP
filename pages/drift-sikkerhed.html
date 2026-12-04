@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="da" data-root="../">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drift & Sikkerhed | Nordic Operations</title>
+  <meta name="description" content="Værktøjer, beregnere og praktisk viden til bedre logistik, drift og arbejdsmiljø.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/core.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/nordic-ai.css">
+</head>
+<body>
+
+  <header class="site-header"><nav id="site-nav"></nav></header>
+
+  <main>
+    <section class="hero" style="padding-bottom:var(--space-4);">
+      <div class="container">
+        <div class="eyebrow">Fagportal</div>
+        <h1>Drift & Sikkerhed</h1>
+        <p class="lead">Jeg har brugt mange år på arbejdsmiljø og drift, og samlet noget af den viden her: guides, artikler og beregnere til jer, der arbejder med det samme i hverdagen.</p>
+      </div>
+    </section>
+
+    <section style="padding-top:0;">
+      <div class="container">
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>📦 Logistik & drift</h3>
+            <p>Praktisk rådgivning og uvildige eftersyn af den daglige lager- og logistikdrift.</p>
+            <a class="btn btn-secondary" href="produkt.html?id=corporate-screening">Se Corporate Screening →</a>
+          </div>
+          <div class="card">
+            <h3>🧮 Beregnere</h3>
+            <p>Hurtige beregninger af ROI og business case for jeres digitalisering.</p>
+            <a class="btn btn-secondary" href="businesscase.html">Se beregnere →</a>
+          </div>
+          <div class="card">
+            <h3>📚 E-bøger & guides</h3>
+            <p>Dybdegående guides om lagerindretning, batterier, truckrum og reoler.</p>
+            <a class="btn btn-secondary" href="https://driftogsikkerhed.dk" target="_blank" rel="noopener">Se e-bøger →</a>
+          </div>
+          <div class="card">
+            <h3>🦺 Arbejdsmiljø & sikkerhed</h3>
+            <p>Digitale sikkerhedstjek og HSE-rapportering direkte fra mobilen.</p>
+            <a class="btn btn-secondary" href="produkt.html?id=safetyscan">Se SafetyScan →</a>
+          </div>
+          <div class="card">
+            <h3>📱 Scanløsninger</h3>
+            <p>Mobile scan-apps til reol-, lager- og kvalitetskontrol.</p>
+            <a class="btn btn-secondary" href="scanapps.html">Se scanløsninger →</a>
+          </div>
+          <div class="card">
+            <h3>📰 Artikler & viden</h3>
+            <p>Praktisk viden og faglige artikler om drift, sikkerhed og logistik.</p>
+            <a class="btn btn-secondary" href="https://driftogsikkerhed.dk" target="_blank" rel="noopener">Læs mere →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:0;">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">Fra biblioteket</div>
+          <h2 style="margin-bottom:0;">Guides, artikler og beregnere</h2>
+        </div>
+        <div class="grid grid-3" id="document-grid"></div>
+      </div>
+    </section>
+
+    <section class="text-center">
+      <div class="container">
+        <h2 style="margin-bottom:0.5rem;">Har I en konkret opgave?</h2>
+        <a class="btn btn-primary" href="kontakt.html?solution=drift">Kontakt os</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="../api/supabase.config.js"></script>
+  <script src="../api/data-source.js"></script>
+  <script src="../js/local-cms.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/nav.js"></script>
+  <script src="../js/footer.js"></script>
+  <script src="../components/install-prompt.js"></script>
+  <script>
+    NordicPlatform.init(function () {
+      window.NordicPlatform.getDocuments().then(function (docs) {
+        var esc = NordicPlatform.escapeHTML;
+        var typeIcon = { guide: '📘', artikel: '📰', beregner: '🧮', download: '⬇️' };
+        document.getElementById('document-grid').innerHTML = docs.map(function (d) {
+          var isExternal = /^https?:\/\//.test(d.url);
+          var href = isExternal ? d.url : NordicPlatform.ROOT + d.url.replace(/^\//, '');
+          var attrs = isExternal ? ' target="_blank" rel="noopener"' : '';
+          return '<a class="card" href="' + href + '"' + attrs + '>' +
+            '<div class="icon">' + (typeIcon[d.type] || '📄') + '</div>' +
+            '<h3>' + esc(d.title) + '</h3>' +
+            '<p style="margin:0;">' + esc(d.summary) + '</p>' +
+          '</a>';
+        }).join('');
+      });
+    });
+  </script>
+  <script src="../components/nordic-ai.js"></script>
+</body>
+</html>

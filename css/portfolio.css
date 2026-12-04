@@ -1,0 +1,119 @@
+/* ==========================================================================
+   NORDIC OPERATIONS PLATFORM — portfolio.css  (V4.2)
+   Moduler: Device Showcase (PC + iPad + mobil) og Projektportefølje.
+   Bruger kun variabler fra core.css. Diskret guld er lokalt (--np-gold).
+   ========================================================================== */
+.np { --np-gold: #c9a84c; --np-gold-soft: rgba(201,168,76,.35); }
+
+/* ---------- Fælles ---------- */
+.np-accent { color: var(--np-gold); }
+.np-eyebrow { font-size: var(--fs-xs); letter-spacing: .14em; text-transform: uppercase; color: var(--np-gold); font-weight: 700; margin-bottom: var(--space-2); }
+.np-wave { display:block; width:100%; height:28px; color: var(--np-gold-soft); }
+.np-chip { display:inline-block; font-size: var(--fs-xs); font-weight:700; letter-spacing:.04em; padding:.25rem .7rem; border-radius:999px; border:1px solid var(--np-gold-soft); color: var(--np-gold); background: rgba(201,168,76,.08); }
+.np-chip--pilot { color:#7dd3fc; border-color:rgba(125,211,252,.4); background:rgba(125,211,252,.08); }
+.np-chip--demo  { color:#c4b5fd; border-color:rgba(196,181,253,.4); background:rgba(196,181,253,.08); }
+
+/* ---------- Device Showcase ---------- */
+.np-showcase { display:grid; grid-template-columns: minmax(0,5fr) minmax(0,7fr); gap: var(--space-5); align-items:center; }
+.np-showcase h2 { font-size: var(--fs-3xl); line-height:1.1; margin: 0 0 var(--space-2); }
+.np-showcase p { max-width: 460px; }
+.np-stage { position:relative; width:100%; aspect-ratio: 1.45 / 1; }
+.np-stage::before { content:""; position:absolute; inset:6% 2% 2% 8%; border:1px solid var(--np-gold-soft); border-radius: 46% 54% 42% 58% / 38% 44% 56% 62%; }
+.np-stage::after { content:""; position:absolute; inset:0; background: radial-gradient(60% 55% at 45% 45%, var(--accent-glow), transparent 70%); pointer-events:none; }
+.np-dev { position:absolute; background:#0a0f1a; border:1px solid #243049; box-shadow: 0 18px 50px rgba(0,0,0,.55); z-index:1; }
+.np-dev img { display:block; width:100%; height:auto; }
+.np-laptop { left:0; top:3%; width:76%; padding:1.6% 1.6% 1.8%; border-radius:12px 12px 4px 4px; }
+.np-laptop::after { content:""; position:absolute; left:-4%; right:-4%; bottom:-9px; height:9px; background:linear-gradient(#1b2438,#0e1524); border-radius:0 0 14px 14px; border:1px solid #243049; border-top:0; }
+.np-ipad { left:50%; bottom:0; width:30%; padding:2.2%; border-radius:16px; z-index:2; }
+.np-ipad img { border-radius:8px; }
+.np-phone { right:0; bottom:3%; width:17%; padding:1.6%; border-radius:22px; z-index:3; border-color: var(--np-gold-soft); }
+.np-phone img { border-radius:16px; }
+.np-caption { font-size: var(--fs-xs); color: var(--text-muted); margin-top: var(--space-3); }
+
+/* ---------- Projektkort på forsiden ---------- */
+.np-head { max-width: 640px; margin-bottom: var(--space-4); }
+.np-head h2 { margin: 0; font-size: var(--fs-3xl); line-height:1.1; }
+.np-cards { display:grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: var(--space-3); }
+.np-card { position:relative; display:flex; flex-direction:column; border-radius: 22px; overflow:hidden; background: linear-gradient(160deg,#101a2e,#0a1120); border:1px solid #1d2a42; border-top-color: var(--np-gold-soft); transition: transform .25s ease, border-color .25s ease; }
+.np-card:hover { transform: translateY(-3px); border-color: var(--np-gold-soft); }
+.np-card-media { aspect-ratio: 16/10; overflow:hidden; clip-path: polygon(0 0,100% 0,100% 88%,0 100%); background:#0a0f1a; }
+.np-card-media img { width:100%; height:100%; object-fit:cover; object-position: top center; display:block; transition: transform .6s ease; }
+.np-card:hover .np-card-media img { transform: scale(1.04); }
+.np-card-body { padding: var(--space-3); display:flex; flex-direction:column; gap:.6rem; flex:1; }
+.np-card-body h3 { margin:0; font-size: var(--fs-xl); }
+.np-card-body p { margin:0; font-size: var(--fs-sm); }
+.np-card-links { margin-top:auto; display:flex; gap: var(--space-2); flex-wrap:wrap; padding-top:.4rem; }
+.np-card-links a { font-weight:600; font-size: var(--fs-sm); color: var(--text); text-decoration:none; border-bottom:1px solid var(--np-gold-soft); padding-bottom:2px; }
+.np-card-links a:hover { color: var(--np-gold); }
+.np-card--cta { justify-content:center; text-align:left; padding: var(--space-4); border-style:dashed; border-color: var(--np-gold-soft); background: transparent; }
+.np-card--cta h3 { font-size: var(--fs-xl); margin:0 0 .5rem; }
+.np-more { margin-top: var(--space-4); }
+
+/* ---------- Projektliste (siden Projekter) ---------- */
+.np-rows { display:flex; flex-direction:column; gap: var(--space-6); }
+.np-row { display:grid; grid-template-columns: minmax(0,6fr) minmax(0,5fr); gap: var(--space-5); align-items:center; }
+.np-row:nth-child(even) .np-row-media { order:2; }
+.np-row-media { border-radius: 36px 36px 120px 36px; overflow:hidden; border:1px solid var(--np-gold-soft); background:#0a0f1a; }
+.np-row-media img { width:100%; height:auto; display:block; }
+.np-row h2 { margin: .6rem 0 .4rem; }
+.np-legend { display:grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: var(--space-3); margin-bottom: var(--space-5); }
+.np-legend div { border-left:2px solid var(--np-gold-soft); padding-left: var(--space-2); font-size: var(--fs-sm); color: var(--text-muted); }
+.np-legend strong { display:block; color: var(--text); margin-bottom:.2rem; }
+
+/* ---------- Projektside ---------- */
+.np-detail-head { display:grid; grid-template-columns: minmax(0,5fr) minmax(0,7fr); gap: var(--space-5); align-items:center; }
+.np-detail-head h1 { margin:.6rem 0 .4rem; }
+.np-blocks { display:grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: var(--space-5) var(--space-5); margin-top: var(--space-6); }
+.np-block h2 { font-size: var(--fs-xl); margin:0 0 .5rem; }
+.np-block h2::before { content:""; display:block; width:36px; height:2px; background: var(--np-gold); margin-bottom:.7rem; }
+.np-block p { margin:0; }
+.np-block ul { margin:0; padding-left:1.1rem; color: var(--text-muted); }
+.np-block li { margin:.3rem 0; }
+.np-demo { margin-top: var(--space-6); padding: var(--space-4); border:1px solid var(--np-gold-soft); border-radius: 28px 28px 80px 28px; display:flex; justify-content:space-between; gap: var(--space-3); align-items:center; flex-wrap:wrap; }
+.np-demo h2 { margin:0 0 .3rem; font-size: var(--fs-xl); }
+.np-demo p { margin:0; }
+
+@media (max-width: 900px) {
+  .np-showcase, .np-row, .np-detail-head { grid-template-columns: 1fr; gap: var(--space-4); }
+  .np-row:nth-child(even) .np-row-media { order: 0; }
+  .np-cards { grid-template-columns: 1fr; }
+  .np-blocks { grid-template-columns: 1fr; }
+  .np-legend { grid-template-columns: 1fr; }
+  .np-showcase h2 { font-size: var(--fs-2xl); }
+}
+@media (prefers-reduced-motion: reduce) { .np-card, .np-card-media img { transition: none; } }
+
+.np-headrow { display:flex; justify-content:space-between; align-items:flex-end; gap:var(--space-3); flex-wrap:wrap; margin-bottom:var(--space-3); }
+.np-headrow .np-head { margin-bottom:0; }
+
+/* ---------- V4.2 referenceprojekter: geometriske flader, demo-markering, diskrete animationer ---------- */
+.np-geo { position:relative; width:100%; height:100%; min-height:150px; overflow:hidden; }
+.np-geo-svg { position:absolute; inset:0; width:100%; height:100%; }
+.np-geo-svg polygon, .np-geo-svg circle, .np-geo-svg rect { transform-origin:center; animation: np-drift 26s ease-in-out infinite alternate; }
+.np-geo-cat { position:absolute; left:14px; bottom:22px; font-size:var(--fs-xs); letter-spacing:.1em; text-transform:uppercase; color:#d9e2ee; }
+@keyframes np-drift { from { transform: translate(0,0); } to { transform: translate(6px,-5px); } }
+.np-card-media { position:relative; }
+.np-demo-badge { position:absolute; top:12px; right:12px; z-index:2; font-size:var(--fs-xs); font-weight:700; letter-spacing:.08em; text-transform:uppercase; padding:.2rem .65rem; border-radius:999px; background:rgba(7,13,24,.82); color:#c4b5fd; border:1px solid rgba(196,181,253,.5); }
+.np-card-name { margin:0; font-size:var(--fs-xs); letter-spacing:.08em; text-transform:uppercase; color: var(--text-muted); }
+.np-row-h { margin:.2rem 0 .5rem; font-size:var(--fs-2xl); line-height:1.15; }
+.np-group { margin-bottom: var(--space-6); }
+.np-group-h { margin:0 0 .2rem; font-size:var(--fs-2xl); }
+.np-cards--list { margin-top: var(--space-4); }
+.np-geo-big { position:relative; aspect-ratio:16/10; border-radius:36px 36px 120px 36px; }
+.np-geo-big .np-geo { min-height:0; }
+.np-reveal { opacity:0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+.np-reveal.np-in { opacity:1; transform:none; }
+@media (max-width: 900px) { .np-cards--list { grid-template-columns:1fr; } }
+@media (prefers-reduced-motion: reduce) {
+  .np-geo-svg polygon, .np-geo-svg circle, .np-geo-svg rect { animation:none; }
+  .np-reveal { opacity:1; transform:none; transition:none; }
+}
+
+/* Forside: kompakte kort, så forsiden ikke bliver længere */
+.np-cards--home .np-card-media { aspect-ratio: 16/8; }
+.np-cards--home .np-card-body > p:not(.np-card-name) { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+@media (max-width: 900px) {
+  .np-cards--home { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; gap:var(--space-2); padding-bottom:.5rem; -webkit-overflow-scrolling:touch; }
+  .np-cards--home .np-card { flex:0 0 82%; scroll-snap-align:start; }
+  .np-cards--home .np-card-media { aspect-ratio: 16/7; }
+}

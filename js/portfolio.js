@@ -1,0 +1,156 @@
+/* ==========================================================================
+   NORDIC OPERATIONS PLATFORM — portfolio.js  (V4.2)
+   NordicPortfolio: Device Showcase + projektkort + projektliste + projektside.
+   Al tekst/data kommer fra data/portfolio.json og data/config.json.
+   Kun projekter med visibility:'public' vises. Skærmbilleder er valgfrie: uden
+   skærmbillede vises en geometrisk farveflade (aldrig et opdigtet skærmbillede).
+   Demoer og piloter markeres tydeligt. Al tekst via escapeHTML; eksterne links
+   kun hvis de starter med https://.
+   ========================================================================== */
+window.NordicPortfolio = (function () {
+  const esc = (s) => window.NordicPlatform.escapeHTML(s);
+  const WAVE = '<svg class="np-wave" viewBox="0 0 600 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14 C 50 0, 100 28, 150 14 S 250 0, 300 14 S 400 28, 450 14 S 550 0, 600 14" fill="none" stroke="currentColor" stroke-width="1"/></svg>';
+  const TONES = { navy: ['#0c2038', '#143a63', '#1d5a8f'], green: ['#0b2b22', '#12463a', '#1b6b57'], petrol: ['#0b2d36', '#11505e', '#1a7a8c'] };
+
+  let dataPromise = null;
+  function load(root) {
+    if (!dataPromise) dataPromise = window.NordicDataSource.getPortfolio(root).catch((e) => { console.error('[NordicPortfolio]', e); return { projects: [], statusTypes: {} }; });
+    return dataPromise;
+  }
+  function hasShot(p) { const s = p.screenshots || {}; return !!(s.pc || s.ipad || s.mobile); }
+  function isPublic(p) { return p.visibility === 'public'; }
+  function statusInfo(data, p) { return (data.statusTypes || {})[p.status] || { label: '', note: '' }; }
+  function chip(data, p) { return '<span class="np-chip np-chip--' + esc(p.status) + '">' + esc(statusInfo(data, p).label) + '</span>'; }
+  function safeExternal(u) { return typeof u === 'string' && /^https:\/\//.test(u) ? u : ''; }
+  function mainShot(p) { const s = p.screenshots || {}; return s.pc || s.ipad || s.mobile; }
+  function alt(p, dev) { return 'Skærmbillede af ' + p.name + ' på ' + dev; }
+  function hash(s) { let h = 0; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0; return h; }
+
+  // Geometrisk farveflade (ingen tekst, ingen skærmbillede-efterligning).
+  function geo(p) {
+    const t = TONES[p.tone] || TONES.navy, v = hash(p.id) % 3;
+    const shapes = [
+      '<polygon points="0,250 0,120 190,170 130,250" fill="' + t[1] + '" opacity=".75"/><polygon points="400,0 400,150 250,90 300,0" fill="' + t[2] + '" opacity=".55"/><circle cx="300" cy="170" r="46" fill="none" stroke="#c9a84c" stroke-opacity=".55"/>',
+      '<polygon points="0,0 210,0 120,250 0,250" fill="' + t[1] + '" opacity=".7"/><polygon points="400,250 400,110 260,250" fill="' + t[2] + '" opacity=".6"/><rect x="250" y="40" width="90" height="90" rx="22" fill="none" stroke="#c9a84c" stroke-opacity=".5"/>',
+      '<polygon points="0,250 400,70 400,250" fill="' + t[1] + '" opacity=".7"/><polygon points="0,0 160,0 0,110" fill="' + t[2] + '" opacity=".6"/><circle cx="90" cy="150" r="34" fill="none" stroke="#c9a84c" stroke-opacity=".55"/>'
+    ][v];
+    return '<div class="np-geo" style="background:linear-gradient(150deg,' + t[0] + ',#070d18)"><svg class="np-geo-svg" viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' + shapes +
+      '<path d="M0 205 C 60 185, 110 225, 170 205 S 280 185, 340 205 S 390 215, 400 205" fill="none" stroke="#c9a84c" stroke-opacity=".5" stroke-width="1"/></svg>' +
+      '<span class="np-geo-cat">' + esc(p.category) + '</span></div>';
+  }
+  function demoBadge(p) { return p.status === 'demo' ? '<span class="np-demo-badge">Demo</span>' : ''; }
+  function media(p, root) {
+    return hasShot(p)
+      ? '<img src="' + root + esc(mainShot(p)) + '" width="1224" height="720" alt="' + esc(alt(p, 'computer')) + '" loading="lazy" decoding="async">'
+      : geo(p);
+  }
+
+  function devices(p, root) {
+    const s = p.screenshots || {};
+    return '<div class="np-stage">' +
+      (s.pc ? '<div class="np-dev np-laptop"><img src="' + root + esc(s.pc) + '" width="1224" height="720" alt="' + esc(alt(p, 'computer')) + '" loading="lazy" decoding="async"></div>' : '') +
+      (s.ipad ? '<div class="np-dev np-ipad"><img src="' + root + esc(s.ipad) + '" width="541" height="735" alt="' + esc(alt(p, 'iPad')) + '" loading="lazy" decoding="async"></div>' : '') +
+      (s.mobile ? '<div class="np-dev np-phone"><img src="' + root + esc(s.mobile) + '" width="351" height="712" alt="' + esc(alt(p, 'mobil')) + '" loading="lazy" decoding="async"></div>' : '') +
+      '</div>';
+  }
+
+  function reveal() {
+    const els = document.querySelectorAll('.np-reveal');
+    if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) { els.forEach((e) => e.classList.add('np-in')); return; }
+    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('np-in'); io.unobserve(e.target); } }), { threshold: 0.12 });
+    els.forEach((e) => io.observe(e));
+  }
+
+  function renderDeviceShowcase(mountId, cfg, root) {
+    const mount = document.getElementById(mountId); if (!mount || !cfg) return;
+    return load(root).then((data) => {
+      const p = (data.projects || []).find((x) => x.id === cfg.projectId);
+      if (!p || !isPublic(p) || !hasShot(p)) { mount.innerHTML = ''; return; }
+      mount.innerHTML = '<div class="np np-showcase">' +
+        '<div><div class="np-eyebrow">' + esc(cfg.eyebrow) + '</div>' +
+        '<h2>' + esc(cfg.headingPlain) + '<br><span class="np-accent">' + esc(cfg.headingAccent) + '</span></h2>' +
+        '<p>' + esc(cfg.text) + '</p>' +
+        '<a class="btn btn-primary" href="' + root + esc(cfg.cta.href) + '">' + esc(cfg.cta.label) + '</a></div>' +
+        '<div>' + devices(p, root) + '<div class="np-caption">' + esc(p.screenshotNote || '') + '</div></div></div>';
+    });
+  }
+
+  function card(data, p, root) {
+    const ext = safeExternal(p.url);
+    return '<article class="np-card np-reveal"><div class="np-card-media">' + media(p, root) + demoBadge(p) + '</div>' +
+      '<div class="np-card-body">' + chip(data, p) + '<p class="np-card-name">' + esc(p.name) + '</p><h3>' + esc(p.headline || p.name) + '</h3><p>' + esc(p.summary) + '</p>' +
+      '<div class="np-card-links"><a href="' + root + 'pages/projekt.html?id=' + encodeURIComponent(p.id) + '">Læs om projektet</a>' +
+      (ext ? '<a href="' + esc(ext) + '" target="_blank" rel="noopener">Åbn live løsning</a>' : '') + '</div></div></article>';
+  }
+
+  function renderHomeProjects(mountId, cfg, root) {
+    const mount = document.getElementById(mountId); if (!mount || !cfg) return;
+    return load(root).then((data) => {
+      const all = (data.projects || []).filter(isPublic), max = cfg.max || 3;
+      const picked = (cfg.featured || []).map((id) => all.find((p) => p.id === id)).filter(Boolean);
+      all.forEach((p) => { if (picked.length < max && picked.indexOf(p) < 0) picked.push(p); });
+      mount.innerHTML = '<div class="np"><div class="np-headrow"><div class="np-head"><div class="np-eyebrow">' + esc(cfg.eyebrow) + '</div><h2>' + esc(cfg.heading) + '</h2></div>' +
+        '<a class="btn btn-secondary" href="' + root + esc(cfg.moreHref) + '">' + esc(cfg.moreLabel) + '</a></div>' +
+        WAVE + '<div class="np-cards np-cards--home" role="region" aria-label="Udvalgte projekter" tabindex="0">' + picked.slice(0, max).map((p) => card(data, p, root)).join('') + '</div></div>';
+      reveal();
+    });
+  }
+
+  function renderList(mountId, root) {
+    const mount = document.getElementById(mountId); if (!mount) return;
+    return load(root).then((data) => {
+      const pub = (data.projects || []).filter(isPublic);
+      const legend = Object.keys(data.statusTypes || {}).map((k) => '<div><strong>' + esc(data.statusTypes[k].label) + '</strong>' + esc(data.statusTypes[k].note) + '</div>').join('');
+      const heads = { customer: 'Kundeløsninger i drift', pilot: 'Pilotprojekter under afprøvning', demo: 'Demonstrationer af, hvad vi kan bygge' };
+      const groups = ['customer', 'pilot', 'demo'].map((k) => {
+        const items = pub.filter((p) => p.status === k); if (!items.length) return '';
+        const rows = items.filter(hasShot).map((p) => {
+          const ext = safeExternal(p.url);
+          return '<article class="np-row np-reveal"><div class="np-row-media">' + media(p, root) + '</div><div>' + chip(data, p) + '<p class="np-card-name">' + esc(p.name) + '</p><h3 class="np-row-h">' + esc(p.headline || p.name) + '</h3><p>' + esc(p.summary) + '</p>' +
+            '<div class="btn-row"><a class="btn btn-primary" href="' + root + 'pages/projekt.html?id=' + encodeURIComponent(p.id) + '">Læs om projektet</a>' + (ext ? '<a class="btn btn-secondary" href="' + esc(ext) + '" target="_blank" rel="noopener">Åbn live løsning</a>' : '') + '</div></div></article>';
+        }).join('');
+        const cards = items.filter((p) => !hasShot(p)).map((p) => card(data, p, root)).join('');
+        return '<section class="np-group"><h2 class="np-group-h">' + esc(heads[k]) + '</h2>' + WAVE + '<div class="np-rows">' + rows + '</div>' + (cards ? '<div class="np-cards np-cards--list">' + cards + '</div>' : '') + '</section>';
+      }).join('');
+      mount.innerHTML = '<div class="np"><div class="np-legend">' + legend + '</div>' + (groups || '<p>Der er endnu ingen projekter at vise.</p>') + '</div>';
+      reveal();
+    });
+  }
+
+  function dkDate(iso) { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || ''); if (!m) return iso || ''; const mn = ['januar','februar','marts','april','maj','juni','juli','august','september','oktober','november','december']; return parseInt(m[3], 10) + '. ' + mn[parseInt(m[2], 10) - 1] + ' ' + m[1]; }
+  function block(title, inner) { return '<div class="np-block np-reveal"><h2>' + esc(title) + '</h2>' + inner + '</div>'; }
+
+  function renderDetail(mountId, root) {
+    const mount = document.getElementById(mountId); if (!mount) return;
+    const id = new URLSearchParams(location.search).get('id');
+    return load(root).then((data) => {
+      const p = (data.projects || []).find((x) => x.id === id);
+      if (!p || !isPublic(p)) {
+        document.title = 'Projekt ikke fundet | Nordic Operations';
+        mount.innerHTML = '<section class="hero"><div class="container"><h1>Projektet findes ikke</h1><p class="lead">Se alle projekter i oversigten.</p><a class="btn btn-primary" href="' + root + 'pages/projekter.html">Se projekter</a></div></section>';
+        return;
+      }
+      document.title = p.name + ' | Projekter | Nordic Operations';
+      const md = document.querySelector('meta[name="description"]'); if (md) md.setAttribute('content', p.name + ': ' + p.summary);
+      const ext = safeExternal(p.url); const st = statusInfo(data, p);
+      const visual = hasShot(p) ? devices(p, root) + '<div class="np-caption">' + esc(p.screenshotNote || '') + '</div>' : '<div class="np-row-media np-geo-big">' + geo(p) + demoBadge(p) + '</div>';
+      const blocks = [
+        p.challenge ? block('Udfordringen', '<p>' + esc(p.challenge) + '</p>') : '',
+        p.built ? block('Det vi har udviklet', '<p>' + esc(p.built) + '</p>') : '',
+        p.value ? block('Værdien', '<p>' + esc(p.value) + '</p>') : '',
+        (p.features || []).length ? block('Funktioner', '<ul>' + p.features.map((f) => '<li>' + esc(f) + '</li>').join('') + '</ul>') : '',
+        block('Projektets status', '<p><strong>' + esc(st.label) + '.</strong> ' + esc(p.statusText || st.note) + '</p><p class="muted">Status kontrolleret ' + esc(dkDate(p.statusChecked)) + '.</p>')
+      ].join('');
+      mount.innerHTML = '<section class="hero"><div class="container np"><div class="np-detail-head"><div>' + chip(data, p) +
+        '<p class="np-card-name">' + esc(p.name) + '</p><h1>' + esc(p.headline || p.name) + '</h1><p class="lead">' + esc(p.summary) + '</p><div class="btn-row">' +
+        (ext ? '<a class="btn btn-primary" href="' + esc(ext) + '" target="_blank" rel="noopener">Åbn live løsning</a>' : '') +
+        '<a class="btn btn-secondary" href="' + root + 'pages/projekter.html">Alle projekter</a></div></div><div>' + visual + '</div></div>' +
+        WAVE + '<div class="np-blocks">' + blocks + '</div>' +
+        '<div class="np-demo np-reveal"><div><h2>Se en demonstration</h2><p>Vi viser løsningen og taler om, hvad den kan gøre for jer.</p></div>' +
+        '<a class="btn btn-primary" href="' + root + 'pages/kontakt.html">' + esc((p.demo && p.demo.label) || 'Book en demonstration') + '</a></div></div></section>';
+      reveal();
+    });
+  }
+
+  return { renderDeviceShowcase, renderHomeProjects, renderList, renderDetail, _isPublic: isPublic };
+})();

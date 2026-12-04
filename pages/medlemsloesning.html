@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="da" data-root="../">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medlemsløsninger | Nordic Operations</title>
+  <meta name="description" content="En løsning til bestyrelser, der er trætte af at holde styr på medlemmer i regneark og mailtråde.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/core.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/nordic-ai.css">
+</head>
+<body>
+
+  <header class="site-header"><nav id="site-nav"></nav></header>
+
+  <main>
+    <section class="hero" style="padding-bottom:var(--space-4);">
+      <div class="container">
+        <div class="eyebrow">Løsninger — Medlemsløsninger</div>
+        <h1>Bruger bestyrelsen stadig Excel, e-mails og løse PDF-filer?</h1>
+        <p class="lead">Se hvordan én løsning kan samle medlemmer, arrangementer, dokumenter og kommunikation — så I bruger tiden på foreningen, ikke på regneark.</p>
+      </div>
+    </section>
+
+    <section style="padding-top:0;">
+      <div class="container">
+        <div class="grid grid-3">
+          <div class="card"><h3>Mindre administration</h3><p>Ét sted for medlemmer, kontingent og ind-/udmeldelse — ikke tre.</p></div>
+          <div class="card"><h3>Bedre medlemsservice</h3><p>Medlemmerne kan selv se og opdatere egne oplysninger.</p></div>
+          <div class="card"><h3>Arrangementer</h3><p>Opret events og se tilmeldinger i realtid.</p></div>
+          <div class="card"><h3>Dokumenter</h3><p>Vedtægter og referater samlet — ingen leden efter den rigtige mailtråd.</p></div>
+          <div class="card"><h3>Kommunikation</h3><p>Nyheder og beskeder når medlemmerne, uden en lang mailingliste.</p></div>
+          <div class="card"><h3>Frivillige</h3><p>Overblik over hvem der gør hvad, uden at det ligger i ét hoved.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:0;">
+      <div class="container">
+        <p class="muted" style="max-width:640px;font-size:var(--fs-sm);">
+          Én ting vil jeg altid være tydelig om: en medlemsløsning med rigtige medlemsdata skal bygges på en ordentlig database med login på serversiden — ikke et login, der kun findes i browseren. Det tænkes ind fra start, sammen med, hvor længe data egentlig skal gemmes.
+        </p>
+      </div>
+    </section>
+
+    <section class="text-center">
+      <div class="container">
+        <h2 style="margin-bottom:0.5rem;">Klar til at give bestyrelsen mere tid?</h2>
+        <a class="btn btn-primary" href="kontakt.html?solution=medlemsloesning">Kontakt os</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="../api/supabase.config.js"></script>
+  <script src="../api/data-source.js"></script>
+  <script src="../js/local-cms.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/nav.js"></script>
+  <script src="../js/footer.js"></script>
+  <script src="../components/install-prompt.js"></script>
+  <script>NordicPlatform.init();</script>
+  <script src="../components/nordic-ai.js"></script>
+</body>
+</html>
