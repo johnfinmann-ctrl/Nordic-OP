@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="../css/responsive.css">
   <link rel="stylesheet" href="../css/design-library.css">
   <link rel="stylesheet" href="../css/premium-focus.css">
+  <link rel="stylesheet" href="../css/signatures.css">
   <style>
     .dl-demo-block { margin-bottom: var(--space-5); }
     .dl-demo-label {
@@ -79,6 +80,16 @@
         </div>
 
         <div class="dl-demo-block">
+          <div class="dl-demo-label">Modul 9 — Philosophy Signature (mørkegrøn kontrast, hvid + guld, tynd asymmetrisk guldbølge)</div>
+          <div id="demo-philosophy"></div>
+        </div>
+
+        <div class="dl-demo-block">
+          <div class="dl-demo-label">Modul 10 — Future Ready Signature (mørkegrøn, gyldne geometriske hjørner, tynd skillelinje)</div>
+          <div id="demo-future-ready"></div>
+        </div>
+
+        <div class="dl-demo-block">
           <div class="dl-demo-label">Modul 7 — AI Assistant Module V1.0 (Nordic AI)</div>
           <p class="muted" style="max-width:640px;">Den flydende knap nederst på denne side er modulet i drift. Det er et selvstændigt, genbrugeligt modul (<code>components/nordic-ai.js</code> + <code>css/nordic-ai.css</code> + <code>data/nordic-ai.json</code>) med eget navn, logo, farver, vidensgrundlag, produkter og kontaktoplysninger pr. virksomhed. Uden tilsluttet AI-model fremstår det som en FAQ-assistent. Se <code>docs/nordic-ai-modul.md</code>.</p>
         </div>
@@ -95,6 +106,7 @@
   <script src="../js/app.js"></script>
   <script src="../js/design-library.js"></script>
   <script src="../js/premium-focus.js"></script>
+  <script src="../js/signatures.js"></script>
   <script src="../components/install-prompt.js"></script>
   <script src="../js/nav.js"></script>
   <script src="../js/footer.js"></script>
@@ -102,6 +114,9 @@
     NordicPlatform.init(function (config) {
       var root = NordicPlatform.ROOT;
       var DL = NordicDesignLibrary;
+
+      NordicSignatures.philosophy('demo-philosophy', (config.signatures || {}).philosophy);
+      NordicSignatures.futureReady('demo-future-ready', (config.signatures || {}).futureReady);
 
       // Modul 8 — Premium Focus (samme konfiguration som forsiden)
       NordicPremiumFocus.render('demo-premium-focus', (config.premiumFocus || {}).home, root);

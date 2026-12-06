@@ -1,0 +1,42 @@
+/* TRICKS Signature: mørkegrøn som eksklusiv kontrast + tynd guld. Kun i disse komponenter. */
+.ns { position:relative; overflow:hidden; border-radius:26px; color:#fff; border:1px solid rgba(201,168,76,.35); }
+.ns-inner { position:relative; z-index:1; }
+.ns-eyebrow { margin:0 0 var(--space-3); color:#c9a84c; font-size:var(--fs-xs); font-weight:700; letter-spacing:.22em; text-transform:uppercase; }
+.ns-h { margin:0; font-family:var(--font-display); font-weight:800; line-height:1.12; }
+.ns-first { color:#fff; } .ns-second { color:#c9a84c; }
+
+/* Philosophy */
+.ns-philosophy { background: radial-gradient(120% 140% at 15% 0%, #12463a 0%, #0b2b22 55%, #071d17 100%); padding: clamp(2.25rem, 6vw, 4.5rem) clamp(1.5rem, 6vw, 5rem) clamp(1.5rem, 3vw, 2.25rem); text-align:left; }
+.ns-philosophy .ns-h { font-size: clamp(1.75rem, 4.2vw, 3.25rem); max-width: 22ch; }
+.ns-philosophy .ns-first, .ns-philosophy .ns-second { display:block; }
+.ns-philosophy .ns-second { margin-top:.35em; }
+.ns-wave { display:block; width:100%; height: clamp(54px, 9vw, 110px); margin: var(--space-3) 0 var(--space-2); }
+.ns-tags { list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:.4rem 0; font-size:var(--fs-sm); letter-spacing:.14em; text-transform:uppercase; color:#d6e6de; }
+.ns-tags li + li::before { content:'·'; color:#c9a84c; margin:0 .9rem; }
+
+/* Future Ready */
+.ns-future { background: linear-gradient(145deg, #0b2b22 0%, #0f3a2e 55%, #0a2a30 100%); padding: clamp(2.25rem, 6vw, 4.25rem) clamp(1.75rem, 7vw, 5.5rem); }
+.ns-future .ns-h { font-size: clamp(1.9rem, 4.6vw, 3.4rem); }
+.ns-future .ns-first, .ns-future .ns-second { display:block; }
+.ns-rule { border:0; height:1px; margin: var(--space-3) 0; max-width: 18rem; background: linear-gradient(90deg, #c9a84c, rgba(201,168,76,0)); }
+.ns-points { list-style:none; margin:0 0 var(--space-3); padding:0; display:grid; gap:.5rem; font-size: var(--fs-lg); color:#eef5f1; }
+.ns-points li::before { content:''; display:inline-block; width:.55rem; height:.55rem; margin-right:.75rem; transform:rotate(45deg); background:#c9a84c; vertical-align:.05em; }
+.ns-label { margin:0; color:#c9a84c; font-weight:700; letter-spacing:.3em; text-transform:uppercase; font-size:var(--fs-sm); }
+.ns-note { margin:var(--space-2) 0 0; font-size:var(--fs-xs); color:#b9cfc5; max-width:42rem; }
+.ns-corner { position:absolute; width: clamp(90px, 16vw, 190px); height: clamp(90px, 16vw, 190px); z-index:0; pointer-events:none; }
+.ns-corner svg { width:100%; height:100%; display:block; }
+.ns-corner-tr { top:0; right:0; }
+.ns-corner-bl { bottom:0; left:0; transform: rotate(180deg); }
+@media (max-width: 600px) {
+  .ns { border-radius:20px; }
+  .ns-tags { flex-direction:column; gap:.3rem; } .ns-tags li + li::before { display:none; }
+  .ns-points { font-size: var(--fs-base); }
+}
+
+/* Kompakt variant (forsiden): kort og luftig uden at forlænge siden unødigt */
+.ns-compact.ns-philosophy { padding: clamp(1.5rem, 3vw, 2.25rem) clamp(1.5rem, 5vw, 4rem) clamp(1.1rem, 2vw, 1.5rem); }
+.ns-compact.ns-philosophy .ns-eyebrow { margin-bottom: var(--space-2); }
+.ns-compact.ns-philosophy .ns-h { font-size: clamp(1.35rem, 2.8vw, 2.1rem); max-width: none; }
+.ns-compact.ns-philosophy .ns-second { margin-top:.2em; }
+.ns-compact .ns-wave { height: clamp(36px, 5vw, 56px); margin: var(--space-2) 0 var(--space-1); }
+.ns-compact .ns-tags { font-size: var(--fs-xs); }

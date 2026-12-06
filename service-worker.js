@@ -10,7 +10,7 @@
    ========================================================================== */
 
 const CACHE_PREFIX = 'nordic-ops-';
-const CACHE_VERSION = CACHE_PREFIX + 'v5-1-final-master';
+const CACHE_VERSION = CACHE_PREFIX + 'v5-2-signature';
 
 const SHELL_FILES = [
   './',
@@ -24,6 +24,8 @@ const SHELL_FILES = [
   './js/premium-focus.js',
   './js/portfolio.js',
   './js/ken-burns-hero.js',
+  './js/signatures.js',
+  './css/signatures.css',
   './css/ken-burns-hero.css',
   './assets/img/showcase/kystforeningen-pc-top.webp',
   './assets/img/showcase/kystforeningen-pc-bund.webp',

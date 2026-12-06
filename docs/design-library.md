@@ -248,3 +248,7 @@ Ingen af disse filer refererer til Nordic Operations-specifikt indhold
 | Ingen dekorative AI-emojis | Opfyldt i nye modul-komponenter (nav-prikker, knapper = ren CSS, ingen emojis tilføjet) |
 | Ingen kundenavne/logoer uden godkendelse | Opfyldt — ingen nye navne/logoer tilføjet |
 | Ingen påstand om ægte kundefoto | Opfyldt — se afsnit om pladsholdere ovenfor |
+
+
+## Modul 9 — Philosophy Signature / Modul 10 — Future Ready Signature (V5.2)
+`js/signatures.js` + `css/signatures.css`; tekst i `data/config.json` → `signatures`. Rene HTML/CSS/SVG-komponenter (ingen billeder), semantisk `section`/`h2`/`ul`, responsive. Mørkegrøn bruges **kun** her som eksklusiv kontrast til den blå/guld identitet. `NordicSignatures.philosophy(mountId, cfg)` og `NordicSignatures.futureReady(mountId, cfg)`.

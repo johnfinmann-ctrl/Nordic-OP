@@ -20,6 +20,7 @@
   <link rel="stylesheet" href="../css/core.css">
   <link rel="stylesheet" href="../css/responsive.css">
   <link rel="stylesheet" href="../css/premium-focus.css">
+  <link rel="stylesheet" href="../css/signatures.css">
   <link rel="stylesheet" href="../css/nordic-ai.css">
 </head>
 <body>
@@ -38,6 +39,7 @@
       <div class="card"><h3>Overdragelse</h3><p>Målet er, at løsningen kan overdrages med dokumentation, så I ikke bliver bundet.</p></div>
     </div>
     <p class="muted" style="margin-top:var(--space-3);">Ejerskabets omfang afklares konkret for hvert projekt, fx ved samarbejde med eksterne tjenester.</p></div></section>
+    <section style="padding:var(--space-3) 0;"><div class="container"><div id="future-ready"></div></div></section>
     <section class="text-center"><div class="container"><a class="btn btn-primary" href="kontakt.html">Tal med os om ejerskab</a></div></section>
   </main>
 
@@ -48,10 +50,12 @@
   <script src="../js/local-cms.js"></script>
   <script src="../js/app.js"></script>
   <script src="../js/premium-focus.js"></script>
+  <script src="../js/signatures.js"></script>
   <script src="../js/nav.js"></script>
   <script src="../js/footer.js"></script>
   <script src="../components/install-prompt.js"></script>
-  <script>NordicPlatform.init(function (config) { NordicPremiumFocus.render('focus-one', (config.premiumFocus || {}).oneSolution, NordicPlatform.ROOT); });</script>
+  <script>NordicPlatform.init(function (config) {
+      NordicSignatures.futureReady('future-ready', (config.signatures || {}).futureReady); NordicPremiumFocus.render('focus-one', (config.premiumFocus || {}).oneSolution, NordicPlatform.ROOT); });</script>
   <script src="../components/nordic-ai.js"></script>
 </body>
 </html>

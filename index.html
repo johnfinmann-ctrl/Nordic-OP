@@ -24,6 +24,7 @@
   <link rel="stylesheet" href="css/design-library.css">
   <link rel="stylesheet" href="css/portfolio.css">
   <link rel="stylesheet" href="css/ken-burns-hero.css">
+  <link rel="stylesheet" href="css/signatures.css">
   <link rel="stylesheet" href="css/premium-focus.css">
   <link rel="stylesheet" href="css/nordic-ai.css">
 </head>
@@ -51,6 +52,10 @@
       <div class="container"><div id="device-showcase"></div></div>
     </section>
 
+    <section id="filosofi" style="padding:var(--space-2) 0;">
+      <div class="container"><div id="home-philosophy"></div></div>
+    </section>
+
     <section id="projekter" class="section-warm">
       <div class="container"><div id="home-projects"></div></div>
     </section>
@@ -73,6 +78,7 @@
   <script src="js/design-library.js"></script>
   <script src="js/portfolio.js"></script>
   <script src="js/ken-burns-hero.js"></script>
+  <script src="js/signatures.js"></script>
   <script src="js/premium-focus.js"></script>
   <script src="js/nav.js"></script>
   <script src="js/footer.js"></script>
@@ -85,6 +91,8 @@
       if (config.kenBurnsHero) {
         NordicKenBurnsHero.render('kb-hero', config.kenBurnsHero, root);
       }
+
+      NordicSignatures.philosophy('home-philosophy', Object.assign({ compact: true }, (config.signatures || {}).philosophy));
 
       // ---- Premium Focus (modul 8): ejerskab · arbejdsprocesser · automatik ----
       NordicPremiumFocus.render('home-focus', (config.premiumFocus || {}).home, root);

@@ -1,37 +1,36 @@
-# Nordic Operations V5.1 – Final Master (4. december 2026)
+# Nordic Operations V5.2 – TRICKS Signature Design (5. december 2026)
 
-Versionsnummer **5.1.0**. Mål: GitHub-projektet **Nordic-OP**. Byggegrundlag: V5.0 + V4.2. Tidligere rapport: `docs/v5.0-rapport.md`.
+Versionsnummer **5.2.0**. Tidligere rapporter: `docs/v5.1-rapport.md`, `docs/v5.0-rapport.md`.
 
-## Vigtigt: de to originale GitHub-projekter var IKKE vedhæftet
-Der ankom ingen filer i denne samtale (kun tekstbeskrivelser), og GitHub er ikke koblet. Derfor er følgende **ikke** gennemført og skal efterspørges:
-1. **Det originale gyldne logo** (SVG eller PNG fra Nordic-OP, typisk `assets/…logo…`). Midlertidigt guld-tekstlogo er stadig i brug.
-2. **Kildefilerne til Nordic-OP og nordic-operations** (upload som ZIP af hvert repo), hvis en egentlig fil-for-fil-sammenlægning skal ske.
-3. **Flere autentiske billeder** til hero og Premium Story: i dag findes kun tre skærmbilleder (Kystforeningen: PC, iPad, mobil). Send gerne skærmbilleder af GolfStart, Hasnæs-appen, ReolScan m.fl. med tilladelse til at vise dem.
-4. **Oplysninger om referenceprojekter**, der stadig er skjult: DriverTalk, Djursland Matcher, Company Day, GolfStart Ebeltoft, Tange Sø Golf (selvstændigt), Lyngbygaard Golf – BegynderApp (antaget identisk med GolfStart).
+## Nyt
+- **Philosophy Signature** (Ramme 1) på forsiden, efter præsentationen af løsningerne og før projekterne. Mørkegrøn baggrund, første budskab hvid, andet guld, tynd asymmetrisk guldbølge (SVG), afrundede hjørner, "Fleksibilitet · Ejerskab · Digital frihed". Kompakt variant på forsiden.
+- **Future Ready Signature** (Ramme 2) på siden **Dit ejerskab**: mørkegrøn gradient, gyldne geometriske SVG-hjørner øverst til højre og nederst til venstre, hvid/gylden typografi, tynd gylden skillelinje, punktliste, "FUTURE READY".
+- Begge er genanvendelige HTML/CSS/SVG-komponenter (`js/signatures.js`, `css/signatures.css`), ikke billeder. Teksten ligger i `data/config.json` → `signatures`, er rigtig HTML (semantisk `section`/`h2`/`ul`) og responsiv. Tilføjet til designbiblioteket som **Modul 9 (Philosophy Signature)** og **Modul 10 (Future Ready Signature)**. Mørkegrøn bruges kun i disse komponenter.
+- **Officiel kontaktmail:** nordicoperationsdk@gmail.com (config, kontaktside, Om os, AI-svar). Ingen telefonnumre findes tilbage.
+- Cache-version `nordic-ops-v5-2-signature`; nye filer forhåndscachet. SEO, canonical, sitemap, manifest og Nordic AI uændret. Alle produkter og referenceprojekter bevaret.
 
-## Ken Burns-hero (rettet)
-- Ny hero (`js/ken-burns-hero.js`, `css/ken-burns-hero.css`) erstatter den tomme farveforløbs-hero på forsiden.
-- **5 slides** med autentiske Kystforeningen-billeder, hver med eget budskab: PC (hele siden), PC-detalje (top), mobil, iPad, PC-detalje (bund). **Billede 2 og 5 er udsnit af samme PC-skærmbillede** – ikke fem forskellige kilder; flere billeder ønskes (se ovenfor).
-- Skifter hvert **4. sekund**, blød overgang, diskret Ken Burns-zoom (1,00 → 1,06), dobbelt tynd guldramme, afrundede hjørner.
-- Pauseknap og prikker ligger **under** teksten (aldrig oven på). Prikker har 44 px touch-mål.
-- **Reduceret bevægelse:** ingen autoplay, ingen zoom (testet).
-- Billeder: separate WebP-filer, relative stier (virker under /Nordic-OP/); alle blev indlæst uden 404 på PC, iPad (820), iPhone (390) og Android (360).
-- Nordic AI-knap: på mobil kun kugle (diskret), og CTA-knapper begrænses i bredde, så de ikke dækkes. Ingen overlap målt ved kontrol af alle 5 slides på 4 skærmstørrelser.
+## Hvad der IKKE kunne gøres
+1. **Designreferencerne (de to "vedhæftede designrammer") var ikke vedhæftet** – kun et gammelt skærmbillede af Chrome Web Store kom med. Komponenterne er bygget efter din tekstbeskrivelse og skal sammenlignes med referencerne; send dem, så justerer jeg bølgeform, hjørnegeometri og proportioner.
+2. **Det originale Nordic Operations-logo kunne ikke genfindes**: ingen logofil er uploadet, og Nordic-OP-kildefilerne er ikke tilgængelige. Midlertidigt guld-tekstlogo er stadig i brug. **Upload logofilen (SVG/PNG) og/eller ZIP af Nordic-OP-repoet.**
+3. Ken Burns-hero er rettet i V5.1 (5 slides, autentiske Kystforeningen-billeder, 4 sek.). Der findes stadig kun tre kildebilleder; flere ønskes.
 
-## Øvrige ændringer i V5.1
-- Telefonnummer (pladsholder) fjernet fra config og kontaktside; kontakt via e-mail. Kontaktformularen viser fortsat ærligt, at den ikke er koblet til backend.
-- Premium Story (Om os) bruger nu det autentiske Kystforeningen-billede i stedet for en manglende fil.
-- Forside kortere på mobil (3074 px mod 3525 i V5.0); enhedssektionen skjules på små skærme, da hero allerede viser PC/iPad/mobil. PC: 2922 px (V4.2: 2874 px) – 48 px længere end V4.2.
-- Kontrast rettet på eyebrow-tekst i den lyse sektion. Cache-version: `nordic-ops-v5-1-final-master`; nye filer er forhåndscachet.
-- Admin-sider er ikke i den offentlige navigation eller footer, er `noindex` og blokeret i robots.txt.
+## Kontrol af løfter om ejerskab og overdragelse
+Jeg har **ingen adgang til kundeaftaler eller leverancedokumenter**, så løfterne kan ikke bekræftes juridisk. Det jeg kan se:
+- Teksten "Fuldt ejerskab ved overdragelse" og "Frihed til at vælge leverandør" er **kategorisk** og gengivet som angivet. Jeg har tilføjet en hedget linje under komponenten: *"Omfanget af overdragelse og ejerskab afklares for hvert projekt."* Fjern den, hvis den ikke ønskes.
+- **Støtter løftet:** statiske GitHub Pages-løsninger med åbne webstandarder (HTML/CSS/JS, ingen build); Djurslands Veteraner er tilrettelagt, så foreningen selv ejer Google-konto, Sheet og Brevo.
+- **Kræver afklaring før løftet gælder generelt:**
+  - RetailPackPro er en multi-tenant SaaS på Supabase (platformen ejes af jer; kunden får normalt ikke "fuldt ejerskab").
+  - GolfStart bruger en Cloudflare Worker til sin AI-chat (ekstern afhængighed).
+  - Flere pilotprojekter bruger Supabase eller Brevo.
+  - "Udviklet med AI" er korrekt for udviklingsprocessen, men må ikke forstås som, at produkterne indeholder AI; Nordic AI på hjemmesiden er en lokal FAQ-assistent.
+- Anbefaling: lav en kort standardtekst i tilbud og kontrakt (hvad overdrages: kildekode, domæne, data, konti, dokumentation; hvad forbliver hos Nordic Operations).
 
-## Tests (faktisk kørt, lokal server)
-- Sider/links/JS-fejl: 85/85 bestået. Crawl af alle sider og produktsider: ingen JS-fejl.
-- Nordic AI: 82/83. Den ene afvigelse er en testforudsætning (testen forventer ingen installationsbanner; den findes nu reelt).
-- Hero: 4 skærmstørrelser × 5 slides, ingen overlap, ingen 4xx, reduceret bevægelse OK.
-- Tilgængelighed (axe): forside ren; kun interne designbibliotek-etiketter (noindex-side) har kontrastfejl.
-- Pre-existing: favicon.ico 404 (SVG-favicon bruges).
-- **Ikke gennemført:** test på rigtige iPhone/Android-enheder (kun emuleret), Safari/Firefox, separat QA-underagent, live-kontrol af reference-URL'er (ingen netadgang fra værktøjet), Google Search Console-registrering.
+## Tests (faktisk kørt)
+- Sider/links/JS: 85/85. Crawl af alle sider og 8 produktsider: ingen JS-fejl. Hero: 4 skærmstørrelser, ingen overlap/404. Signaturer renderet på PC (1440), iPad (820), iPhone (390): ingen horisontal overflow, ingen JS-fejl.
+- Nordic AI: 82/83 (testforudsætning om installationsbanner).
+- Axe: forside og Dit ejerskab uden fund; kun designbibliotek-etiketter (noindex-side).
+- Forsidehøjde: PC 3236 px (V5.1: 2922; V4.2: 2874), iPhone 3419 (V5.1: 3074). Forlængelsen skyldes Ramme 1 (ønsket). Kan opvejes ved at trimme Premium Focus på forsiden, som delvist overlapper (ejerskab) – efter godkendelse.
+- Ikke gennemført: test på rigtige enheder/Safari/Firefox, QA-underagent, live-kontrol af reference-URL'er.
 
 ## Upload
-Tre pakker: `Nordic-Operations-V5.1-Final-Master.zip` (alt) samt `Upload-1-af-2` og `Upload-2-af-2` (hver ≤ 100 filer). Udpak, træk indholdet ind i en lokal klon af Nordic-OP (GitHub Desktop) eller upload pakkerne efter hinanden via GitHub → Add file → Upload files. Tag først en sikkerhedskopi. Tving derefter opdatering (PC: Ctrl+Shift+R; iPhone: ryd webstedsdata for github.io).
+Se `docs/v5.1-rapport.md` (upload-afsnit): to uploadpakker ≤ 100 filer, sikkerhedskopi først, derefter tving opdatering af cache.

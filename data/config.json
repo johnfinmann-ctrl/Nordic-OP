@@ -187,7 +187,7 @@
     "personName": "John Finmann",
     "personTitle": "Grundlægger & Direktør",
     "company": "Nordic Operations",
-    "email": "hej@nordicoperations.dk",
+    "email": "nordicoperationsdk@gmail.com",
     "linkedin": "#"
   },
   "_complianceNote": "Ikke i brug pt. Bevidst forsigtige formuleringer — se docs/v3-fundament-aendringsoversigt.md. Undgå at ændre til kategoriske claims som 'GDPR-sikret' eller 'NIS2-compliant', medmindre det er teknisk dokumenteret.",
@@ -480,5 +480,29 @@
         "h": 340
       }
     ]
+  },
+  "signatures": {
+    "philosophy": {
+      "eyebrow": "Nordic Operations",
+      "first": "Din virksomhed skal ikke tilpasse sig systemet.",
+      "second": "Systemet skal tilpasse sig dig.",
+      "tags": [
+        "Fleksibilitet",
+        "Ejerskab",
+        "Digital frihed"
+      ]
+    },
+    "futureReady": {
+      "eyebrow": "Nordic Operations",
+      "first": "Udviklet med AI.",
+      "second": "Bygget til fremtiden.",
+      "points": [
+        "Åbne webstandarder.",
+        "Fuldt ejerskab ved overdragelse.",
+        "Frihed til at vælge leverandør."
+      ],
+      "label": "Future Ready",
+      "note": "Omfanget af overdragelse og ejerskab afklares for hvert projekt."
+    }
   }
 }
