@@ -22,6 +22,7 @@ window.NordicFooter = (function () {
           '<div>' +
             '<div class="nav-logo">' + esc(config.branding.logoText) + '<span>' + esc(config.branding.logoAccent) + '</span></div>' +
             '<p style="margin-top:0.75rem;max-width:280px;">' + esc(config.footer.description) + '</p>' +
+            (config.contact && config.contact.email ? '<p class="footer-mail"><a href="mailto:' + esc(config.contact.email) + '">' + esc(config.contact.email) + '</a></p>' : '') +
           '</div>' +
           columns +
         '</div>' +

@@ -63,9 +63,9 @@
     "privacy": "Skriv ikke personoplysninger her. Samtalen gemmes ikke.",
     "thinking": "Finder svar",
     "tooFast": "Vent et øjeblik, før du stiller næste spørgsmål.",
-    "sessionLimit": "Du har stillet mange spørgsmål i denne session. Kontakt os direkte, så hjælper vi videre.",
+    "sessionLimit": "Du har stillet mange spørgsmål i denne session. Skriv til os på nordicoperationsdk@gmail.com, så hjælper vi videre.",
     "tooLong": "Spørgsmålet er for langt. Prøv at gøre det kortere.",
-    "notFound": "Det kan jeg ikke svare sikkert på ud fra vidensgrundlaget, og jeg vil ikke gætte. Kontakt os, så får du et svar fra et menneske.",
+    "notFound": "Det kan jeg ikke svare sikkert på ud fra vidensgrundlaget, og jeg vil ikke gætte. Skriv til nordicoperationsdk@gmail.com, så får du et svar fra et menneske.",
     "contactLabel": "Kontakt os",
     "contactHref": "pages/kontakt.html",
     "productLink": "Se {name}",
@@ -81,7 +81,8 @@
     },
     "priceNotStated": "Pris er ikke offentliggjort. Kontakt os for et tilbud.",
     "statusSummary": "Vi har {total} løsninger i produktregisteret: {live} aktive, {pilot} pilotklare og {development} under udvikling.",
-    "noSavings": "Jeg kan ikke oplyse konkrete besparelser eller resultater og vil ikke gætte på dem. Hvad en løsning kan give jer, vurderes i dialog."
+    "noSavings": "Jeg kan ikke oplyse konkrete besparelser eller resultater og vil ikke gætte på dem. Hvad en løsning kan give jer, vurderes i dialog.",
+    "contactEmail": "nordicoperationsdk@gmail.com"
   },
   "faq": [
     {
@@ -383,7 +384,7 @@
         "book",
         "snakke"
       ],
-      "answer": "Skriv til os på e-mail via kontaktsiden, så aftaler vi en uforpligtende gennemgang.",
+      "answer": "Kontakt foregår foreløbig kun via e-mail: nordicoperationsdk@gmail.com. Skriv kort, hvad I har brug for, så vender vi tilbage og aftaler en uforpligtende gennemgang.",
       "links": [
         {
           "label": "Kontakt os",

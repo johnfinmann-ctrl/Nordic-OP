@@ -10,7 +10,7 @@
    ========================================================================== */
 
 const CACHE_PREFIX = 'nordic-ops-';
-const CACHE_VERSION = CACHE_PREFIX + 'v5-2-signature';
+const CACHE_VERSION = CACHE_PREFIX + 'v5-3-slogan-kontakt';
 
 const SHELL_FILES = [
   './',

@@ -80,12 +80,17 @@
         </div>
 
         <div class="dl-demo-block">
-          <div class="dl-demo-label">Modul 9 — Philosophy Signature (mørkegrøn kontrast, hvid + guld, tynd asymmetrisk guldbølge)</div>
+          <div class="dl-demo-label">Modul 11 — Nordic Think New Signature (mørkegrøn, slogan, løfte, guldbølge)</div>
+          <div id="demo-think-new"></div>
+        </div>
+
+        <div class="dl-demo-block">
+          <div class="dl-demo-label">Modul 9 — Nordic Philosophy Signature (mørkegrøn kontrast, hvid + guld, tynd asymmetrisk guldbølge)</div>
           <div id="demo-philosophy"></div>
         </div>
 
         <div class="dl-demo-block">
-          <div class="dl-demo-label">Modul 10 — Future Ready Signature (mørkegrøn, gyldne geometriske hjørner, tynd skillelinje)</div>
+          <div class="dl-demo-label">Modul 10 — Nordic Future Ready Signature (mørkegrøn, gyldne geometriske hjørner, tynd skillelinje)</div>
           <div id="demo-future-ready"></div>
         </div>
 
@@ -115,6 +120,7 @@
       var root = NordicPlatform.ROOT;
       var DL = NordicDesignLibrary;
 
+      NordicSignatures.thinkNew('demo-think-new', (config.signatures || {}).thinkNew);
       NordicSignatures.philosophy('demo-philosophy', (config.signatures || {}).philosophy);
       NordicSignatures.futureReady('demo-future-ready', (config.signatures || {}).futureReady);
 

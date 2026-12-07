@@ -98,7 +98,7 @@ Kør `node server/nordic-ai-proxy/tests/proxy.test.mjs` for at gentage proxyens 
 
 - Svarmotoren er nøgleordsbaseret. Den forstår ikke frie, sammensatte spørgsmål som en rigtig model; den svarer "det kan jeg ikke svare sikkert på" frem for at gætte. Det er bevidst.
 - Den samlede døgnkvote kan overskrides med enkelte kald ved samtidige forespørgsler (tjek og tælling er to trin). Loftet er et værn, ikke en regnskabsmæssig garanti.
-- Telefonnummeret i kontaktoplysningerne i `data/config.json` er stadig pladsholderen "+45 00 00 00 00" fra tidligere version. Assistenten henviser til kontaktsiden og gentager ikke nummeret, men siden bør rettes, før den går i produktion.
+- Telefonnummeret i kontaktoplysningerne i `data/config.json` er stadig pladsholderen "(tidligere pladsholder-telefonnummer, fjernet)" fra tidligere version. Assistenten henviser til kontaktsiden og gentager ikke nummeret, men siden bør rettes, før den går i produktion.
 
 ## Kilder
 

@@ -362,9 +362,14 @@ window.NordicAI = (function () {
         });
         if ((res.links || []).length) {
           const row = el('div', 'nai-links');
+          const all = [];
           res.links.forEach((l) => {
+            all.push(l);
+            if (texts.contactEmail && l.href === texts.contactHref) all.push({ label: texts.contactEmail, href: 'mailto:' + texts.contactEmail });
+          });
+          all.forEach((l) => {
             const x = el('a', 'nai-link', l.label);
-            x.href = root + l.href;
+            x.href = /^mailto:/.test(l.href) ? l.href : root + l.href;
             row.appendChild(x);
           });
           m.appendChild(row);

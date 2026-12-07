@@ -1,12 +1,13 @@
 {
   "site": {
     "name": "Nordic Operations",
-    "tagline": "Vi udvikler. Du ejer.",
+    "tagline": "Det er tid til at tænke nyt.",
     "description": "Professionelle hjemmesider, intelligente web-apps og digitale løsninger til virksomheder, golfklubber og foreninger.",
     "url": "https://johnfinmann-ctrl.github.io/Nordic-OP/",
     "language": "da",
     "themeColor": "#07111f",
-    "organizationId": "nordic-operations"
+    "organizationId": "nordic-operations",
+    "slogan": "Det er tid til at tænke nyt."
   },
   "branding": {
     "logoText": "Nordic",
@@ -187,8 +188,7 @@
     "personName": "John Finmann",
     "personTitle": "Grundlægger & Direktør",
     "company": "Nordic Operations",
-    "email": "nordicoperationsdk@gmail.com",
-    "linkedin": "#"
+    "email": "nordicoperationsdk@gmail.com"
   },
   "_complianceNote": "Ikke i brug pt. Bevidst forsigtige formuleringer — se docs/v3-fundament-aendringsoversigt.md. Undgå at ændre til kategoriske claims som 'GDPR-sikret' eller 'NIS2-compliant', medmindre det er teknisk dokumenteret.",
   "compliance": [
@@ -353,10 +353,10 @@
   },
   "homeContact": {
     "heading": "Har I en opgave eller idé?",
-    "text": "Tag en snak med mig — helt uforpligtende.",
+    "text": "Skriv til os på e-mail – helt uforpligtende.",
     "cta": {
-      "label": "Book en uforpligtende gennemgang",
-      "href": "pages/kontakt.html"
+      "label": "nordicoperationsdk@gmail.com",
+      "href": "mailto:nordicoperationsdk@gmail.com"
     }
   },
   "premiumFocus": {
@@ -424,8 +424,8 @@
       {
         "image": "assets/img/showcase/kystforeningen-pc.webp",
         "alt": "Kystforeningen Djurslands hjemmeside på computer",
-        "heading": "Vi udvikler. Du ejer.",
-        "sub": "Professionelle hjemmesider og web-apps til virksomheder, golfklubber og foreninger.",
+        "heading": "Det er tid til at tænke nyt.",
+        "sub": "Vi udvikler. Du ejer.",
         "cta": {
           "label": "Se vores løsninger",
           "href": "pages/produkter.html"
@@ -503,6 +503,17 @@
       ],
       "label": "Future Ready",
       "note": "Omfanget af overdragelse og ejerskab afklares for hvert projekt."
+    },
+    "thinkNew": {
+      "eyebrow": "Nordic Operations",
+      "line1": "Det er tid til",
+      "line2": "at tænke nyt.",
+      "promise": "Vi udvikler. Du ejer.",
+      "tags": [
+        "Fleksibilitet",
+        "Innovation",
+        "Digital frihed"
+      ]
     }
   }
 }

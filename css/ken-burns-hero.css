@@ -42,3 +42,4 @@
 /* kortere forside: hero viser allerede PC/iPad/mobil, så enhedssektionen skjules på små skærme */
 .kb { padding: var(--space-4) 0 var(--space-2); }
 @media (max-width: 700px) { #enheder { display:none; } }
+.kb-h { text-wrap: balance; }

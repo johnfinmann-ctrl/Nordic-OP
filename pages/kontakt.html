@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kontakt | Nordic Operations</title>
-  <meta name="description" content="Book en uforpligtende samtale med Nordic Operations.">
+  <meta name="description" content="Kontakt Nordic Operations på e-mail: nordicoperationsdk@gmail.com. Skriv kort, hvad I har brug for.">
   <link rel="canonical" href="https://johnfinmann-ctrl.github.io/Nordic-OP/pages/kontakt.html">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="da_DK">
   <meta property="og:site_name" content="Nordic Operations">
   <meta property="og:title" content="Kontakt | Nordic Operations">
-  <meta property="og:description" content="Book en uforpligtende samtale med Nordic Operations.">
+  <meta property="og:description" content="Kontakt Nordic Operations på e-mail: nordicoperationsdk@gmail.com.">
   <meta property="og:url" content="https://johnfinmann-ctrl.github.io/Nordic-OP/pages/kontakt.html">
   <meta name="theme-color" content="#07111f">
   <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
@@ -51,9 +51,9 @@
             <label for="message">Beskrivelse af jeres projekt eller behov</label>
             <textarea id="message" name="message" rows="4"></textarea>
           </div>
-          <button class="btn btn-primary" type="submit" style="width:100%;">Book en uforpligtende samtale</button>
+          <button class="btn btn-primary" type="submit" style="width:100%;">Skriv til os på e-mail</button>
           <p class="muted" style="font-size:var(--fs-xs);margin-top:0.75rem;">
-            Denne formular er endnu ikke koblet til et backend-endpoint. Indtil da: brug telefon eller e-mail herover.
+            Kontakt foregår foreløbig kun via e-mail. Knappen åbner din e-mailapp med en udfyldt besked – mailen er først sendt, når du selv sender den derfra.
           </p>
         </form>
       </div>
@@ -74,9 +74,11 @@
   <script src="../js/nav.js"></script>
   <script src="../js/footer.js"></script>
   <script>
+    var contactMail = '';
     NordicPlatform.init(function (config) {
       var esc = NordicPlatform.escapeHTML;
       var c = config.contact;
+      contactMail = c.email;
       document.getElementById('contact-person').innerHTML =
         '<h3>' + esc(c.personName) + '</h3>' +
         '<p class="muted">' + esc(c.personTitle) + ' · ' + esc(c.company) + '</p>' +
@@ -85,7 +87,11 @@
 
     document.getElementById('contact-form').addEventListener('submit', function (e) {
       e.preventDefault();
-      alert('Tak! Formularen er endnu ikke koblet til et backend-endpoint — skriv venligst direkte til os på e-mail.');
+      if (!contactMail) return;
+      var f = e.target;
+      var body = (f.message.value || '') + '\n\nNavn: ' + f.name.value + '\nSvar til: ' + f.email.value;
+      // Åbner brugerens e-mailapp. Intet sendes herfra, og der vises ingen bekræftelse på afsendelse.
+      window.location.href = 'mailto:' + contactMail + '?subject=' + encodeURIComponent('Henvendelse via nordicoperations') + '&body=' + encodeURIComponent(body);
     });
   </script>
   <script src="../components/nordic-ai.js"></script>

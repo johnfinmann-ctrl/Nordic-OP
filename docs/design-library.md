@@ -252,3 +252,6 @@ Ingen af disse filer refererer til Nordic Operations-specifikt indhold
 
 ## Modul 9 — Philosophy Signature / Modul 10 — Future Ready Signature (V5.2)
 `js/signatures.js` + `css/signatures.css`; tekst i `data/config.json` → `signatures`. Rene HTML/CSS/SVG-komponenter (ingen billeder), semantisk `section`/`h2`/`ul`, responsive. Mørkegrøn bruges **kun** her som eksklusiv kontrast til den blå/guld identitet. `NordicSignatures.philosophy(mountId, cfg)` og `NordicSignatures.futureReady(mountId, cfg)`.
+
+## Modul 11 — Nordic Think New Signature (V5.3)
+`NordicSignatures.thinkNew(mountId, cfg)` – cfg: `eyebrow, line1, line2, promise, tags`. Farver: #112E27, #1C4136, guld #C9A768, lys guld #D5B475. Alle tre signaturer (Think New, Philosophy, Future Ready) deler `js/signatures.js` + `css/signatures.css` og kan genbruges i andre projekter.
