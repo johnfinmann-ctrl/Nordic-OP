@@ -255,3 +255,12 @@ Ingen af disse filer refererer til Nordic Operations-specifikt indhold
 
 ## Modul 11 — Nordic Think New Signature (V5.3)
 `NordicSignatures.thinkNew(mountId, cfg)` – cfg: `eyebrow, line1, line2, promise, tags`. Farver: #112E27, #1C4136, guld #C9A768, lys guld #D5B475. Alle tre signaturer (Think New, Philosophy, Future Ready) deler `js/signatures.js` + `css/signatures.css` og kan genbruges i andre projekter.
+
+## Modul 12 — Image Typography (V5.5)
+`NordicImageTypography.render(mountId, cfg, root)` / `.markup(cfg, root, uid, {noText})`. cfg: `word, images[{src,alt}], slogan, promise, static, ariaLabel`. SVG `clipPath` med ordet; billeder driver diskret indeni, bogstaverne står stille. Statisk visning via knap; reduceret bevægelse = statisk. Bruges som første Ken Burns-slide (`slides[0].type:'typography'`, `typography:{…}`); hero-pause stopper også animationen. Kun autentiske billeder i `images`. Filer: `js/image-typography.js`, `css/image-typography.css`.
+
+## Modul 13 — Multi Device Presentation (V5.5)
+Videreudvikling af `NordicPortfolio.renderDeviceShowcase` (ingen ekstra sektion). Alle offentlige projekter med autentiske skærmbilleder (PC/iPad/mobil) indgår; hvis flere end ét, skifter alle tre enheder synkront (pile, pause, prikker, piletaster, aria-live) med projektnavn, status og link til casen. Ét projekt = ingen kontroller. Config: `deviceShowcase {heading, text, cta, projectIds?, intervalMs}`. Ingen skærmbilleder → projektet vises ikke.
+
+## Modul 14 — Interactive Solution Circle (V5.5)
+`NordicSolutionCircle.render(mountId, cfg, root)`; cfg i `config.solutionCircle.categories[{id,label,title,description,products[id],projects[id],href,cta}]`. Produkter fra `data/products.json`, projekter fra `data/portfolio.json` (kun public). Tastatur: piletaster, Home/End. Tom kategori viser ærlig tekst. Filer: `js/solution-circle.js`, `css/solution-circle.css`. Placeret på `pages/losninger.html`.

@@ -49,7 +49,11 @@ window.NordicNav = (function () {
       links.addEventListener('click', (e) => {
         if (e.target.closest && e.target.closest('a') && links.classList.contains('is-open')) {
           const a = e.target.closest('a');
-          if (a.nextElementSibling && a.nextElementSibling.classList.contains('nav-dropdown')) return;
+          if (a.nextElementSibling && a.nextElementSibling.classList.contains('nav-dropdown')) {
+            const li = a.parentNode;
+            if (!li.classList.contains('is-open')) { e.preventDefault(); li.classList.add('is-open'); return; }
+            return;
+          }
           links.classList.remove('is-open'); toggle.setAttribute('aria-expanded', 'false');
         }
       });

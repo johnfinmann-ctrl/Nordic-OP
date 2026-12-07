@@ -64,14 +64,54 @@ window.NordicPortfolio = (function () {
   function renderDeviceShowcase(mountId, cfg, root) {
     const mount = document.getElementById(mountId); if (!mount || !cfg) return;
     return load(root).then((data) => {
-      const p = (data.projects || []).find((x) => x.id === cfg.projectId);
-      if (!p || !isPublic(p) || !hasShot(p)) { mount.innerHTML = ''; return; }
+      // V5.5: alle offentlige projekter med autentiske skærmbilleder indgår; kun hvis flere findes, skifter de synkront.
+      let list = (data.projects || []).filter((p) => isPublic(p) && hasShot(p));
+      if (cfg.projectIds) list = cfg.projectIds.map((id) => list.find((p) => p.id === id)).filter(Boolean);
+      else if (cfg.projectId) list = list.sort((a, b) => (b.id === cfg.projectId) - (a.id === cfg.projectId));
+      if (!list.length) { mount.innerHTML = ''; return; }
+      const n = list.length, multi = n > 1;
+      const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const stack = (dev, cls, w, h, label) => {
+        if (!list.some((p) => (p.screenshots || {})[dev])) return '';
+        return '<div class="np-dev ' + cls + '"><div class="np-layers">' + list.map((p, i) => {
+          const src = (p.screenshots || {})[dev];
+          return src ? '<img class="np-layer' + (i === 0 ? ' is-active' : '') + '" data-i="' + i + '" src="' + root + esc(src) + '" width="' + w + '" height="' + h + '" alt="' + esc(i === 0 ? alt(p, label) : '') + '"' + (i === 0 ? '' : ' aria-hidden="true" loading="lazy"') + ' decoding="async">' : '<span class="np-layer" data-i="' + i + '"></span>';
+        }).join('') + '</div></div>';
+      };
       mount.innerHTML = '<div class="np np-showcase">' +
         '<div><div class="np-eyebrow">' + esc(cfg.eyebrow) + '</div>' +
-        '<h2>' + esc(cfg.headingPlain) + '<br><span class="np-accent">' + esc(cfg.headingAccent) + '</span></h2>' +
+        '<h2>' + (cfg.heading ? esc(cfg.heading) : esc(cfg.headingPlain) + '<br><span class="np-accent">' + esc(cfg.headingAccent) + '</span>') + '</h2>' +
         '<p>' + esc(cfg.text) + '</p>' +
         '<a class="btn btn-primary" href="' + root + esc(cfg.cta.href) + '">' + esc(cfg.cta.label) + '</a></div>' +
-        '<div>' + devices(p, root) + '<div class="np-caption">' + esc(p.screenshotNote || '') + '</div></div></div>';
+        '<div class="np-md" role="region" aria-roledescription="karrusel" aria-label="Projekter på computer, tablet og mobil">' +
+          '<div class="np-stage">' + stack('pc', 'np-laptop', 1224, 720, 'computer') + stack('ipad', 'np-ipad', 541, 735, 'iPad') + stack('mobile', 'np-phone', 351, 712, 'mobil') + '</div>' +
+          '<div class="np-md-bar"><div class="np-md-info"><span class="np-md-name"></span> <span class="np-md-chip"></span>' +
+            '<a class="np-md-link"></a></div>' +
+            (multi ? '<div class="np-md-ctl"><button type="button" class="np-md-btn" data-d="-1" aria-label="Forrige projekt">‹</button><button type="button" class="np-md-btn np-md-pause" aria-label="Pause automatisk skift">' + (reduced ? '▶' : '❚❚') + '</button><button type="button" class="np-md-btn" data-d="1" aria-label="Næste projekt">›</button>' +
+              '<span class="np-md-dots">' + list.map((p, i) => '<button type="button" class="np-md-dot" data-i="' + i + '" aria-label="Vis ' + esc(p.name) + '"></button>').join('') + '</span></div>' : '') +
+          '</div>' +
+          '<div class="np-caption np-md-note"></div><div class="np-sr" aria-live="polite"></div></div></div>';
+      const root_ = mount.querySelector('.np-md'), name = root_.querySelector('.np-md-name'), chipEl = root_.querySelector('.np-md-chip'), link = root_.querySelector('.np-md-link'), note = root_.querySelector('.np-md-note'), sr = root_.querySelector('.np-sr');
+      let cur = 0, timer = null, paused = reduced || !multi;
+      function show(k) {
+        cur = (k + n) % n; const p = list[cur];
+        root_.querySelectorAll('.np-layer').forEach((el) => el.classList.toggle('is-active', +el.dataset.i === cur));
+        root_.querySelectorAll('.np-md-dot').forEach((d) => { const on = +d.dataset.i === cur; d.classList.toggle('is-active', on); if (on) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current'); });
+        name.textContent = p.name; chipEl.className = 'np-chip np-chip--' + p.status + ' np-md-chip'; chipEl.textContent = statusInfo(data, p).label;
+        link.textContent = 'Se casen: ' + p.name + ' →'; link.href = root + 'pages/projekt.html?id=' + encodeURIComponent(p.id);
+        note.textContent = p.screenshotNote || '';
+        sr.textContent = multi ? 'Viser ' + p.name + ' (' + (cur + 1) + ' af ' + n + ')' : '';
+      }
+      function stop() { if (timer) { clearInterval(timer); timer = null; } }
+      function start() { stop(); if (!paused && multi) timer = setInterval(() => show(cur + 1), cfg.intervalMs || 5000); }
+      root_.querySelectorAll('.np-md-btn[data-d]').forEach((b) => b.addEventListener('click', () => { show(cur + (+b.dataset.d)); start(); }));
+      root_.querySelectorAll('.np-md-dot').forEach((d) => d.addEventListener('click', () => { show(+d.dataset.i); start(); }));
+      const pb = root_.querySelector('.np-md-pause');
+      if (pb) pb.addEventListener('click', () => { paused = !paused; pb.textContent = paused ? '▶' : '❚❚'; pb.setAttribute('aria-label', (paused ? 'Afspil' : 'Pause') + ' automatisk skift'); start(); });
+      root_.addEventListener('focusin', stop); root_.addEventListener('focusout', start);
+      root_.addEventListener('keydown', (e) => { if (!multi) return; if (e.key === 'ArrowRight') { show(cur + 1); start(); } else if (e.key === 'ArrowLeft') { show(cur - 1); start(); } });
+      document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); else start(); });
+      show(0); start();
     });
   }
 

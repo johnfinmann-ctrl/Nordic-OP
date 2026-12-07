@@ -20,6 +20,7 @@
   <link rel="stylesheet" href="../css/core.css">
   <link rel="stylesheet" href="../css/responsive.css">
   <link rel="stylesheet" href="../css/premium-focus.css">
+  <link rel="stylesheet" href="../css/solution-circle.css">
   <link rel="stylesheet" href="../css/nordic-ai.css">
 </head>
 <body>
@@ -32,6 +33,7 @@
       <h1>Din hjemmeside. Din app. Én løsning.</h1>
       <p class="lead">Vælg det område, der ligner jeres behov. Vi hjælper med resten.</p>
     </div></section>
+    <section style="padding-top:0;"><div class="container"><div id="solution-circle"><noscript><p>Vælg mellem Hjemmesider, Apps, AI og Drift i oversigten herunder.</p></noscript></div></div></section>
     <section style="padding-top:0;"><div class="container"><div class="grid grid-2">
       <a class="card" href="hjemmeside.html"><h3>Hjemmesider</h3><p>Professionelle hjemmesider, som I selv kan holde opdateret.</p><span class="card-link">Læs mere →</span></a><a class="card" href="medlemsloesning.html"><h3>Medlemsløsninger</h3><p>Overblik og mindre administration for foreninger og klubber.</p><span class="card-link">Læs mere →</span></a><a class="card" href="scanapps.html"><h3>Apps & PWA</h3><p>Installerbare web-apps til hverdagens arbejdsgange.</p><span class="card-link">Læs mere →</span></a><a class="card" href="businesscase.html"><h3>Digitale værktøjer</h3><p>Værktøjer, der gør beslutninger og beregninger enklere.</p><span class="card-link">Læs mere →</span></a>
     </div></div></section>
@@ -44,11 +46,12 @@
   <script src="../api/data-source.js"></script>
   <script src="../js/local-cms.js"></script>
   <script src="../js/app.js"></script>
+  <script src="../js/solution-circle.js"></script>
   <script src="../js/premium-focus.js"></script>
   <script src="../js/nav.js"></script>
   <script src="../js/footer.js"></script>
   <script src="../components/install-prompt.js"></script>
-  <script>NordicPlatform.init(function (config) { NordicPremiumFocus.render('focus-one', (config.premiumFocus || {}).oneSolution, NordicPlatform.ROOT); });</script>
+  <script>NordicPlatform.init(function (config) { NordicSolutionCircle.render('solution-circle', config.solutionCircle, NordicPlatform.ROOT); NordicPremiumFocus.render('focus-one', (config.premiumFocus || {}).oneSolution, NordicPlatform.ROOT); });</script>
   <script src="../components/nordic-ai.js"></script>
 </body>
 </html>

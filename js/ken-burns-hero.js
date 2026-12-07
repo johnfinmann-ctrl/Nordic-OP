@@ -15,6 +15,7 @@ window.NordicKenBurnsHero = (function () {
     const slides = cfg.slides, ms = cfg.intervalMs || 4000;
     const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     let active = 0, timer = null, paused = reduced;
+    const kbEl = () => mount.querySelector('.kb');
     mount.innerHTML =
       '<div class="kb" role="region" aria-roledescription="karrusel" aria-label="Udvalgte budskaber">' +
         '<div class="kb-text">' +
@@ -30,7 +31,8 @@ window.NordicKenBurnsHero = (function () {
             '<div class="kb-dots">' + slides.map((_, i) => '<button type="button" class="kb-dot' + (i === 0 ? ' is-active' : '') + '" data-dot="' + i + '" aria-label="Vis budskab ' + (i + 1) + ' af ' + slides.length + '"></button>').join('') + '</div>' +
           '</div>' +
         '</div>' +
-        '<div class="kb-stage"><div class="kb-frame">' + slides.map((s, i) =>
+        '<div class="kb-stage"><div class="kb-frame">' + slides.map((s, i) => s.type === 'typography' && window.NordicImageTypography ?
+          '<figure class="kb-fig kb-typo' + (i === 0 ? ' is-active' : '') + '" data-i="' + i + '" role="img" aria-label="' + esc(s.alt || 'NORDIC') + '">' + window.NordicImageTypography.markup(Object.assign({}, s.typography, { static: reduced }), root, 'kb' + i, { noText: true }) + '</figure>' :
           '<figure class="kb-fig' + (i === 0 ? ' is-active' : '') + (s.fit === 'contain' ? ' kb-contain' : '') + '" data-i="' + i + '">' +
             (s.fit === 'contain' ? '<img class="kb-bg" src="' + root + esc(s.image) + '" alt="" aria-hidden="true">' : '') +
             '<img class="kb-img" src="' + root + esc(s.image) + '" width="' + (s.w || 1224) + '" height="' + (s.h || 720) + '" alt="' + esc(s.alt) + '"' + (i === 0 ? ' fetchpriority="high"' : ' loading="lazy"') + ' decoding="async">' +
@@ -50,6 +52,8 @@ window.NordicKenBurnsHero = (function () {
     dots.forEach((d) => d.addEventListener('click', () => { show(+d.dataset.dot); start(); }));
     mount.addEventListener('focusin', stop); mount.addEventListener('focusout', start);
     document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); else start(); });
+    function sync() { const k = kbEl(); if (k) k.classList.toggle('kb-paused', paused); }
+    pbtn.addEventListener('click', sync); sync();
     start();
   }
   return { render };

@@ -262,7 +262,7 @@
   transition: transform var(--transition), border-color var(--transition);
 }
 .dl-pc-card:hover { transform: translateY(-3px); border-color: var(--accent); }
-.dl-pc-card .dl-photo { min-height: 160px; border-radius: 0; }
+.dl-pc-card .dl-photo { height: auto; aspect-ratio: 16 / 9; min-height: 160px; border-radius: 0; }
 .dl-pc-body { padding: var(--space-3); }
 .dl-pc-body h3 { font-size: var(--fs-lg); margin-bottom: 0.4rem; }
 .dl-pc-desc {

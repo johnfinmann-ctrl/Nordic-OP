@@ -163,26 +163,26 @@
             "href": "pages/kontakt.html"
           }
         ]
-      },
-      {
-        "title": "Retningslinjer",
-        "links": [
-          {
-            "label": "Privatlivspolitik",
-            "href": "pages/privatliv.html"
-          },
-          {
-            "label": "Cookiepolitik",
-            "href": "pages/cookies.html"
-          },
-          {
-            "label": "AI-Etik & Compliance",
-            "href": "pages/compliance.html"
-          }
-        ]
       }
     ],
-    "copyright": "© 2026 Nordic Operations. Alle rettigheder forbeholdes. Udviklet med fokus på WCAG 2.1 & GDPR."
+    "copyright": "© 2026 Nordic Operations. Alle rettigheder forbeholdes. Udviklet med fokus på WCAG 2.1 & GDPR.",
+    "onHold_retningslinjer": {
+      "title": "Retningslinjer",
+      "links": [
+        {
+          "label": "Privatlivspolitik",
+          "href": "pages/privatliv.html"
+        },
+        {
+          "label": "Cookiepolitik",
+          "href": "pages/cookies.html"
+        },
+        {
+          "label": "AI-Etik & Compliance",
+          "href": "pages/compliance.html"
+        }
+      ]
+    }
   },
   "contact": {
     "personName": "John Finmann",
@@ -330,14 +330,14 @@
   },
   "deviceShowcase": {
     "eyebrow": "Én løsning",
-    "headingPlain": "Din hjemmeside.",
-    "headingAccent": "Din app. Én løsning.",
-    "text": "Samme indhold, samme administration – uanset om dine brugere anvender computer, tablet eller mobil.",
+    "heading": "Én løsning. Alle skærme.",
+    "text": "Computer, tablet og mobil viser samme løsning – med samme administration. Hver case viser de autentiske skærmbilleder fra projektet.",
     "cta": {
-      "label": "Se mulighederne",
-      "href": "pages/hjemmeside.html"
+      "label": "Se alle projekter",
+      "href": "pages/projekter.html"
     },
-    "projectId": "kystforeningen-djursland"
+    "projectId": "kystforeningen-djursland",
+    "intervalMs": 5000
   },
   "homeProjects": {
     "eyebrow": "Projekter",
@@ -422,8 +422,28 @@
     "caption": "Autentiske skærmbilleder af kystforeningendjursland.dk, optaget 3. december 2026.",
     "slides": [
       {
-        "image": "assets/img/showcase/kystforeningen-pc.webp",
-        "alt": "Kystforeningen Djurslands hjemmeside på computer",
+        "type": "typography",
+        "alt": "NORDIC med autentiske projektbilleder fra Kystforeningen Djursland i bogstaverne",
+        "typography": {
+          "word": "NORDIC",
+          "slogan": "Det er tid til at tænke nyt.",
+          "promise": "Vi udvikler. Du ejer.",
+          "ariaLabel": "NORDIC – Det er tid til at tænke nyt. Vi udvikler. Du ejer.",
+          "images": [
+            {
+              "src": "assets/img/showcase/kystforeningen-pc.webp",
+              "alt": "Kystforeningen Djursland på computer"
+            },
+            {
+              "src": "assets/img/showcase/kystforeningen-ipad.webp",
+              "alt": "Kystforeningen Djursland på iPad"
+            },
+            {
+              "src": "assets/img/showcase/kystforeningen-mobil.webp",
+              "alt": "Kystforeningen Djursland på mobil"
+            }
+          ]
+        },
         "heading": "Det er tid til at tænke nyt.",
         "sub": "Vi udvikler. Du ejer.",
         "cta": {
@@ -432,34 +452,20 @@
         }
       },
       {
-        "image": "assets/img/showcase/kystforeningen-pc-top.webp",
-        "alt": "Forsiden af Kystforeningen Djurslands hjemmeside",
+        "image": "assets/img/showcase/kystforeningen-pc.webp",
+        "alt": "Kystforeningen Djurslands hjemmeside på computer",
         "heading": "Din hjemmeside.",
-        "sub": "Bygget til at blive fundet – og nem at holde opdateret selv.",
+        "sub": "Nem at holde opdateret selv.",
         "cta": {
           "label": "Se hjemmesider",
           "href": "pages/hjemmeside.html"
-        },
-        "h": 520
-      },
-      {
-        "image": "assets/img/showcase/kystforeningen-mobil.webp",
-        "alt": "Kystforeningen Djurslands hjemmeside på mobil",
-        "heading": "Din app.",
-        "sub": "Samme indhold på mobilen – installerbar som app.",
-        "cta": {
-          "label": "Se apps og PWA",
-          "href": "pages/scanapps.html"
-        },
-        "fit": "contain",
-        "w": 351,
-        "h": 712
+        }
       },
       {
         "image": "assets/img/showcase/kystforeningen-ipad.webp",
         "alt": "Kystforeningen Djurslands hjemmeside på iPad",
-        "heading": "Én løsning.",
-        "sub": "Computer, tablet og mobil viser det samme – med samme administration.",
+        "heading": "Én løsning. Alle skærme.",
+        "sub": "Samme indhold på tablet – med samme administration.",
         "cta": {
           "label": "Se mulighederne",
           "href": "pages/losninger.html"
@@ -469,15 +475,17 @@
         "h": 735
       },
       {
-        "image": "assets/img/showcase/kystforeningen-pc-bund.webp",
-        "alt": "Indhold fra Kystforeningen Djurslands hjemmeside",
-        "heading": "Fra idé til digital virkelighed.",
-        "sub": "Se, hvad vi har bygget, og hvilken status hvert projekt har.",
+        "image": "assets/img/showcase/kystforeningen-mobil.webp",
+        "alt": "Kystforeningen Djurslands hjemmeside på mobil",
+        "heading": "Din app. Én løsning.",
+        "sub": "Computer, tablet og mobil viser det samme – med samme administration.",
         "cta": {
-          "label": "Se projekterne",
-          "href": "pages/projekter.html"
+          "label": "Se apps og PWA",
+          "href": "pages/scanapps.html"
         },
-        "h": 340
+        "fit": "contain",
+        "w": 351,
+        "h": 712
       }
     ]
   },
@@ -515,5 +523,102 @@
         "Digital frihed"
       ]
     }
+  },
+  "solutionCircle": {
+    "ariaLabel": "Vælg løsningsområde",
+    "categories": [
+      {
+        "id": "hjemmesider",
+        "label": "Hjemmesider",
+        "title": "Hjemmesider",
+        "description": "Professionelle hjemmesider, som I selv kan holde opdateret – med samme indhold på computer, tablet og mobil.",
+        "products": [
+          "foreningsloesninger"
+        ],
+        "projects": [
+          "kystforeningen-djursland",
+          "ebeltoft-marineforening",
+          "peter-kroyer",
+          "morten-paulsen-tange-so-golf"
+        ],
+        "href": "pages/hjemmeside.html",
+        "cta": "Se hjemmesider"
+      },
+      {
+        "id": "apps",
+        "label": "Apps",
+        "title": "Apps",
+        "description": "Installerbare web-apps (PWA) til hverdagens arbejdsgange: hurtigere registreringer og mindre papirarbejde.",
+        "products": [
+          "safetyscan",
+          "freshscan",
+          "cleantask",
+          "golf-apps"
+        ],
+        "projects": [
+          "golfstart-begyndergolf",
+          "besog-hasnaes",
+          "djurslands-veteraner",
+          "lyg-erhvervsklub",
+          "hasnaes-vejlaug"
+        ],
+        "href": "pages/scanapps.html",
+        "cta": "Se apps og PWA"
+      },
+      {
+        "id": "ai",
+        "label": "AI",
+        "title": "AI",
+        "description": "Beslutningsværktøjer og regelbaseret rådgivning, der gør et regnestykke enkelt. Hvad der er i drift, og hvad der er under udvikling, fremgår tydeligt.",
+        "products": [
+          "quick-roi",
+          "business-case-engine",
+          "leadradar",
+          "smartpack-ai"
+        ],
+        "projects": [],
+        "href": "pages/ai-agent.html",
+        "cta": "Læs om AI"
+      },
+      {
+        "id": "drift",
+        "label": "Drift",
+        "title": "Drift",
+        "description": "Værktøjer til lager, sikkerhed og eftersyn: dokumentation uden papir og med bedre overblik.",
+        "products": [
+          "corporate-screening",
+          "reolscan",
+          "layoutscan",
+          "inventoryscan"
+        ],
+        "projects": [
+          "reolscan",
+          "safetyscan",
+          "retailpackpro"
+        ],
+        "href": "pages/drift-sikkerhed.html",
+        "cta": "Se drift og sikkerhed"
+      }
+    ]
+  },
+  "imageTypography": {
+    "word": "NORDIC",
+    "slogan": "Det er tid til at tænke nyt.",
+    "promise": "Vi udvikler. Du ejer.",
+    "ariaLabel": "NORDIC – Det er tid til at tænke nyt. Vi udvikler. Du ejer.",
+    "images": [
+      {
+        "src": "assets/img/showcase/kystforeningen-pc.webp",
+        "alt": "Kystforeningen Djursland på computer"
+      },
+      {
+        "src": "assets/img/showcase/kystforeningen-ipad.webp",
+        "alt": "Kystforeningen Djursland på iPad"
+      },
+      {
+        "src": "assets/img/showcase/kystforeningen-mobil.webp",
+        "alt": "Kystforeningen Djursland på mobil"
+      }
+    ]
   }
 }

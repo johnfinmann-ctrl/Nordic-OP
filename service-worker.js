@@ -10,9 +10,10 @@
    ========================================================================== */
 
 const CACHE_PREFIX = 'nordic-ops-';
-const CACHE_VERSION = CACHE_PREFIX + 'v5-3-slogan-kontakt';
+const CACHE_VERSION = CACHE_PREFIX + 'v5-5-visual-experience';
 
 const SHELL_FILES = [
+  'js/image-typography.js', 'css/image-typography.css', 'js/solution-circle.js', 'css/solution-circle.css',
   './',
   './index.html',
   './css/core.css',
@@ -27,8 +28,6 @@ const SHELL_FILES = [
   './js/signatures.js',
   './css/signatures.css',
   './css/ken-burns-hero.css',
-  './assets/img/showcase/kystforeningen-pc-top.webp',
-  './assets/img/showcase/kystforeningen-pc-bund.webp',
   './data/portfolio.json',
   './assets/img/showcase/kystforeningen-pc.webp',
   './assets/img/showcase/kystforeningen-ipad.webp',
