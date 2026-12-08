@@ -209,60 +209,17 @@
     {
       "id": "retailpackpro",
       "name": "RetailPackPro",
-      "category": "Detail · digital pakkevejledning",
-      "tone": "green",
-      "visibility": "hold",
-      "status": "demo",
-      "statusChecked": "2026-12-04",
-      "approval": {
-        "confirmed": false,
-        "basis": "Vises som demonstration under udvikling. Ingen kundenavne vises."
-      },
-      "summary": "Digital vejledning til pakning af paller: Scan. Se. Pak.",
-      "statusText": "Demonstrationsprojekt under udvikling. Endnu ikke valideret i drift.",
-      "demo": {
-        "available": true,
-        "label": "Book en demonstration"
-      },
-      "screenshots": {},
-      "holdReason": "Fortrolig erhvervsløsning: vises kun ved personlig kontakt (V7.0).",
-      "features": []
+      "visibility": "hold"
     },
     {
       "id": "reolscan",
       "name": "ReolScan",
-      "category": "Lager · eftersyn og dokumentation",
-      "tone": "petrol",
-      "visibility": "hold",
-      "status": "pilot",
-      "statusChecked": "2026-12-04",
-      "approval": {
-        "confirmed": false,
-        "basis": "Pilotklar ifølge produktregisteret. Ingen kundenavne vises."
-      },
-      "summary": "Dokumenterede reoleftersyn — uden papir og uden bilagsrod.",
-      "statusText": "Pilotprojekt (pilotklar). Ikke en færdig standardløsning.",
-      "demo": {
-        "available": true,
-        "label": "Book en demonstration"
-      },
-      "screenshots": {},
-      "holdReason": "Fortrolig erhvervsløsning: vises kun ved personlig kontakt (V7.0).",
-      "features": []
+      "visibility": "hold"
     },
     {
       "id": "drivertalk",
       "name": "DriverTalk",
-      "category": "",
-      "visibility": "hold",
-      "holdReason": "Ingen oplysninger om DriverTalk findes i materialet (ingen beskrivelse, adresse, status eller skærmbilleder). Mangler alt.",
-      "status": "demo",
-      "statusChecked": "2026-12-04",
-      "approval": {
-        "confirmed": false
-      },
-      "summary": "",
-      "screenshots": {}
+      "visibility": "hold"
     },
     {
       "visibility": "public",
@@ -351,82 +308,29 @@
       "statusText": "Pilotprojekt under udvikling. Nyt design afventer godkendelse."
     },
     {
-      "visibility": "hold",
-      "statusChecked": "2026-12-04",
-      "approval": {
-        "confirmed": false,
-        "basis": "Ikke markeret som godkendt kundeleverance."
-      },
-      "demo": {
-        "available": true,
-        "label": "Book en demonstration"
-      },
-      "screenshots": {},
       "id": "safetyscan",
       "name": "SafetyScan",
-      "category": "Sikkerhed · rapportering",
-      "tone": "petrol",
-      "status": "demo",
-      "summary": "App til indberetning af sikkerhedsobservationer – også i flersproget demoversion.",
-      "statusText": "Demonstration, herunder en flersproget demoversion. Ikke en godkendt kundeleverance.",
-      "holdReason": "Fortrolig erhvervsløsning: vises kun ved personlig kontakt (V7.0).",
-      "features": []
+      "visibility": "hold"
     },
     {
       "id": "djursland-matcher",
       "name": "Djursland Matcher",
-      "category": "",
-      "visibility": "hold",
-      "holdReason": "Ingen oplysninger i materialet.",
-      "status": "concept",
-      "statusChecked": "2026-12-04",
-      "approval": {
-        "confirmed": false
-      },
-      "summary": "",
-      "screenshots": {}
+      "visibility": "hold"
     },
     {
       "id": "company-day",
       "name": "Company Day",
-      "category": "",
-      "visibility": "hold",
-      "holdReason": "Ingen oplysninger i materialet.",
-      "status": "concept",
-      "statusChecked": "2026-12-04",
-      "approval": {
-        "confirmed": false
-      },
-      "summary": "",
-      "screenshots": {}
+      "visibility": "hold"
     },
     {
       "id": "golfstart-ebeltoft",
       "name": "GolfStart Ebeltoft",
-      "category": "",
-      "visibility": "hold",
-      "holdReason": "Uklart om projektet findes ud over GolfStart – begyndergolf. Ingen oplysninger.",
-      "status": "concept",
-      "statusChecked": "2026-12-04",
-      "approval": {
-        "confirmed": false
-      },
-      "summary": "",
-      "screenshots": {}
+      "visibility": "hold"
     },
     {
       "id": "tange-so-golf",
       "name": "Tange Sø Golf",
-      "category": "",
-      "visibility": "hold",
-      "holdReason": "Behandlet sammen med Morten Paulsen – Tange Sø Golf. Ingen selvstændige oplysninger.",
-      "status": "concept",
-      "statusChecked": "2026-12-04",
-      "approval": {
-        "confirmed": false
-      },
-      "summary": "",
-      "screenshots": {}
+      "visibility": "hold"
     }
   ]
 }

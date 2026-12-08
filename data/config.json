@@ -769,7 +769,7 @@
         },
         {
           "t": "Transport",
-          "d": "Enklere kommunikation mellem kontor og chauffør."
+          "d": "Kommunikation mellem chauffører, lager og administration."
         },
         {
           "t": "Produktion og pakning",
@@ -805,12 +805,23 @@
         },
         {
           "name": "DriverTalk",
-          "message": "Enklere dialog mellem transportkontor og chauffør, tænkt til en travl hverdag på vejen og i lageret.",
-          "gain": "Gevinst: færre misforståelser, mindre tid på opfølgning og tydeligere kommunikation.",
+          "message": "Kommunikation på tværs af sprog.",
+          "gain": "Styrk kommunikationen mellem chauffører, lager og administration.",
           "cta": "Anmod om demonstration",
           "href": "mailto:nordicoperationsdk@gmail.com?subject=DriverTalk%20-%20anmod%20om%20demonstration"
         }
       ]
     }
+  },
+  "salesSignature": {
+    "brand": "NORDIC OPERATIONS",
+    "line1": "Se mulighederne.",
+    "line2": "Oplev forskellen.",
+    "claim": "Din udfordring. Vores kompetencer.",
+    "values": [
+      "Innovation",
+      "Fleksibilitet",
+      "Ejerskab"
+    ]
   }
 }

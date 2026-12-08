@@ -24,7 +24,7 @@
 
     banner.innerHTML =
       '<span style="flex:1;font-size:0.875rem;">Installér som app for hurtigere adgang.</span>' +
-      '<button id="install-accept" style="background:var(--accent,#c9a84c);color:#fff;border:none;' +
+      '<button id="install-accept" style="background:var(--accent,#c9a84c);color:#0c2038;border:none;' +
       'border-radius:8px;padding:0.5rem 0.9rem;font-weight:600;font-size:0.8125rem;cursor:pointer;">Installér</button>' +
       '<button id="install-dismiss" aria-label="Luk" style="background:none;border:none;color:var(--text-muted,#94a3b8);' +
       'font-size:1.1rem;cursor:pointer;line-height:1;">×</button>';

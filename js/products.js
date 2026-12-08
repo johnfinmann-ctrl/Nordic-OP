@@ -118,10 +118,10 @@ window.NordicProducts = (function () {
         '</div>' +
         '<div class="container" style="padding:var(--space-5) 0 var(--space-6);">' +
           '<div class="grid grid-2" style="margin:0 0 var(--space-5);">' +
-            '<div class="card"><h3>Problemet</h3><p>' + e(product.problem) + '</p>' +
+            '<div class="card"><h2 style="font-size:var(--fs-lg);">Problemet</h2><p>' + e(product.problem) + '</p>' +
               (product.consequence ? '<p class="muted" style="font-size:var(--fs-sm);margin:0;">' + e(product.consequence) + '</p>' : '') +
             '</div>' +
-            '<div class="card"><h3>Løsningen</h3><p style="margin:0;">' + e(product.solution) + '</p></div>' +
+            '<div class="card"><h2 style="font-size:var(--fs-lg);">Løsningen</h2><p style="margin:0;">' + e(product.solution) + '</p></div>' +
           '</div>' +
 
           '<h2>Det får I ud af det</h2>' +
@@ -162,6 +162,8 @@ window.NordicProducts = (function () {
           badges: [product.statusLabel],
           cta: { label: product.contactCta, href: 'pages/kontakt.html?product=' + product.id }
         });
+        var hh = document.querySelector('#product-business-split h2, #product-business-split h3');
+        if (hh) { var h1 = document.createElement('h1'); h1.className = hh.className; h1.setAttribute('style', hh.getAttribute('style') || ''); h1.innerHTML = hh.innerHTML; hh.replaceWith(h1); }
       } else {
         const split = document.getElementById('product-business-split');
         if (split) {

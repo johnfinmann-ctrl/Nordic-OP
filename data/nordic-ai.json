@@ -70,12 +70,12 @@
     "contactHref": "pages/kontakt.html",
     "productLink": "Se {name}",
     "statusLabels": {
-      "live": "Aktiv løsning",
+      "live": "Demonstration på forespørgsel",
       "pilot": "Pilotklar",
       "development": "Under udvikling"
     },
     "statusNotes": {
-      "live": "Aktiv løsning.",
+      "live": "Kan demonstreres ved personlig kontakt.",
       "pilot": "Pilotklar: kan afprøves i et pilotforløb, men er endnu ikke en færdig standardløsning.",
       "development": "Under udvikling: endnu ikke en færdig løsning."
     },

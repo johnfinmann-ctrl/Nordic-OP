@@ -19,11 +19,12 @@
   <style>
     .dl-demo-block { margin-bottom: var(--space-5); }
     .dl-demo-label {
-      font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--text-dim);
+      font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--text-muted);
       text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: var(--space-2);
     }
   </style>
   <link rel="stylesheet" href="../css/nordic-ai.css">
+  <link rel="stylesheet" href="../css/sales-signature.css">
 </head>
 <body>
 
@@ -98,6 +99,11 @@
         </div>
 
         <div class="dl-demo-block">
+          <div class="dl-demo-label">Modul 15 — Nordic Sales Signature (V7.1: #112E27, guld #C9A768 / #D5B475, asymmetrisk guldbølge)</div>
+          <div id="demo-sales-signature"></div>
+        </div>
+
+        <div class="dl-demo-block">
           <div class="dl-demo-label">Modul 12 — Image Typography (NORDIC med autentiske projektbilleder i bogstaverne, statisk visning kan vælges)</div>
           <div id="demo-image-typography"></div>
         </div>
@@ -130,6 +136,7 @@
   <script src="../js/design-library.js"></script>
   <script src="../js/premium-focus.js"></script>
   <script src="../js/signatures.js"></script>
+  <script src="../js/sales-signature.js"></script>
   <script src="../js/portfolio.js"></script>
   <script src="../js/image-typography.js"></script>
   <script src="../js/solution-circle.js"></script>
@@ -142,6 +149,7 @@
       var DL = NordicDesignLibrary;
 
       NordicImageTypography.render('demo-image-typography', config.imageTypography, root);
+      NordicSalesSignature.render('demo-sales-signature', config.salesSignature);
       NordicPortfolio.renderDeviceShowcase('demo-multi-device', config.deviceShowcase, root);
       NordicSolutionCircle.render('demo-solution-circle', config.solutionCircle, root);
       NordicSignatures.thinkNew('demo-think-new', (config.signatures || {}).thinkNew);

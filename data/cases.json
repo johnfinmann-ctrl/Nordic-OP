@@ -4,41 +4,41 @@
       "id": "anlaegsvirksomhed",
       "name": "Anlægsvirksomhed",
       "status": "live",
-      "statusLabel": "Aktiv løsning",
-      "summary": "Digital pladsstyring direkte fra marken.",
-      "description": "En mobil arbejdsgang til pladsstyring erstattede papirbaserede rutiner med digital registrering direkte fra marken."
+      "statusLabel": "Eksempelscenarie",
+      "summary": "Eksempel: digital pladsstyring fra marken.",
+      "description": "Et eksempel på, hvordan papirbaserede rutiner kan erstattes af digital registrering i marken."
     },
     {
       "id": "politisk-lokalforening",
       "name": "Politisk lokalforening",
       "status": "live",
-      "statusLabel": "Aktiv løsning",
-      "summary": "Samlet kampagneportal og strategimateriale.",
-      "description": "En samlet kampagneportal og strategipakke til forberedelse af kommunalvalg, inklusive analyse, kandidatpipeline og kommunikationsmateriale."
+      "statusLabel": "Eksempelscenarie",
+      "summary": "Eksempel: samlet kampagneportal.",
+      "description": "Et eksempel på en samlet portal til kampagne og kommunikation før et valg."
     },
     {
       "id": "golfklub",
       "name": "Golfklub",
       "status": "live",
-      "statusLabel": "Aktiv løsning",
-      "summary": "Digital baneguide og medlemsdashboard.",
-      "description": "En fuld digital platform med baneguide, medlemsdashboard og bestillingsløsning til klubbens café."
+      "statusLabel": "Eksempelscenarie",
+      "summary": "Eksempel: digital baneguide og medlemsoverblik.",
+      "description": "Et eksempel på en digital platform med baneguide og medlemsfunktioner til en golfklub."
     },
     {
       "id": "safetyscan-suite",
       "name": "SafetyScan Suite",
       "status": "upcoming",
-      "statusLabel": "Kommer snart",
-      "summary": "Udrulning i industriel skala.",
-      "description": "Udvidelse af SafetyScan til flerlokations-drift med central rapportering."
+      "statusLabel": "Idé",
+      "summary": "Idé under overvejelse.",
+      "description": "Idé: SafetyScan til flere lokationer. Ikke en færdig løsning."
     },
     {
       "id": "freshscan-core",
       "name": "FreshScan Core",
       "status": "upcoming",
-      "statusLabel": "Kommer snart",
-      "summary": "Opgraderet prognosemodel til logistiksegmentet.",
-      "description": "En ny, AI-drevet prognosemodel til FreshScan målrettet det bredere logistikled."
+      "statusLabel": "Idé",
+      "summary": "Idé under overvejelse.",
+      "description": "Idé: videreudvikling af FreshScan. Ikke en færdig løsning."
     }
   ]
 }

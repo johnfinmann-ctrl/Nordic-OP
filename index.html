@@ -28,6 +28,7 @@
   <link rel="stylesheet" href="css/image-typography.css">
   <link rel="stylesheet" href="css/home-v6.css">
   <link rel="stylesheet" href="css/audience.css">
+  <link rel="stylesheet" href="css/sales-signature.css">
   <link rel="stylesheet" href="css/nordic-ai.css">
 </head>
 <body>
@@ -57,6 +58,10 @@
       <div class="container"><div id="home-philosophy"></div></div>
     </section>
 
+    <section id="signatur" style="padding:var(--space-3) 0;" aria-label="Nordic Operations">
+      <div class="container"><div id="sales-signature"></div></div>
+    </section>
+
     <section id="kontakt" class="section-warm hv-sec">
       <div class="container text-center">
         <h2 class="hv-h" id="hc-h"></h2>
@@ -80,6 +85,7 @@
   <script src="js/image-typography.js"></script>
   <script src="js/ken-burns-hero.js"></script>
   <script src="js/signatures.js"></script>
+  <script src="js/sales-signature.js"></script>
   <script src="js/nav.js"></script>
   <script src="js/footer.js"></script>
   <script src="components/install-prompt.js"></script>
@@ -93,6 +99,8 @@
       }
 
       NordicSignatures.philosophy('home-philosophy', Object.assign({ compact: true }, (config.signatures || {}).philosophy));
+
+      NordicSalesSignature.render('sales-signature', config.salesSignature);
 
       // V7.0 Nordic Sales Experience: målgrupper · Philosophy · kontakt
       var esc = NordicPlatform.escapeHTML, au = config.homeAudiences || {}, hc = config.homeContact || {};
