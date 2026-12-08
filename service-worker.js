@@ -10,7 +10,7 @@
    ========================================================================== */
 
 const CACHE_PREFIX = 'nordic-ops-';
-const CACHE_VERSION = CACHE_PREFIX + 'v6-0-nordic-simplicity';
+const CACHE_VERSION = CACHE_PREFIX + 'v7-0-sales-experience';
 
 const SHELL_FILES = [
   'js/image-typography.js', 'css/image-typography.css', 'css/home-v6.css', 'js/solution-circle.js', 'css/solution-circle.css',
@@ -33,6 +33,8 @@ const SHELL_FILES = [
   './assets/img/showcase/kystforeningen-ipad.webp',
   './assets/img/showcase/kystforeningen-mobil.webp',
   './pages/projekter.html',
+  './pages/golf.html', './pages/foreninger.html', './pages/virksomheder.html',
+  './js/audience.js', './css/audience.css',
   './pages/losninger.html',
   './pages/dit-ejerskab.html',
   './assets/icons/icon-192.png',

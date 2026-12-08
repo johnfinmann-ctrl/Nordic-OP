@@ -43,6 +43,18 @@
         "href": "pages/losninger.html",
         "children": [
           {
+            "label": "Golf",
+            "href": "pages/golf.html"
+          },
+          {
+            "label": "Foreninger",
+            "href": "pages/foreninger.html"
+          },
+          {
+            "label": "Virksomheder & SMV",
+            "href": "pages/virksomheder.html"
+          },
+          {
             "label": "Hjemmesider",
             "href": "pages/hjemmeside.html"
           },
@@ -334,11 +346,15 @@
     ]
   },
   "homeContact": {
-    "heading": "Har I en opgave eller idé?",
-    "text": "Skriv til os – helt uforpligtende.",
+    "heading": "Din idé. Vores løsning.",
+    "text": "Fra idé til digital virkelighed.",
     "cta": {
-      "label": "nordicoperationsdk@gmail.com",
-      "href": "mailto:nordicoperationsdk@gmail.com"
+      "label": "Book en demonstration",
+      "href": "mailto:nordicoperationsdk@gmail.com?subject=Book%20en%20demonstration&body=Hej%20Nordic%20Operations%2C%0D%0A%0D%0AJeg%20vil%20gerne%20booke%20en%20demonstration.%0D%0A%0D%0ANavn%3A%20%0D%0AVirksomhed%2Fforening%3A%20%0D%0AHvad%20vil%20I%20gerne%20se%3F%20"
+    },
+    "secondary": {
+      "label": "Lad os tale om din idé",
+      "href": "mailto:nordicoperationsdk@gmail.com?subject=Lad%20os%20tale%20om%20min%20id%C3%A9"
     }
   },
   "premiumFocus": {
@@ -429,18 +445,18 @@
         "heading": "Det er tid til at tænke nyt.",
         "sub": "Vi udvikler. Du ejer.",
         "cta": {
-          "label": "Se løsninger",
-          "href": "pages/produkter.html"
+          "label": "Se mulighederne",
+          "href": "index.html#malgrupper"
         }
       },
       {
         "image": "assets/img/showcase/kystforeningen-pc.webp",
         "alt": "Kystforeningen Djurslands hjemmeside på computer",
-        "heading": "Din hjemmeside.",
-        "sub": "Nem at holde opdateret selv.",
+        "heading": "Din idé. Vores løsning.",
+        "sub": "Fra idé til digital virkelighed.",
         "cta": {
-          "label": "Hjemmesider",
-          "href": "pages/hjemmeside.html"
+          "label": "Bliv inspireret",
+          "href": "pages/projekter.html"
         }
       },
       {
@@ -454,8 +470,8 @@
         "heading": "Én løsning. Alle skærme.",
         "sub": "Samme løsning på computer, tablet og mobil.",
         "cta": {
-          "label": "Se projekter",
-          "href": "pages/projekter.html"
+          "label": "Bliv inspireret",
+          "href": "pages/foreninger.html"
         }
       }
     ]
@@ -620,6 +636,181 @@
     "link": {
       "label": "Læs om ejerskab",
       "href": "pages/dit-ejerskab.html"
+    }
+  },
+  "demoMailto": "mailto:nordicoperationsdk@gmail.com?subject=Book%20en%20demonstration&body=Hej%20Nordic%20Operations%2C%0D%0A%0D%0AJeg%20vil%20gerne%20booke%20en%20demonstration.%0D%0A%0D%0ANavn%3A%20%0D%0AVirksomhed%2Fforening%3A%20%0D%0AHvad%20vil%20I%20gerne%20se%3F%20",
+  "homeAudiences": {
+    "eyebrow": "Hvem er du?",
+    "heading": "Find din løsning",
+    "items": [
+      {
+        "id": "golf",
+        "title": "Golfklubber og golfprofessionelle",
+        "text": "Trænerhjemmesider, nye medlemmer og klubkommunikation.",
+        "href": "pages/golf.html",
+        "cta": "Bliv inspireret"
+      },
+      {
+        "id": "foreninger",
+        "title": "Foreninger og organisationer",
+        "text": "Hjemmeside, nyheder, tilmelding og app – samlet.",
+        "href": "pages/foreninger.html",
+        "cta": "Bliv inspireret",
+        "image": "assets/img/showcase/kystforeningen-pc.webp",
+        "imageAlt": "Kystforeningen Djursland på computer"
+      },
+      {
+        "id": "virksomheder",
+        "title": "Virksomheder og SMV",
+        "text": "Mindre papirarbejde og bedre overblik i hverdagen.",
+        "href": "pages/virksomheder.html",
+        "cta": "Bliv inspireret"
+      }
+    ]
+  },
+  "confidentialNote": "Fortrolige funktioner og detaljerede demonstrationer viser vi ved personlig kontakt.",
+  "audiences": {
+    "golf": {
+      "eyebrow": "Golfklubber og golfprofessionelle",
+      "h1": "Mere golf. Mindre administration.",
+      "lead": "Synlige trænere, flere medlemmer og bedre klubkommunikation.",
+      "caps": [
+        {
+          "t": "Trænerhjemmesider",
+          "d": "Personlig profil, tilbud og booking-henvendelser."
+        },
+        {
+          "t": "Medlemsrekruttering",
+          "d": "Et tydeligt forløb for nye golfspillere."
+        },
+        {
+          "t": "Arrangementer",
+          "d": "Tilmelding og information samlet ét sted."
+        },
+        {
+          "t": "Erhvervsnetværk",
+          "d": "Kalender og tilmelding for klubbens samarbejdspartnere."
+        },
+        {
+          "t": "Sponsorer",
+          "d": "Synlighed for dem, der støtter klubben."
+        },
+        {
+          "t": "Klubkommunikation",
+          "d": "Nyheder og beskeder, der når frem."
+        }
+      ],
+      "projects": [
+        "peter-kroyer",
+        "morten-paulsen-tange-so-golf",
+        "golfstart-begyndergolf",
+        "lyg-erhvervsklub"
+      ],
+      "refHeading": "Eksempler fra golfens verden",
+      "ctaLabel": "Book en demonstration"
+    },
+    "foreninger": {
+      "eyebrow": "Foreninger og organisationer",
+      "h1": "Én forening. Alle skærme.",
+      "lead": "Professionel hjemmeside og enkel medlemskommunikation – på computer, tablet og mobil.",
+      "showcase": true,
+      "caps": [
+        {
+          "t": "Professionel hjemmeside",
+          "d": "Et godt første indtryk af foreningen."
+        },
+        {
+          "t": "Medlemskommunikation",
+          "d": "Nyheder og beskeder uden manuelt arbejde."
+        },
+        {
+          "t": "Arrangementer",
+          "d": "Overblik over det, der sker."
+        },
+        {
+          "t": "Nyheder",
+          "d": "Nemt at opdatere – af frivillige."
+        },
+        {
+          "t": "Tilmelding",
+          "d": "Medlemmer tilmelder sig selv."
+        },
+        {
+          "t": "Dokumenter",
+          "d": "Referater og vedtægter samlet ét sted."
+        },
+        {
+          "t": "Installation som app",
+          "d": "Foreningen på medlemmernes startskærm."
+        }
+      ],
+      "projects": [
+        "kystforeningen-djursland",
+        "ebeltoft-marineforening",
+        "djurslands-veteraner",
+        "hasnaes-vejlaug",
+        "besog-hasnaes"
+      ],
+      "refHeading": "Eksempler fra foreningslivet",
+      "ctaLabel": "Book en demonstration"
+    },
+    "virksomheder": {
+      "eyebrow": "Virksomheder og SMV",
+      "h1": "Færre fejl. Mere overblik.",
+      "lead": "Digitale arbejdsprocesser, der virker dér, hvor arbejdet udføres.",
+      "caps": [
+        {
+          "t": "Lager og logistik",
+          "d": "Bedre overblik over pladser, reoler og eftersyn."
+        },
+        {
+          "t": "Kvalitet og sikkerhed",
+          "d": "Observationer og eftersyn dokumenteret på stedet."
+        },
+        {
+          "t": "Transport",
+          "d": "Enklere kommunikation mellem kontor og chauffør."
+        },
+        {
+          "t": "Produktion og pakning",
+          "d": "Ens vejledning til alle medarbejdere."
+        },
+        {
+          "t": "Administration",
+          "d": "Færre manuelle registreringer og mindre bilagsrod."
+        },
+        {
+          "t": "Tablets og smartphones",
+          "d": "Værktøjer, der er nemme at tage i brug."
+        }
+      ],
+      "projects": [],
+      "note": "Vi viser ikke detaljer offentligt. Demonstration sker ved personlig kontakt.",
+      "ctaLabel": "Book en demonstration",
+      "productsHeading": "Centrale eksempler",
+      "productCards": [
+        {
+          "name": "SafetyScan",
+          "message": "Sikkerhedsobservationer samlet ét sted, så arbejdsmiljøet kan følges op uden papirbunker og tabte sedler.",
+          "gain": "Gevinst: bedre overblik, hurtigere opfølgning og dokumentation, når den skal bruges.",
+          "cta": "Anmod om demonstration",
+          "href": "mailto:nordicoperationsdk@gmail.com?subject=SafetyScan%20-%20anmod%20om%20demonstration"
+        },
+        {
+          "name": "ReolScan",
+          "message": "Dokumenterede reoleftersyn til lager og logistik, uden papir og bilagsrod, så ansvar og status er tydeligt.",
+          "gain": "Gevinst: ensartede eftersyn, sporbarhed og mindre administration i hverdagen.",
+          "cta": "Anmod om demonstration",
+          "href": "mailto:nordicoperationsdk@gmail.com?subject=ReolScan%20-%20anmod%20om%20demonstration"
+        },
+        {
+          "name": "DriverTalk",
+          "message": "Enklere dialog mellem transportkontor og chauffør, tænkt til en travl hverdag på vejen og i lageret.",
+          "gain": "Gevinst: færre misforståelser, mindre tid på opfølgning og tydeligere kommunikation.",
+          "cta": "Anmod om demonstration",
+          "href": "mailto:nordicoperationsdk@gmail.com?subject=DriverTalk%20-%20anmod%20om%20demonstration"
+        }
+      ]
     }
   }
 }

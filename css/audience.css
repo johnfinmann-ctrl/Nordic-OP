@@ -1,0 +1,38 @@
+/* V7.0 målgruppesider og forsidens målgruppekort */
+.av-hero { padding-bottom: var(--space-3); }
+.av-sec { padding: var(--space-4) 0; }
+.av-h { margin:0 0 var(--space-2); font-size:clamp(1.4rem,4vw,2rem); }
+.av-caps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:var(--space-2); }
+.av-cap { padding:1rem 1.1rem; border-radius:18px; border:1px solid rgba(201,168,76,.4); border-top:3px solid #C9A768; background:linear-gradient(160deg,#112E27,#0c2038); }
+.av-cap h3 { margin:0 0 .25rem; font-size:1.05rem; color:#D5B475; }
+.av-cap p { margin:0; font-size:var(--fs-sm); color:#e7efe9; }
+.av-note { margin:0 0 var(--space-2); font-size:var(--fs-sm); color:#43506a; }
+.av-conf { margin:var(--space-3) 0 0; font-size:var(--fs-sm); color:#43506a; border-left:3px solid #C9A768; padding-left:.8rem; }
+.section-warm .av-h { color:#0c2038; }
+.ha-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:var(--space-2); }
+.ha-card { display:flex; flex-direction:column; border-radius:22px; overflow:hidden; text-decoration:none; background:#fff; color:#0c2038; border:1px solid #e3d9bf; border-top:3px solid #C9A768; box-shadow:0 2px 10px rgba(12,32,56,.06); transition:transform .2s ease; }
+.ha-card:hover { transform:translateY(-2px); }
+.ha-card:focus-visible { outline:2px solid #0b2d36; outline-offset:3px; }
+.ha-img { aspect-ratio:16/9; background:#0c2038; } .ha-img img { width:100%; height:100%; object-fit:cover; object-position:top center; display:block; }
+.ha-body { padding:1rem 1.1rem 1.1rem; display:flex; flex-direction:column; gap:.3rem; flex:1; }
+.ha-body h3 { margin:0; font-size:1.15rem; line-height:1.2; color:#0c2038; }
+.ha-body p { margin:0; font-size:var(--fs-sm); color:#43506a; }
+.ha-go { margin-top:auto; padding-top:.5rem; font-weight:700; color:#0b2d36; min-height:44px; display:flex; align-items:flex-end; }
+@media (max-width:860px) { .av-caps { grid-template-columns:repeat(2,minmax(0,1fr)); } .ha-grid { grid-template-columns:1fr; } .ha-card { flex-direction:row; } .ha-img { flex:0 0 36%; aspect-ratio:auto; } }
+@media (max-width:520px) { .av-cap { padding:.8rem .85rem; } .av-cap h3 { font-size:.95rem; } .ha-body { padding:.75rem .9rem; } .ha-body h3 { font-size:1.02rem; } }
+@media (prefers-reduced-motion: reduce) { .ha-card { transition:none; } }
+
+.av-prods { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:var(--space-2); margin-bottom:var(--space-2); }
+.av-prod { display:flex; flex-direction:column; gap:.5rem; padding:1.1rem 1.2rem; border-radius:18px; border:1px solid rgba(201,168,76,.4); border-top:3px solid #C9A768; background:linear-gradient(160deg,#0c2038,#112E27); color:#e7efe9; }
+.av-prod h3 { margin:0; color:#D5B475; font-size:1.2rem; }
+.av-prod p { margin:0; font-size:var(--fs-sm); }
+.av-prod .av-gain { color:#fff; font-weight:600; }
+.av-prod .btn { margin-top:auto; align-self:flex-start; }
+@media (max-width:860px) { .av-prods { grid-template-columns:1fr; } }
+.av-cap h3, .av-prod h3 { overflow-wrap:break-word; hyphens:auto; }
+@media (max-width:520px) { .av-cap h3 { font-size:.88rem; } .av-caps { gap:.6rem; } }
+@media (min-width:1200px) { #malgrupper .container { max-width:1080px; } }
+.section-warm .av-prod p { color:#e7efe9; }
+.section-warm .av-prod .av-gain { color:#fff; }
+.section-warm .av-prod .btn.btn-secondary { background:#C9A768; color:#0c2038; border-color:#C9A768; font-weight:700; }
+.section-warm .av-prod .btn.btn-secondary:hover { background:#D5B475; }

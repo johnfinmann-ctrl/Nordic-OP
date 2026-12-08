@@ -27,6 +27,7 @@
   <link rel="stylesheet" href="css/signatures.css">
   <link rel="stylesheet" href="css/image-typography.css">
   <link rel="stylesheet" href="css/home-v6.css">
+  <link rel="stylesheet" href="css/audience.css">
   <link rel="stylesheet" href="css/nordic-ai.css">
 </head>
 <body>
@@ -45,23 +46,11 @@
       </div>
     </section>
 
-    <section id="loefte" class="hv-promise" aria-labelledby="loefte-h">
-      <div class="container hv-promise-in">
-        <h2 id="loefte-h"></h2>
-        <p></p>
-        <a class="hv-link" href="#"></a>
-      </div>
-    </section>
-
-    <section id="kategorier" class="section-warm hv-sec" aria-labelledby="kat-h">
+    <section id="malgrupper" class="section-warm hv-sec" aria-labelledby="mg-h">
       <div class="container">
-        <h2 id="kat-h" class="hv-h">Det hjælper vi med</h2>
-        <div class="hv-cats" id="home-cats"></div>
+        <h2 id="mg-h" class="hv-h"></h2>
+        <div class="ha-grid" id="home-aud"></div>
       </div>
-    </section>
-
-    <section id="projekter" class="section-warm hv-sec hv-sec--proj">
-      <div class="container"><div id="home-projects"></div></div>
     </section>
 
     <section id="filosofi" style="padding:var(--space-3) 0;">
@@ -72,7 +61,10 @@
       <div class="container text-center">
         <h2 class="hv-h" id="hc-h"></h2>
         <p id="hc-p" style="max-width:480px;margin:0 auto var(--space-2);"></p>
-        <a class="btn btn-primary" id="hc-a" href="#"></a>
+        <div class="btn-row" style="justify-content:center">
+          <a class="btn btn-primary" id="hc-a" href="#"></a>
+          <a class="btn btn-secondary" id="hc-b" href="#"></a>
+        </div>
       </div>
     </section>
   </main>
@@ -102,19 +94,18 @@
 
       NordicSignatures.philosophy('home-philosophy', Object.assign({ compact: true }, (config.signatures || {}).philosophy));
 
-      // V6.0 Nordic Simplicity: løfte · fire kategorier · udvalgte projekter · kontakt
-      var esc = NordicPlatform.escapeHTML, pr = config.homePromise || {}, hc = config.homeContact || {};
-      var ps = document.getElementById('loefte');
-      ps.querySelector('h2').textContent = pr.heading || '';
-      ps.querySelector('p').textContent = pr.text || '';
-      var pl = ps.querySelector('a'); if (pr.link) { pl.textContent = pr.link.label + ' →'; pl.href = root + pr.link.href; } else pl.remove();
-      document.getElementById('home-cats').innerHTML = (config.homeCategories || []).map(function (c) {
-        return '<a class="hv-cat" href="' + root + esc(c.href) + '"><span class="hv-cat-t">' + esc(c.title) + '</span><span class="hv-cat-d">' + esc(c.text) + '</span><span class="hv-cat-go" aria-hidden="true">→</span></a>';
+      // V7.0 Nordic Sales Experience: målgrupper · Philosophy · kontakt
+      var esc = NordicPlatform.escapeHTML, au = config.homeAudiences || {}, hc = config.homeContact || {};
+      document.getElementById('mg-h').textContent = au.heading || '';
+      document.getElementById('home-aud').innerHTML = (au.items || []).map(function (c) {
+        return '<a class="ha-card" href="' + root + esc(c.href) + '">' +
+          (c.image ? '<span class="ha-img"><img src="' + root + esc(c.image) + '" width="1224" height="720" alt="' + esc(c.imageAlt || '') + '" loading="lazy" decoding="async"></span>' : '') +
+          '<span class="ha-body"><h3>' + esc(c.title) + '</h3><p>' + esc(c.text) + '</p><span class="ha-go">' + esc(c.cta) + ' <span aria-hidden="true">&nbsp;→</span></span></span></a>';
       }).join('');
-      NordicPortfolio.renderHomeProjects('home-projects', config.homeProjects, root);
       document.getElementById('hc-h').textContent = hc.heading || '';
       document.getElementById('hc-p').textContent = hc.text || '';
       var ca = document.getElementById('hc-a'); ca.textContent = (hc.cta || {}).label || ''; ca.href = (hc.cta || {}).href || '#';
+      var cb = document.getElementById('hc-b'); cb.textContent = (hc.secondary || {}).label || ''; cb.href = (hc.secondary || {}).href || '#';
 
       // ---- Campaign Popup (modul 4) — kun hvis eksplicit aktiveret i config ----
       if (config.campaignPopup) {

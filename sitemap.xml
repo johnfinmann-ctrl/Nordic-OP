@@ -85,11 +85,11 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/projekt.html?id=retailpackpro</loc>
+    
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/projekt.html?id=reolscan</loc>
+    
     <priority>0.6</priority>
   </url>
   <url>
@@ -105,7 +105,16 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/projekt.html?id=safetyscan</loc>
+    
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/golf.html</loc>
+  </url>
+  <url>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/foreninger.html</loc>
+  </url>
+  <url>
+    <loc>https://johnfinmann-ctrl.github.io/Nordic-OP/pages/virksomheder.html</loc>
   </url>
 </urlset>

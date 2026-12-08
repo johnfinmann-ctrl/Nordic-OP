@@ -138,6 +138,15 @@ window.NordicPortfolio = (function () {
     });
   }
 
+  function renderProjectCards(mountId, ids, root) {
+    const mount = document.getElementById(mountId); if (!mount) return Promise.resolve();
+    return load(root).then((data) => {
+      const all = (data.projects || []).filter(isPublic);
+      const picked = (ids || []).map((id) => all.find((p) => p.id === id)).filter(Boolean);
+      mount.innerHTML = picked.length ? '<div class="np"><div class="np-cards np-cards--list">' + picked.map((p) => card(data, p, root)).join('') + '</div></div>' : '';
+    });
+  }
+
   function renderList(mountId, root) {
     const mount = document.getElementById(mountId); if (!mount) return;
     return load(root).then((data) => {
@@ -195,5 +204,5 @@ window.NordicPortfolio = (function () {
     });
   }
 
-  return { renderDeviceShowcase, renderHomeProjects, renderList, renderDetail, _isPublic: isPublic };
+  return { renderDeviceShowcase, renderProjectCards, renderHomeProjects, renderList, renderDetail, _isPublic: isPublic };
 })();

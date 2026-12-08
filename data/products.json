@@ -23,12 +23,7 @@
         "Konkret handlingsplan",
         "Dokumentation klar til brug"
       ],
-      "features": [
-        "Driftsinspektioner",
-        "Reol- og lagereftersyn",
-        "Tilfredshedsundersøgelser",
-        "Kurser for SMV'er"
-      ],
+      "features": [],
       "audience": "Velegnet til produktionsvirksomheder, lager- og logistikcentre samt andre SMV'er, der ønsker et uvildigt eftersyn.",
       "screenshots": [],
       "contactCta": "Hør nærmere om Corporate Screening"
@@ -50,13 +45,7 @@
       "featured": true,
       "problem": "Sikkerhedsrunderinger på papir bliver glemt eller umulige at finde igen, når arbejdstilsynet eller en kunde spørger efter dokumentation.",
       "solution": "Jeg har set for mange sikkerhedstjek ende i en skuffe, ingen åbner igen. SafetyScan gør det til en vane: registrér, dokumentér og eskalér afvigelser på under et minut — direkte fra mobilen.",
-      "features": [
-        "Mobiloptimerede sikkerhedstjek med foto-dokumentation",
-        "Automatisk eskalering af kritiske afvigelser",
-        "Fuld historik og revisionsspor",
-        "PIN-gated manager-visning adskilt fra medarbejdervisning",
-        "Virker også, hvor der ikke er netværk"
-      ],
+      "features": [],
       "audience": "Velegnet til produktionsvirksomheder, lager- og logistikcentre, byggepladser og andre arbejdspladser med krav om dokumenteret sikkerhedsarbejde.",
       "screenshots": [],
       "contactCta": "Book en demo af SafetyScan",
@@ -84,13 +73,7 @@
       "featured": true,
       "problem": "Manuel styring af holdbarhed betyder gættearbejde: for meget kastes ud, eller for lidt betyder utilfredse kunder.",
       "solution": "Jeg har stået i nok lagre til at vide, at gætværk koster penge. FreshScan giver et konkret bestillingsforslag, så beslutningen ikke længere er en mavefornemmelse.",
-      "features": [
-        "EAN-baseret varestyring via stregkodescanning",
-        "Vejrbaseret efterspørgselsprognose",
-        "Daglig bestillingsoversigt til personalet",
-        "Adminpanel til vareopsætning og rapporter",
-        "Installeres direkte på skærmen — ingen app store nødvendig"
-      ],
+      "features": [],
       "audience": "Velegnet til bagerier, dagligvarebutikker og andre fødevarevirksomheder med kort holdbarhed på varerne.",
       "screenshots": [],
       "contactCta": "Book en demo af FreshScan",
@@ -118,12 +101,7 @@
       "featured": false,
       "problem": "Lagerlayouts ændrer sig løbende, men de fleste arbejder ud fra tegninger, der ikke længere passer med virkeligheden.",
       "solution": "Digitaliser layoutet og simulér ændringer, før de udføres i praksis.",
-      "features": [
-        "Digital reoltegning med QR-mærkede lokationer",
-        "Flowanalyse baseret på faktisk bevægelsesmønster",
-        "Simulering af layoutændringer",
-        "Integration med ReolScan-registreringer"
-      ],
+      "features": [],
       "audience": "Velegnet til lager-, terminal- og produktionsvirksomheder, der vil udnytte pladsen bedre.",
       "screenshots": [],
       "contactCta": "Hør nærmere om LayoutScan",
@@ -151,13 +129,7 @@
       "featured": false,
       "problem": "Reolinspektioner på papir er svære at følge op på og svære at fremvise som dokumentation, når det tæller.",
       "solution": "En guidet gennemgang fører brugeren fra stamdata til underskrift, og alt gemmes struktureret undervejs.",
-      "features": [
-        "Guidet inspektionsflow (wizard)",
-        "QR-kobling mellem kunde og reol",
-        "Skadesregistrering med foto og underskrift",
-        "Fungerer også uden forbindelse på lageret",
-        "Adminpanel bag PIN-kode"
-      ],
+      "features": [],
       "audience": "Velegnet til lager- og logistikvirksomheder, reolleverandører, forsikringsselskaber og inspektionsfirmaer.",
       "screenshots": [],
       "contactCta": "Book en pilottest af ReolScan",
@@ -185,12 +157,7 @@
       "featured": false,
       "problem": "Periodiske optællinger giver et forsinket og ofte unøjagtigt billede af den faktiske beholdning.",
       "solution": "Løbende optælling bliver en naturlig del af hverdagen, med automatiske alarmer når noget kræver handling.",
-      "features": [
-        "Mobil optælling med stregkode/QR",
-        "Automatiske genbestillingsalarmer",
-        "Svindrapportering",
-        "Eksport til regneark"
-      ],
+      "features": [],
       "audience": "Velegnet til virksomheder med fysisk varelager, der vil undgå ubehagelige overraskelser ved næste optælling.",
       "screenshots": [],
       "contactCta": "Hør nærmere om InventoryScan",
@@ -218,12 +185,7 @@
       "featured": false,
       "problem": "Rengørings- og vedligeholdelsesopgaver bliver sjældent dokumenteret, hvilket gør det svært at bevise, at standarder er overholdt.",
       "solution": "Hvert team får en enkel opgaveliste med kvittering, tidsstempel og billeddokumentation.",
-      "features": [
-        "Digitale opgavelister pr. område",
-        "Tidsstemplet kvittering for udførte opgaver",
-        "Fotodokumentation",
-        "Rapportoversigt til ledelsen"
-      ],
+      "features": [],
       "audience": "Velegnet til rengøringsfirmaer, facility management, produktionsvirksomheder og offentlige institutioner.",
       "screenshots": [],
       "contactCta": "Book en demo af CleanTask",
@@ -251,12 +213,7 @@
       "featured": false,
       "problem": "Fysiske noter, følgesedler og kvitteringer bliver ofte væk, før nogen når at registrere dem.",
       "solution": "Fotografér, og lad teknologien strukturere og arkivere dokumentet automatisk.",
-      "features": [
-        "AI-baseret tekstgenkendelse",
-        "Automatisk kategorisering",
-        "Cloud-arkivering",
-        "Søgbart dokumentarkiv"
-      ],
+      "features": [],
       "audience": "Velegnet til virksomheder med meget papirbaseret dokumentation i den daglige drift.",
       "screenshots": [],
       "contactCta": "Hør nærmere om NoteScan",
@@ -284,12 +241,7 @@
       "featured": false,
       "problem": "Tilfredshedsundersøgelser laves ofte i tunge, eksterne værktøjer, der ikke matcher virksomhedens hverdag.",
       "solution": "Et letvægts spørgeskema med resultater, der opdateres i takt med svarene kommer ind.",
-      "features": [
-        "Tilpasselige spørgeskemaer",
-        "Live analytics dashboard",
-        "QR-baseret adgang på farten",
-        "Eksport af rådata"
-      ],
+      "features": [],
       "audience": "Velegnet til organisationer der løbende måler tilfredshed hos kunder, medlemmer eller medarbejdere.",
       "screenshots": [],
       "contactCta": "Hør nærmere om SurveyScan",
@@ -317,12 +269,7 @@
       "featured": true,
       "problem": "Beslutningstagere skal ofte vurdere en digital investering uden et klart tal for den forventede gevinst.",
       "solution": "Jeg bruger selv dette værktøj, når jeg skal give et ærligt bud på, om en digital investering kan betale sig. Få inputs giver et konkret, visuelt estimat — klar til at vise videre.",
-      "features": [
-        "Få-klik beregning uden regneark",
-        "Visuel præsentation af resultatet",
-        "Delbar rapport til beslutningstagere",
-        "Tilpasses den enkelte branche"
-      ],
+      "features": [],
       "audience": "Velegnet til ledere og indkøbere, der har brug for et præsentabelt beslutningsgrundlag.",
       "screenshots": [],
       "contactCta": "Prøv Quick ROI",
@@ -350,12 +297,7 @@
       "featured": true,
       "problem": "Store digitaliseringsbeslutninger kræver mere end et hurtigt overslag — de kræver flere scenarier og klare forudsætninger.",
       "solution": "Store beslutninger fortjener mere end et gæt. Simulér flere scenarier samtidig, og se den fulde økonomiske model bag investeringen.",
-      "features": [
-        "Scenariesimulering (best/expected/worst case)",
-        "Detaljeret forudsætningsoversigt",
-        "Grafisk break-even-visning",
-        "Eksport til præsentation eller regneark"
-      ],
+      "features": [],
       "audience": "Velegnet til direktioner og bestyrelser, der skal træffe større digitaliseringsbeslutninger på et solidt grundlag.",
       "screenshots": [],
       "contactCta": "Book en gennemgang af Business Case Engine",
@@ -383,12 +325,7 @@
       "featured": false,
       "problem": "Salgsopfølgning glipper ofte, fordi kundeemner spredes ud over mail, noter og hukommelse.",
       "solution": "Et samlet overblik foreslår, hvem der bør kontaktes, og hvornår.",
-      "features": [
-        "Samlet leadoverblik",
-        "Automatiske opfølgningsforslag",
-        "Statusmarkering pr. lead",
-        "Eksport til CRM"
-      ],
+      "features": [],
       "audience": "Velegnet til mindre salgsteams uden et tungt CRM-system.",
       "screenshots": [],
       "contactCta": "Hør nærmere om LeadRadar",
@@ -416,11 +353,7 @@
       "featured": false,
       "problem": "Manuel pakkeplanlægning fører ofte til spildplads og unødvendige fragtomkostninger.",
       "solution": "Få et forslag til den mest fragteffektive pakning ud fra varernes mål og transportform.",
-      "features": [
-        "AI-baseret pakkeforslag",
-        "Fragtomkostningsestimat",
-        "Integration med lagerdata"
-      ],
+      "features": [],
       "audience": "Velegnet til logistik- og e-handelsvirksomheder med høj forsendelsesvolumen.",
       "screenshots": [],
       "contactCta": "Hør nærmere om SmartPack AI",

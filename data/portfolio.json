@@ -209,10 +209,9 @@
     {
       "id": "retailpackpro",
       "name": "RetailPackPro",
-      "headline": "Samme pakkevejledning til alle — på tværs af kunder",
       "category": "Detail · digital pakkevejledning",
       "tone": "green",
-      "visibility": "public",
+      "visibility": "hold",
       "status": "demo",
       "statusChecked": "2026-12-04",
       "approval": {
@@ -220,27 +219,21 @@
         "basis": "Vises som demonstration under udvikling. Ingen kundenavne vises."
       },
       "summary": "Digital vejledning til pakning af paller: Scan. Se. Pak.",
-      "challenge": "Pallepakning skal udføres ens hver gang, uanset hvem der pakker.",
-      "built": "En platform til flere kunder (white-label) med en trin-for-trin pakkevejledning.",
-      "features": [
-        "Scan. Se. Pak.",
-        "Flere kunder i samme platform (multi-tenant)",
-        "Versionering af pakkevejledninger"
-      ],
       "statusText": "Demonstrationsprojekt under udvikling. Endnu ikke valideret i drift.",
       "demo": {
         "available": true,
         "label": "Book en demonstration"
       },
-      "screenshots": {}
+      "screenshots": {},
+      "holdReason": "Fortrolig erhvervsløsning: vises kun ved personlig kontakt (V7.0).",
+      "features": []
     },
     {
       "id": "reolscan",
       "name": "ReolScan",
-      "headline": "Reoleftersyn uden papir og bilagsrod",
       "category": "Lager · eftersyn og dokumentation",
       "tone": "petrol",
-      "visibility": "public",
+      "visibility": "hold",
       "status": "pilot",
       "statusChecked": "2026-12-04",
       "approval": {
@@ -248,22 +241,14 @@
         "basis": "Pilotklar ifølge produktregisteret. Ingen kundenavne vises."
       },
       "summary": "Dokumenterede reoleftersyn — uden papir og uden bilagsrod.",
-      "challenge": "Reolinspektioner på papir er svære at følge op på og svære at fremvise som dokumentation, når det tæller.",
-      "built": "En guidet gennemgang fører brugeren fra stamdata til underskrift, og alt gemmes struktureret undervejs.",
-      "value": "Ingen papirrod; Dokumenterede eftersyn; Hurtigere opfølgning på skader.",
-      "features": [
-        "Guidet inspektionsflow (wizard)",
-        "QR-kobling mellem kunde og reol",
-        "Skadesregistrering med foto og underskrift",
-        "Fungerer også uden forbindelse på lageret",
-        "Adminpanel med PIN-kode (enkel afskærmning, ikke sikker login)"
-      ],
       "statusText": "Pilotprojekt (pilotklar). Ikke en færdig standardløsning.",
       "demo": {
         "available": true,
         "label": "Book en demonstration"
       },
-      "screenshots": {}
+      "screenshots": {},
+      "holdReason": "Fortrolig erhvervsløsning: vises kun ved personlig kontakt (V7.0).",
+      "features": []
     },
     {
       "id": "drivertalk",
@@ -366,7 +351,7 @@
       "statusText": "Pilotprojekt under udvikling. Nyt design afventer godkendelse."
     },
     {
-      "visibility": "public",
+      "visibility": "hold",
       "statusChecked": "2026-12-04",
       "approval": {
         "confirmed": false,
@@ -377,22 +362,15 @@
         "label": "Book en demonstration"
       },
       "screenshots": {},
-      "features": [
-        "Hurtig registrering",
-        "Kategori og prioritet",
-        "Flersproget demoversion",
-        "Installerbar som app (PWA)"
-      ],
       "id": "safetyscan",
       "name": "SafetyScan",
-      "headline": "Sikkerhedsobservationer indberettet på få sekunder",
       "category": "Sikkerhed · rapportering",
       "tone": "petrol",
       "status": "demo",
       "summary": "App til indberetning af sikkerhedsobservationer – også i flersproget demoversion.",
-      "challenge": "Sikkerhedsobservationer går tabt, når indberetning er besværlig eller foregår på papir.",
-      "built": "En app til hurtig registrering af observationer med kategori, prioritet og opfølgning. Mennesker beslutter altid; forslag er kun forslag.",
-      "statusText": "Demonstration, herunder en flersproget demoversion. Ikke en godkendt kundeleverance."
+      "statusText": "Demonstration, herunder en flersproget demoversion. Ikke en godkendt kundeleverance.",
+      "holdReason": "Fortrolig erhvervsløsning: vises kun ved personlig kontakt (V7.0).",
+      "features": []
     },
     {
       "id": "djursland-matcher",
