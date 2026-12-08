@@ -143,8 +143,15 @@ html.nai-on .site-footer { padding-bottom: calc(var(--space-3, 1.5rem) + var(--n
   .nai-launcher, .nai-panel, .nai-card { border: 1px solid CanvasText; }
 }
 
-/* V5.1: diskret på mobil – kun kugle, så den ikke dækker indhold */
-@media (max-width: 700px) {
-  .nai-launcher:not([aria-expanded="true"]) .nai-launcher-text { display: none; }
-  .nai-launcher { padding: 6px; min-width: 52px; justify-content: center; }
-}
+/* V6.0: elegant mørkeblå og gylden knap med tekst – ingen kugle */
+.nai-launcher { min-height:48px; padding:0 20px; background:linear-gradient(135deg,#0c2038,#112E27); color:#D5B475; border:1px solid #C9A768; box-shadow:0 8px 24px rgba(7,13,24,.45); }
+.nai-launcher::after { display:none; }
+.nai-launcher:hover { background:linear-gradient(135deg,#112E27,#0c2038); color:#fff; border-color:#D5B475; }
+.nai-launcher-title { font-size:.9rem; letter-spacing:.02em; white-space:nowrap; }
+.nai-orb { background: linear-gradient(135deg,#C9A768,#0c2038); box-shadow:none; }
+.nai-orb::before { display:none; }
+@media (max-width: 700px) { .nai-launcher { min-height:44px; padding:0 16px; } .nai-launcher-title { font-size:.82rem; } }
+
+#nai-root .nai-launcher { transition: transform .25s ease, opacity .25s ease; }
+#nai-root.nai-scrolling:not(.nai-open) .nai-launcher { transform: translateY(90px); opacity:0; }
+@media (prefers-reduced-motion: reduce) { #nai-root .nai-launcher { transition:none; } }

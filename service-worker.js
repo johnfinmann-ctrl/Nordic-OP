@@ -10,10 +10,10 @@
    ========================================================================== */
 
 const CACHE_PREFIX = 'nordic-ops-';
-const CACHE_VERSION = CACHE_PREFIX + 'v5-5-visual-experience';
+const CACHE_VERSION = CACHE_PREFIX + 'v6-0-nordic-simplicity';
 
 const SHELL_FILES = [
-  'js/image-typography.js', 'css/image-typography.css', 'js/solution-circle.js', 'css/solution-circle.css',
+  'js/image-typography.js', 'css/image-typography.css', 'css/home-v6.css', 'js/solution-circle.js', 'css/solution-circle.css',
   './',
   './index.html',
   './css/core.css',

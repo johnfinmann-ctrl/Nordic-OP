@@ -1,0 +1,25 @@
+/* V6.0 Nordic Simplicity – forsiden: seks elementer, færre virkemidler */
+.hv-sec { padding: var(--space-5) 0; }
+.hv-sec--proj { padding-top: var(--space-3); }
+.hv-h { margin:0 0 var(--space-3); text-align:center; font-size: clamp(1.4rem,4vw,2rem); }
+.hv-promise { background: linear-gradient(120deg,#112E27,#0c2038); border-top:1px solid rgba(201,168,76,.5); border-bottom:1px solid rgba(201,168,76,.5); padding: var(--space-3) 0; }
+.hv-promise-in { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:.4rem var(--space-4); text-align:center; }
+.hv-promise h2 { margin:0; font-size:clamp(1.5rem,4.5vw,2.25rem); color:#C9A768; }
+.hv-promise p { margin:0; color:#e7efe9; max-width:34ch; }
+.hv-link { color:#D5B475; font-weight:700; text-decoration:none; border-bottom:1px solid rgba(213,180,117,.6); padding:.55rem 0; }
+.hv-link:hover { color:#fff; }
+.hv-cats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:var(--space-2); }
+.hv-cat { position:relative; display:flex; flex-direction:column; gap:.25rem; padding:1.1rem 1.1rem 1.2rem; border-radius:20px; background:#fff; border:1px solid #e3d9bf; border-top:3px solid #C9A768; text-decoration:none; color:#0c2038; min-height:44px; box-shadow:0 2px 10px rgba(12,32,56,.06); transition:transform .2s ease, border-color .2s; }
+.hv-cat:hover { transform:translateY(-2px); border-color:#C9A768; }
+.hv-cat:focus-visible { outline:2px solid #0b2d36; outline-offset:3px; }
+.hv-cat-t { font-family:var(--font-display); font-weight:800; font-size:1.1rem; }
+.hv-cat-d { font-size:var(--fs-sm); color:#43506a; line-height:1.4; }
+.hv-cat-go { margin-top:auto; padding-top:.4rem; color:#8a6d2b; font-weight:700; }
+@media (max-width: 860px) { .hv-cats { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width: 520px) {
+  .hv-sec { padding: var(--space-4) 0; }
+  .hv-cat { padding:.85rem .85rem .9rem; border-radius:16px; }
+  .hv-cat-t { font-size:1rem; } .hv-cat-d { font-size:.8rem; }
+  .hv-promise-in { gap:.2rem; }
+}
+@media (prefers-reduced-motion: reduce) { .hv-cat { transition:none; } }

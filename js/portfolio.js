@@ -115,12 +115,14 @@ window.NordicPortfolio = (function () {
     });
   }
 
+  // V6.0: kompakt kort – (ægte skærmbillede) + navn + én kort beskrivelse + én handling. Ingen generiske grafiske flader.
   function card(data, p, root) {
-    const ext = safeExternal(p.url);
-    return '<article class="np-card np-reveal"><div class="np-card-media">' + media(p, root) + demoBadge(p) + '</div>' +
-      '<div class="np-card-body">' + chip(data, p) + '<p class="np-card-name">' + esc(p.name) + '</p><h3>' + esc(p.headline || p.name) + '</h3><p>' + esc(p.summary) + '</p>' +
-      '<div class="np-card-links"><a href="' + root + 'pages/projekt.html?id=' + encodeURIComponent(p.id) + '">Læs om projektet</a>' +
-      (ext ? '<a href="' + esc(ext) + '" target="_blank" rel="noopener">Åbn live løsning</a>' : '') + '</div></div></article>';
+    const shot = hasShot(p);
+    return '<article class="np-card np-card--compact' + (shot ? ' has-shot' : '') + '">' +
+      (shot ? '<a class="np-cc-thumb" tabindex="-1" aria-hidden="true" href="' + root + 'pages/projekt.html?id=' + encodeURIComponent(p.id) + '"><img src="' + root + esc(mainShot(p)) + '" width="1224" height="720" alt="" loading="lazy" decoding="async"></a>' : '') +
+      '<div class="np-cc-body"><div class="np-cc-top"><h3>' + esc(p.name) + '</h3>' + chip(data, p) + '</div>' +
+      '<p>' + esc(p.summary) + '</p>' +
+      '<a class="np-cc-link" href="' + root + 'pages/projekt.html?id=' + encodeURIComponent(p.id) + '" aria-label="Se projektet ' + esc(p.name) + '">Se projektet <span aria-hidden="true">→</span></a></div></article>';
   }
 
   function renderHomeProjects(mountId, cfg, root) {
@@ -129,9 +131,9 @@ window.NordicPortfolio = (function () {
       const all = (data.projects || []).filter(isPublic), max = cfg.max || 3;
       const picked = (cfg.featured || []).map((id) => all.find((p) => p.id === id)).filter(Boolean);
       all.forEach((p) => { if (picked.length < max && picked.indexOf(p) < 0) picked.push(p); });
-      mount.innerHTML = '<div class="np"><div class="np-headrow"><div class="np-head"><div class="np-eyebrow">' + esc(cfg.eyebrow) + '</div><h2>' + esc(cfg.heading) + '</h2></div>' +
-        '<a class="btn btn-secondary" href="' + root + esc(cfg.moreHref) + '">' + esc(cfg.moreLabel) + '</a></div>' +
-        WAVE + '<div class="np-cards np-cards--home" role="region" aria-label="Udvalgte projekter" tabindex="0">' + picked.slice(0, max).map((p) => card(data, p, root)).join('') + '</div></div>';
+      mount.innerHTML = '<div class="np"><div class="np-headrow"><div class="np-head"><h2>' + esc(cfg.heading) + '</h2></div>' +
+        '<a class="np-more" href="' + root + esc(cfg.moreHref) + '">' + esc(cfg.moreLabel) + ' <span aria-hidden="true">→</span></a></div>' +
+        '<div class="np-cards np-cards--home" role="region" aria-label="Udvalgte projekter – stryg for flere" tabindex="0">' + picked.slice(0, max).map((p) => card(data, p, root)).join('') + '</div></div>';
       reveal();
     });
   }
@@ -144,12 +146,12 @@ window.NordicPortfolio = (function () {
       const heads = { customer: 'Kundeløsninger i drift', pilot: 'Pilotprojekter under afprøvning', demo: 'Demonstrationer af, hvad vi kan bygge' };
       const groups = ['customer', 'pilot', 'demo'].map((k) => {
         const items = pub.filter((p) => p.status === k); if (!items.length) return '';
-        const rows = items.filter(hasShot).map((p) => {
+        const rows = [].map((p) => {
           const ext = safeExternal(p.url);
           return '<article class="np-row np-reveal"><div class="np-row-media">' + media(p, root) + '</div><div>' + chip(data, p) + '<p class="np-card-name">' + esc(p.name) + '</p><h3 class="np-row-h">' + esc(p.headline || p.name) + '</h3><p>' + esc(p.summary) + '</p>' +
             '<div class="btn-row"><a class="btn btn-primary" href="' + root + 'pages/projekt.html?id=' + encodeURIComponent(p.id) + '">Læs om projektet</a>' + (ext ? '<a class="btn btn-secondary" href="' + esc(ext) + '" target="_blank" rel="noopener">Åbn live løsning</a>' : '') + '</div></div></article>';
         }).join('');
-        const cards = items.filter((p) => !hasShot(p)).map((p) => card(data, p, root)).join('');
+        const cards = items.map((p) => card(data, p, root)).join('');
         return '<section class="np-group"><h2 class="np-group-h">' + esc(heads[k]) + '</h2>' + WAVE + '<div class="np-rows">' + rows + '</div>' + (cards ? '<div class="np-cards np-cards--list">' + cards + '</div>' : '') + '</section>';
       }).join('');
       mount.innerHTML = '<div class="np"><div class="np-legend">' + legend + '</div>' + (groups || '<p>Der er endnu ingen projekter at vise.</p>') + '</div>';
@@ -174,7 +176,7 @@ window.NordicPortfolio = (function () {
       let cn=document.querySelector('link[rel="canonical"]'); if(cn) cn.setAttribute('href', cn.getAttribute('href') + '?id=' + encodeURIComponent(p.id));
       const md = document.querySelector('meta[name="description"]'); if (md) md.setAttribute('content', p.name + ': ' + p.summary);
       const ext = safeExternal(p.url); const st = statusInfo(data, p);
-      const visual = hasShot(p) ? devices(p, root) + '<div class="np-caption">' + esc(p.screenshotNote || '') + '</div>' : '<div class="np-row-media np-geo-big">' + geo(p) + demoBadge(p) + '</div>';
+      const visual = hasShot(p) ? devices(p, root) + '<div class="np-caption">' + esc(p.screenshotNote || '') + '</div>' : '';
       const blocks = [
         p.challenge ? block('Udfordringen', '<p>' + esc(p.challenge) + '</p>') : '',
         p.built ? block('Det vi har udviklet', '<p>' + esc(p.built) + '</p>') : '',
@@ -182,7 +184,7 @@ window.NordicPortfolio = (function () {
         (p.features || []).length ? block('Funktioner', '<ul>' + p.features.map((f) => '<li>' + esc(f) + '</li>').join('') + '</ul>') : '',
         block('Projektets status', '<p><strong>' + esc(st.label) + '.</strong> ' + esc(p.statusText || st.note) + '</p><p class="muted">Status kontrolleret ' + esc(dkDate(p.statusChecked)) + '.</p>')
       ].join('');
-      mount.innerHTML = '<section class="hero"><div class="container np"><div class="np-detail-head"><div>' + chip(data, p) +
+      mount.innerHTML = '<section class="hero"><div class="container np"><div class="np-detail-head' + (hasShot(p) ? '' : ' np-detail-head--solo') + '"><div>' + chip(data, p) +
         '<p class="np-card-name">' + esc(p.name) + '</p><h1>' + esc(p.headline || p.name) + '</h1><p class="lead">' + esc(p.summary) + '</p><div class="btn-row">' +
         (ext ? '<a class="btn btn-primary" href="' + esc(ext) + '" target="_blank" rel="noopener">Åbn live løsning</a>' : '') +
         '<a class="btn btn-secondary" href="' + root + 'pages/projekter.html">Alle projekter</a></div></div><div>' + visual + '</div></div>' +

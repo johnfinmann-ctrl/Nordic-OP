@@ -212,10 +212,8 @@ window.NordicAI = (function () {
       launcher.setAttribute('aria-expanded', 'false');
       launcher.setAttribute('aria-controls', 'nai-panel');
       launcher.setAttribute('aria-label', (texts.open || 'Åbn') + ': ' + (a.message || a.name));
-      launcher.appendChild(el('span', 'nai-orb'));
       const lText = el('span', 'nai-launcher-text');
       lText.appendChild(el('span', 'nai-launcher-title', a.launcherTitle || a.name));
-      if (a.launcherSubtitle) lText.appendChild(el('span', 'nai-launcher-sub', a.launcherSubtitle));
       launcher.appendChild(lText);
 
       /* ---- Panel ---- */
@@ -282,6 +280,9 @@ window.NordicAI = (function () {
       panel.appendChild(head); panel.appendChild(note); panel.appendChild(body); panel.appendChild(form); panel.appendChild(privacy);
       host.appendChild(panel); host.appendChild(launcher);
       document.body.appendChild(host);
+      // V6.0: knappen viger, mens der scrolles, så den ikke dækker indhold undervejs
+      let scrT = null;
+      window.addEventListener('scroll', () => { host.classList.add('nai-scrolling'); clearTimeout(scrT); scrT = setTimeout(() => host.classList.remove('nai-scrolling'), 900); }, { passive: true });
       document.documentElement.classList.add('nai-on');
 
       /* ---- Placering over bundnavigation / banner ---- */

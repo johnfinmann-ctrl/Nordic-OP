@@ -62,3 +62,28 @@ Bygget på V5.4 (uændret baseline i `/home/claude/v5` og tidligere ZIP-filer). 
 - axe: kun kontrastlabels på designbibliotek (noindex).
 - Komponenttests 15/15 (cirkel-tastatur, links, id'er, statisk visning, reduceret bevægelse, synkront skift via midlertidig testopsætning der ikke er leveret) og integrationstests 16/18; de 2 afvigelser er 404 på `assets/img/story/lager.webp` på designbibliotek (kendt pladsholder med fallback, uændret fra tidligere).
 - Ikke testet: rigtige enheder, Safari, Firefox, Google Fonts (blokeret i sandkasse), live-links, SW offline i rigtig browser, mailto-afsendelse.
+
+
+# V6.0 – Nordic Simplicity (NEMT · ENKELT · PROFESSIONELT)
+
+Rollback: V5.5 og V5.4 ligger uændret som tidligere ZIP-filer. Alt er flyttet, intet er slettet fra produkter, cases eller funktioner.
+
+## Ændringer
+- **Forsiden = seks elementer:** (1) Ken Burns med sloganet (slide 1 NORDIC-typografi, slide 2 hjemmeside, slide 3 Multi Device Presentation i heroen), (2) løftet "Vi udvikler. Du ejer.", (3) fire kategorier, (4) fire udvalgte projekter (swipe på mobil, 2x2 på PC), (5) Philosophy Signature, (6) kontakt. Fjernet fra forsiden (flyttet/uændret på undersider): Premium Focus-paneler, separat enhedssektion.
+- **Hovedmenu:** Forside · Løsninger · Projekter · Om os · Kontakt. Under Løsninger: Hjemmesider, Medlemsløsninger, Apps & PWA, Digitale værktøjer, Drift & Sikkerhed, Produkter, Brancheløsninger, Dit ejerskab. Under Projekter: Referenceprojekter, Kundecases. Alle sider findes og er uændrede.
+- **Projektkort:** kompakte (ca. 170–190 px på mobil mod tidligere ca. 450+), billede kun hvis ægte skærmbillede, navn, status, én beskrivelse, én handling ("Se projektet"). Generiske geometriske flader fjernet (også på projektsider uden skærmbillede). Uddybning ligger på projektsiderne. Swipe bevaret på forsiden; skjult scrollbar.
+- **Nordic AI:** mørkeblå/gylden knap "Spørg Nordic AI" uden kugle; knappen viger, mens der scrolles, og forsiden reserverer plads, så hero-CTA ikke dækkes.
+- SEO, JSON-LD, sitemap, PWA, manifest, service worker (cache `nordic-ops-v6-0-nordic-simplicity`, `css/home-v6.css` i precache) og kontaktmail bevaret.
+
+## Kendte begrænsninger
+- Kun Kystforeningen har ægte skærmbilleder; alle hero-slides og projektbilleder er derfor fra dette projekt. Øvrige projektkort er rene tekstkort (ingen opdigtede billeder). Mangler: ægte skærmbilleder fra flere projekter, originalt guldlogo og TRICKS-referencebilleder (interimlogo uændret).
+- En flydende knap kan ikke undgå at ligge over indhold i et øjeblik; den skjules under scroll og overlapper ikke knapper/links i første visning (testet).
+- Footerens "Navigation"-kolonne er ikke ændret (åben beslutning).
+
+## Tests V6.0 (faktisk udført, puppeteer)
+- Sider/links: 86/86. V6-specifikke tests (3 viewports): 39/39 (5 menupunkter, 6 sektioner, 4 kategorier, kortenes højde/indhold/ingen generiske grafikker/ingen afskåret tekst, AI-knap uden overlap, undermenuer mobil/PC, ingen JS-fejl).
+- Ken Burns 4 viewports inkl. 360×740: ingen overlap/overflow; reduceret bevægelse OK.
+- Premium/portfolio 63/66: de 3 fejl er "Premium Focus-paneler synlige på forsiden" – fjernet bevidst. Forsidehøjde: PC 2560 px (V4.2: 2874), iPhone 3148 (V4.2: 3658).
+- Nordic AI-testsuite 80/83: de 3 afvigelser skyldes testens forudsætninger om den tidligere kugle/installationsbanner; geometrien er kontrolleret manuelt (knap over banner, intet skjult).
+- axe: kun kontrast på labels i designbiblioteket (noindex).
+- Ikke testet: rigtige enheder, Safari, Firefox, Google Fonts (blokeret), live-links, SW offline, mailto.

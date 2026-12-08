@@ -26,7 +26,7 @@
   <link rel="stylesheet" href="css/ken-burns-hero.css">
   <link rel="stylesheet" href="css/signatures.css">
   <link rel="stylesheet" href="css/image-typography.css">
-  <link rel="stylesheet" href="css/premium-focus.css">
+  <link rel="stylesheet" href="css/home-v6.css">
   <link rel="stylesheet" href="css/nordic-ai.css">
 </head>
 <body>
@@ -45,27 +45,34 @@
       </div>
     </section>
 
-    <section id="intro" style="padding-top:var(--space-3);padding-bottom:var(--space-3);">
-      <div class="container"><div id="home-focus"></div></div>
+    <section id="loefte" class="hv-promise" aria-labelledby="loefte-h">
+      <div class="container hv-promise-in">
+        <h2 id="loefte-h"></h2>
+        <p></p>
+        <a class="hv-link" href="#"></a>
+      </div>
     </section>
 
-    <section id="enheder" style="padding-top:var(--space-4);">
-      <div class="container"><div id="device-showcase"></div></div>
+    <section id="kategorier" class="section-warm hv-sec" aria-labelledby="kat-h">
+      <div class="container">
+        <h2 id="kat-h" class="hv-h">Det hjælper vi med</h2>
+        <div class="hv-cats" id="home-cats"></div>
+      </div>
     </section>
 
-    <section id="filosofi" style="padding:var(--space-2) 0;">
-      <div class="container"><div id="home-philosophy"></div></div>
-    </section>
-
-    <section id="projekter" class="section-warm">
+    <section id="projekter" class="section-warm hv-sec hv-sec--proj">
       <div class="container"><div id="home-projects"></div></div>
     </section>
 
-    <section id="kontakt">
+    <section id="filosofi" style="padding:var(--space-3) 0;">
+      <div class="container"><div id="home-philosophy"></div></div>
+    </section>
+
+    <section id="kontakt" class="section-warm hv-sec">
       <div class="container text-center">
-        <h2 style="margin-bottom:0.5rem;">Har I en opgave eller idé?</h2>
-        <p style="max-width:480px;margin:0 auto var(--space-3);">Skriv til os på e-mail – helt uforpligtende.</p>
-        <a class="btn btn-primary" href="mailto:nordicoperationsdk@gmail.com">nordicoperationsdk@gmail.com</a>
+        <h2 class="hv-h" id="hc-h"></h2>
+        <p id="hc-p" style="max-width:480px;margin:0 auto var(--space-2);"></p>
+        <a class="btn btn-primary" id="hc-a" href="#"></a>
       </div>
     </section>
   </main>
@@ -81,7 +88,6 @@
   <script src="js/image-typography.js"></script>
   <script src="js/ken-burns-hero.js"></script>
   <script src="js/signatures.js"></script>
-  <script src="js/premium-focus.js"></script>
   <script src="js/nav.js"></script>
   <script src="js/footer.js"></script>
   <script src="components/install-prompt.js"></script>
@@ -96,12 +102,19 @@
 
       NordicSignatures.philosophy('home-philosophy', Object.assign({ compact: true }, (config.signatures || {}).philosophy));
 
-      // ---- Premium Focus (modul 8): ejerskab · arbejdsprocesser · automatik ----
-      NordicPremiumFocus.render('home-focus', (config.premiumFocus || {}).home, root);
-
-      // ---- V4.2: PC + iPad + mobil, tre udvalgte projekter ----
-      NordicPortfolio.renderDeviceShowcase('device-showcase', config.deviceShowcase, root);
+      // V6.0 Nordic Simplicity: løfte · fire kategorier · udvalgte projekter · kontakt
+      var esc = NordicPlatform.escapeHTML, pr = config.homePromise || {}, hc = config.homeContact || {};
+      var ps = document.getElementById('loefte');
+      ps.querySelector('h2').textContent = pr.heading || '';
+      ps.querySelector('p').textContent = pr.text || '';
+      var pl = ps.querySelector('a'); if (pr.link) { pl.textContent = pr.link.label + ' →'; pl.href = root + pr.link.href; } else pl.remove();
+      document.getElementById('home-cats').innerHTML = (config.homeCategories || []).map(function (c) {
+        return '<a class="hv-cat" href="' + root + esc(c.href) + '"><span class="hv-cat-t">' + esc(c.title) + '</span><span class="hv-cat-d">' + esc(c.text) + '</span><span class="hv-cat-go" aria-hidden="true">→</span></a>';
+      }).join('');
       NordicPortfolio.renderHomeProjects('home-projects', config.homeProjects, root);
+      document.getElementById('hc-h').textContent = hc.heading || '';
+      document.getElementById('hc-p').textContent = hc.text || '';
+      var ca = document.getElementById('hc-a'); ca.textContent = (hc.cta || {}).label || ''; ca.href = (hc.cta || {}).href || '#';
 
       // ---- Campaign Popup (modul 4) — kun hvis eksplicit aktiveret i config ----
       if (config.campaignPopup) {

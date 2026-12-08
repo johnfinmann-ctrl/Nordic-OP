@@ -57,37 +57,27 @@
           {
             "label": "Digitale værktøjer",
             "href": "pages/businesscase.html"
+          },
+          {
+            "label": "Drift & Sikkerhed",
+            "href": "pages/drift-sikkerhed.html"
+          },
+          {
+            "label": "Produkter",
+            "href": "pages/produkter.html"
+          },
+          {
+            "label": "Brancheløsninger",
+            "href": "pages/brancheloesninger.html"
+          },
+          {
+            "label": "Dit ejerskab",
+            "href": "pages/dit-ejerskab.html"
           }
         ]
       },
       {
-        "label": "Produkter",
-        "href": "pages/produkter.html"
-      },
-      {
-        "label": "Brancheløsninger",
-        "href": "pages/brancheloesninger.html",
-        "children": [
-          {
-            "label": "Logistik & Lager",
-            "href": "pages/brancheloesninger.html#logistik"
-          },
-          {
-            "label": "Golf",
-            "href": "pages/brancheloesninger.html#golf"
-          },
-          {
-            "label": "Politik",
-            "href": "pages/brancheloesninger.html#politik"
-          },
-          {
-            "label": "Foreninger",
-            "href": "pages/brancheloesninger.html#foreninger"
-          }
-        ]
-      },
-      {
-        "label": "Cases",
+        "label": "Projekter",
         "href": "pages/projekter.html",
         "children": [
           {
@@ -99,14 +89,6 @@
             "href": "pages/cases.html"
           }
         ]
-      },
-      {
-        "label": "Dit ejerskab",
-        "href": "pages/dit-ejerskab.html"
-      },
-      {
-        "label": "Drift & Sikkerhed",
-        "href": "pages/drift-sikkerhed.html"
       },
       {
         "label": "Om os",
@@ -340,20 +322,20 @@
     "intervalMs": 5000
   },
   "homeProjects": {
-    "eyebrow": "Projekter",
-    "heading": "Fra idé til digital virkelighed.",
-    "max": 3,
-    "moreLabel": "Se flere løsninger",
+    "heading": "Udvalgte projekter",
+    "max": 4,
+    "moreLabel": "Alle projekter",
     "moreHref": "pages/projekter.html",
     "featured": [
       "kystforeningen-djursland",
       "golfstart-begyndergolf",
-      "reolscan"
+      "reolscan",
+      "safetyscan"
     ]
   },
   "homeContact": {
     "heading": "Har I en opgave eller idé?",
-    "text": "Skriv til os på e-mail – helt uforpligtende.",
+    "text": "Skriv til os – helt uforpligtende.",
     "cta": {
       "label": "nordicoperationsdk@gmail.com",
       "href": "mailto:nordicoperationsdk@gmail.com"
@@ -447,7 +429,7 @@
         "heading": "Det er tid til at tænke nyt.",
         "sub": "Vi udvikler. Du ejer.",
         "cta": {
-          "label": "Se vores løsninger",
+          "label": "Se løsninger",
           "href": "pages/produkter.html"
         }
       },
@@ -457,35 +439,24 @@
         "heading": "Din hjemmeside.",
         "sub": "Nem at holde opdateret selv.",
         "cta": {
-          "label": "Se hjemmesider",
+          "label": "Hjemmesider",
           "href": "pages/hjemmeside.html"
         }
       },
       {
-        "image": "assets/img/showcase/kystforeningen-ipad.webp",
-        "alt": "Kystforeningen Djurslands hjemmeside på iPad",
+        "type": "devices",
+        "alt": "Computer, tablet og mobil viser samme løsning: Kystforeningen Djursland",
+        "devices": {
+          "pc": "assets/img/showcase/kystforeningen-pc.webp",
+          "ipad": "assets/img/showcase/kystforeningen-ipad.webp",
+          "mobile": "assets/img/showcase/kystforeningen-mobil.webp"
+        },
         "heading": "Én løsning. Alle skærme.",
-        "sub": "Samme indhold på tablet – med samme administration.",
+        "sub": "Samme løsning på computer, tablet og mobil.",
         "cta": {
-          "label": "Se mulighederne",
-          "href": "pages/losninger.html"
-        },
-        "fit": "contain",
-        "w": 541,
-        "h": 735
-      },
-      {
-        "image": "assets/img/showcase/kystforeningen-mobil.webp",
-        "alt": "Kystforeningen Djurslands hjemmeside på mobil",
-        "heading": "Din app. Én løsning.",
-        "sub": "Computer, tablet og mobil viser det samme – med samme administration.",
-        "cta": {
-          "label": "Se apps og PWA",
-          "href": "pages/scanapps.html"
-        },
-        "fit": "contain",
-        "w": 351,
-        "h": 712
+          "label": "Se projekter",
+          "href": "pages/projekter.html"
+        }
       }
     ]
   },
@@ -620,5 +591,35 @@
         "alt": "Kystforeningen Djursland på mobil"
       }
     ]
+  },
+  "homeCategories": [
+    {
+      "title": "Hjemmesider",
+      "text": "Professionel til dem, der besøger jer.",
+      "href": "pages/hjemmeside.html"
+    },
+    {
+      "title": "Apps",
+      "text": "Hverdagens arbejdsgange i lommen.",
+      "href": "pages/scanapps.html"
+    },
+    {
+      "title": "AI & automatisering",
+      "text": "Enkle værktøjer, der sparer tid.",
+      "href": "pages/ai-agent.html"
+    },
+    {
+      "title": "Drift & Sikkerhed",
+      "text": "Overblik og dokumentation uden papir.",
+      "href": "pages/drift-sikkerhed.html"
+    }
+  ],
+  "homePromise": {
+    "heading": "Vi udvikler. Du ejer.",
+    "text": "Løsninger, der er bygget til at være jeres egne.",
+    "link": {
+      "label": "Læs om ejerskab",
+      "href": "pages/dit-ejerskab.html"
+    }
   }
 }

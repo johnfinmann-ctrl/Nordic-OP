@@ -31,7 +31,9 @@ window.NordicKenBurnsHero = (function () {
             '<div class="kb-dots">' + slides.map((_, i) => '<button type="button" class="kb-dot' + (i === 0 ? ' is-active' : '') + '" data-dot="' + i + '" aria-label="Vis budskab ' + (i + 1) + ' af ' + slides.length + '"></button>').join('') + '</div>' +
           '</div>' +
         '</div>' +
-        '<div class="kb-stage"><div class="kb-frame">' + slides.map((s, i) => s.type === 'typography' && window.NordicImageTypography ?
+        '<div class="kb-stage"><div class="kb-frame">' + slides.map((s, i) => s.type === 'devices' ?
+          '<figure class="kb-fig kb-devs' + (i === 0 ? ' is-active' : '') + '" data-i="' + i + '" role="img" aria-label="' + esc(s.alt || '') + '"><div class="kb-dv"><img class="kb-dv-pc" src="' + root + esc(s.devices.pc) + '" width="1224" height="720" alt="" decoding="async"><img class="kb-dv-ipad" src="' + root + esc(s.devices.ipad) + '" width="541" height="735" alt="" decoding="async"><img class="kb-dv-phone" src="' + root + esc(s.devices.mobile) + '" width="351" height="712" alt="" decoding="async"></div></figure>' :
+          s.type === 'typography' && window.NordicImageTypography ?
           '<figure class="kb-fig kb-typo' + (i === 0 ? ' is-active' : '') + '" data-i="' + i + '" role="img" aria-label="' + esc(s.alt || 'NORDIC') + '">' + window.NordicImageTypography.markup(Object.assign({}, s.typography, { static: reduced }), root, 'kb' + i, { noText: true }) + '</figure>' :
           '<figure class="kb-fig' + (i === 0 ? ' is-active' : '') + (s.fit === 'contain' ? ' kb-contain' : '') + '" data-i="' + i + '">' +
             (s.fit === 'contain' ? '<img class="kb-bg" src="' + root + esc(s.image) + '" alt="" aria-hidden="true">' : '') +
