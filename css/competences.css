@@ -33,3 +33,36 @@
   #malgrupper .ha-ico { display:none; }
   .nc-tile h3 { font-size:.92rem; min-width:0; overflow-wrap:anywhere; hyphens:auto; }
 }
+
+.nc-chip { align-self:flex-start; margin-top:.35rem; padding:.18rem .6rem; border-radius:999px; font:600 .7rem/1.4 var(--font-head,Manrope,sans-serif); letter-spacing:.04em; border:1px solid rgba(201,167,104,.6); color:#D5B475; }
+.nc-chip[data-s=existing] { background:#C9A768; color:#0c2038; border-color:#C9A768; }
+.nc-chip[data-s=competence] { border-style:dashed; color:#c9d6cf; border-color:rgba(201,214,207,.5); }
+.nc-more { margin-top:.4rem; font-weight:600; font-size:var(--fs-sm); color:#D5B475; text-decoration:none; } .nc-more:hover { text-decoration:underline; }
+.nc-legend { margin:1rem 0 0; font-size:var(--fs-sm); text-align:center; opacity:.8; }
+.nc-grid--five { grid-template-columns:repeat(6,minmax(0,1fr)); }
+.nc-grid--five .nc-tile { grid-column:span 2; } .nc-grid--five .nc-tile:nth-child(n+4) { grid-column:span 3; }
+@media (max-width:860px) { .nc-grid--five { grid-template-columns:repeat(2,minmax(0,1fr)); } .nc-grid--five .nc-tile, .nc-grid--five .nc-tile:nth-child(n+4) { grid-column:auto; } .nc-grid--five .nc-tile:last-child { grid-column:1 / -1; } }
+/* Logistik-demo (anonymiseret) */
+.ld { display:grid; grid-template-columns:1.4fr 1fr; gap:var(--space-2); }
+.ld-card { background:#0c2038; color:#e7efe9; border:1px solid rgba(201,167,104,.3); border-radius:20px; padding:1.2rem 1.3rem; }
+.ld-card h3 { margin:0 0 .8rem; font-size:1rem; color:#D5B475; }
+.ld-kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:.6rem; margin-bottom:1rem; }
+.ld-kpi { background:rgba(201,167,104,.08); border:1px solid rgba(201,167,104,.25); border-radius:12px; padding:.6rem .7rem; } .ld-kpi b { display:block; font-size:1.25rem; color:#fff; } .ld-kpi span { font-size:.72rem; color:#c9d6cf; }
+.ld svg { width:100%; height:auto; display:block; } .ld-note { margin:.8rem 0 0; font-size:.78rem; color:#9fb0a6; text-align:center; }
+@media (max-width:860px) { .ld { grid-template-columns:1fr; } .ld-kpis { grid-template-columns:repeat(2,1fr); } }
+@media (max-width:520px) {
+  .nc-grid--five { grid-template-columns:1fr; }
+  .nc-grid--five .nc-tile:last-child { grid-column:auto; }
+  .nc-tile > :not(.nc-ico):not(h3) { grid-column:1 / -1; }
+  .nc-tile .nc-chip { justify-self:start; }
+}
+.ld-card--cap { display:flex; flex-direction:column; justify-content:center; }
+@media (max-width:520px) {
+  .nc-grid--five .nc-tile { grid-template-columns:auto 1fr auto; row-gap:.3rem; }
+  .nc-grid--five .nc-tile .nc-ico { grid-row:1; grid-column:1; }
+  .nc-grid--five .nc-tile h3 { grid-row:1; grid-column:2; }
+  .nc-grid--five .nc-tile .nc-chip { grid-row:1; grid-column:3; margin:0; align-self:center; justify-self:end; }
+  .nc-grid--five .nc-tile p { grid-row:2; grid-column:1 / -1; }
+  .nc-grid--five .nc-tile .nc-more { grid-row:3; grid-column:1 / -1; }
+  #malgrupper .ha-img { display:none; }
+}

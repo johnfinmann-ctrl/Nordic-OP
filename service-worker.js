@@ -10,10 +10,10 @@
    ========================================================================== */
 
 const CACHE_PREFIX = 'nordic-ops-';
-const CACHE_VERSION = CACHE_PREFIX + 'v7-2-visual-showroom';
+const CACHE_VERSION = CACHE_PREFIX + 'v7-3-capability-sales';
 
 const SHELL_FILES = [
-  'js/sales-signature.js', 'js/competences.js', 'css/competences.css', 'css/sales-signature.css', 'js/image-typography.js', 'css/image-typography.css', 'css/home-v6.css', 'js/solution-circle.js', 'css/solution-circle.css',
+  'js/sales-signature.js', 'js/competences.js', 'js/logistics-demo.js', 'css/competences.css', 'css/sales-signature.css', 'js/image-typography.js', 'css/image-typography.css', 'css/home-v6.css', 'js/solution-circle.js', 'css/solution-circle.css',
   './',
   './index.html',
   './css/core.css',
@@ -33,7 +33,7 @@ const SHELL_FILES = [
   './assets/img/showcase/kystforeningen-ipad.webp',
   './assets/img/showcase/kystforeningen-mobil.webp',
   './pages/projekter.html',
-  './pages/golf.html', './pages/foreninger.html', './pages/virksomheder.html',
+  './pages/golf.html', './pages/foreninger.html', './pages/virksomheder.html', './pages/logistik.html',
   './js/audience.js', './css/audience.css',
   './pages/losninger.html',
   './pages/dit-ejerskab.html',

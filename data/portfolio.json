@@ -207,18 +207,18 @@
       "screenshots": {}
     },
     {
-      "id": "retailpackpro",
-      "name": "RetailPackPro",
+      "id": "hold-1",
+      "name": "Holdt projekt",
       "visibility": "hold"
     },
     {
-      "id": "reolscan",
-      "name": "ReolScan",
+      "id": "hold-2",
+      "name": "Holdt projekt",
       "visibility": "hold"
     },
     {
-      "id": "drivertalk",
-      "name": "DriverTalk",
+      "id": "hold-3",
+      "name": "Holdt projekt",
       "visibility": "hold"
     },
     {
@@ -308,27 +308,27 @@
       "statusText": "Pilotprojekt under udvikling. Nyt design afventer godkendelse."
     },
     {
-      "id": "safetyscan",
-      "name": "SafetyScan",
+      "id": "hold-4",
+      "name": "Holdt projekt",
       "visibility": "hold"
     },
     {
-      "id": "djursland-matcher",
-      "name": "Djursland Matcher",
+      "id": "hold-5",
+      "name": "Holdt projekt",
       "visibility": "hold"
     },
     {
-      "id": "company-day",
-      "name": "Company Day",
+      "id": "hold-6",
+      "name": "Holdt projekt",
       "visibility": "hold"
     },
     {
-      "id": "golfstart-ebeltoft",
-      "name": "GolfStart Ebeltoft",
+      "id": "hold-7",
+      "name": "Holdt projekt",
       "visibility": "hold"
     },
     {
-      "id": "tange-so-golf",
+      "id": "hold-8",
       "name": "Holdt projekt",
       "visibility": "hold"
     }

@@ -2,7 +2,7 @@
   "site": {
     "name": "Nordic Operations",
     "tagline": "Det er tid til at tænke nyt.",
-    "description": "Professionelle hjemmesider, intelligente web-apps og digitale løsninger til virksomheder, golfklubber og foreninger.",
+    "description": "Nordic Operations udvikler selvstændige digitale produkter og operationelle arbejdsredskaber til virksomhedernes daglige drift – samt løsninger til golfklubber og foreninger.",
     "url": "https://johnfinmann-ctrl.github.io/Nordic-OP/",
     "language": "da",
     "themeColor": "#07111f",
@@ -53,6 +53,10 @@
           {
             "label": "Virksomheder & SMV",
             "href": "pages/virksomheder.html"
+          },
+          {
+            "label": "Logistik & Supply Chain",
+            "href": "pages/logistik.html"
           },
           {
             "label": "Hjemmesider",
@@ -114,26 +118,26 @@
     "cta": null
   },
   "footer": {
-    "description": "Vi udvikler apps, hjemmesider og AI-drevne løsninger, der optimerer den europæiske B2B- og foreningsdrift.",
+    "description": "Vi udvikler digitale arbejdsredskaber og løsninger, der gør den daglige drift enklere – med praktisk forretningsforståelse.",
     "columns": [
       {
         "title": "Produkter",
         "links": [
           {
-            "label": "SafetyScan",
-            "href": "pages/produkt.html?id=safetyscan"
+            "label": "Sikkerhedsregistrering",
+            "href": "pages/produkt.html?id=sikkerhedsregistrering"
           },
           {
-            "label": "FreshScan",
-            "href": "pages/produkt.html?id=freshscan"
+            "label": "Friskvare-overblik",
+            "href": "pages/produkt.html?id=friskvare-overblik"
           },
           {
-            "label": "CleanTask",
-            "href": "pages/produkt.html?id=cleantask"
+            "label": "Opgavestyring",
+            "href": "pages/produkt.html?id=opgavestyring"
           },
           {
-            "label": "ReolScan",
-            "href": "pages/produkt.html?id=reolscan"
+            "label": "Eftersyn og inspektion",
+            "href": "pages/produkt.html?id=eftersyn-inspektion"
           }
         ]
       },
@@ -341,8 +345,8 @@
     "featured": [
       "kystforeningen-djursland",
       "golfstart-begyndergolf",
-      "reolscan",
-      "safetyscan"
+      "eftersyn-inspektion",
+      "sikkerhedsregistrering"
     ]
   },
   "homeContact": {
@@ -522,9 +526,9 @@
         "title": "Apps",
         "description": "Installerbare web-apps (PWA) til hverdagens arbejdsgange: hurtigere registreringer og mindre papirarbejde.",
         "products": [
-          "safetyscan",
-          "freshscan",
-          "cleantask",
+          "sikkerhedsregistrering",
+          "friskvare-overblik",
+          "opgavestyring",
           "golf-apps"
         ],
         "projects": [
@@ -543,10 +547,10 @@
         "title": "AI",
         "description": "Beslutningsværktøjer og regelbaseret rådgivning, der gør et regnestykke enkelt. Hvad der er i drift, og hvad der er under udvikling, fremgår tydeligt.",
         "products": [
-          "quick-roi",
-          "business-case-engine",
-          "leadradar",
-          "smartpack-ai"
+          "hurtig-gevinstberegning",
+          "beslutningsgrundlag",
+          "markedsanalyse",
+          "pakkeplanlaegning"
         ],
         "projects": [],
         "href": "pages/ai-agent.html",
@@ -558,15 +562,15 @@
         "title": "Drift",
         "description": "Værktøjer til lager, sikkerhed og eftersyn: dokumentation uden papir og med bedre overblik.",
         "products": [
-          "corporate-screening",
-          "reolscan",
-          "layoutscan",
-          "inventoryscan"
+          "driftsscreening",
+          "eftersyn-inspektion",
+          "lagerlayout-analyse",
+          "lageroptaelling"
         ],
         "projects": [
-          "reolscan",
-          "safetyscan",
-          "retailpackpro"
+          "eftersyn-inspektion",
+          "sikkerhedsregistrering",
+          "hold-1"
         ],
         "href": "pages/drift-sikkerhed.html",
         "cta": "Se drift og sikkerhed"
@@ -744,7 +748,7 @@
     "virksomheder": {
       "eyebrow": "Virksomheder og SMV",
       "h1": "Færre fejl. Mere overblik.",
-      "lead": "Digitale arbejdsprocesser, der virker dér, hvor arbejdet udføres.",
+      "lead": "Digitale arbejdsredskaber til medarbejdere, lager, chauffører, administration og ledelse.",
       "caps": [
         {
           "t": "Lager og logistik",
@@ -772,32 +776,222 @@
         }
       ],
       "projects": [],
-      "note": "Vi viser ikke detaljer offentligt. Demonstration sker ved personlig kontakt.",
+      "note": "Skel: Eksisterende løsninger, prototyper og kompetencer er adskilt. Vi viser ikke detaljer offentligt.",
       "ctaLabel": "Book en demonstration",
-      "productsHeading": "Centrale eksempler",
+      "productsHeading": "Løsninger til hele organisationen",
       "productCards": [
         {
-          "name": "SafetyScan",
-          "message": "Sikkerhedsobservationer samlet ét sted, så arbejdsmiljøet kan følges op uden papirbunker og tabte sedler.",
-          "gain": "Gevinst: bedre overblik, hurtigere opfølgning og dokumentation, når den skal bruges.",
+          "name": "Medarbejdere",
+          "message": "Enkle redskaber på mobil og tablet, der er nemme at tage i brug.",
+          "gain": "Mulig gevinst: færre fejl og mindre dobbeltregistrering.",
+          "status": "Demonstration på forespørgsel",
           "cta": "Anmod om demonstration",
-          "href": "mailto:nordicoperationsdk@gmail.com?subject=SafetyScan%20-%20anmod%20om%20demonstration"
+          "href": "mailto:nordicoperationsdk@gmail.com?subject=Anmod%20om%20demonstration%20-%20Medarbejdere"
         },
         {
-          "name": "ReolScan",
-          "message": "Dokumenterede reoleftersyn til lager og logistik, uden papir og bilagsrod, så ansvar og status er tydeligt.",
-          "gain": "Gevinst: ensartede eftersyn, sporbarhed og mindre administration i hverdagen.",
+          "name": "Lagerpersonale",
+          "message": "Overblik over pladser, flow og opgaver direkte på lageret.",
+          "gain": "Mulig gevinst: mere orden og hurtigere arbejdsgange.",
+          "status": "Demonstration på forespørgsel",
           "cta": "Anmod om demonstration",
-          "href": "mailto:nordicoperationsdk@gmail.com?subject=ReolScan%20-%20anmod%20om%20demonstration"
+          "href": "mailto:nordicoperationsdk@gmail.com?subject=Anmod%20om%20demonstration%20-%20Lagerpersonale"
         },
         {
-          "name": "DriverTalk",
-          "message": "Kommunikation på tværs af sprog.",
-          "gain": "Styrk kommunikationen mellem chauffører, lager og administration.",
+          "name": "Chauffører",
+          "message": "Tydelig kommunikation på tværs af sprog mellem chauffør, lager og administration.",
+          "gain": "Mulig gevinst: færre misforståelser og mindre opfølgning.",
+          "status": "Demonstration på forespørgsel",
           "cta": "Anmod om demonstration",
-          "href": "mailto:nordicoperationsdk@gmail.com?subject=DriverTalk%20-%20anmod%20om%20demonstration"
+          "href": "mailto:nordicoperationsdk@gmail.com?subject=Anmod%20om%20demonstration%20-%20Chauffører"
+        },
+        {
+          "name": "Administration",
+          "message": "Digital dokumentation og administration uden papirbunker.",
+          "gain": "Mulig gevinst: mindre manuelt arbejde.",
+          "status": "Demonstration på forespørgsel",
+          "cta": "Anmod om demonstration",
+          "href": "mailto:nordicoperationsdk@gmail.com?subject=Anmod%20om%20demonstration%20-%20Administration"
+        },
+        {
+          "name": "Ledelse",
+          "message": "Nøgletal og beslutningsstøtte samlet i ét overblik.",
+          "gain": "Mulig gevinst: hurtigere og bedre beslutninger.",
+          "status": "Demonstration på forespørgsel",
+          "cta": "Anmod om demonstration",
+          "href": "mailto:nordicoperationsdk@gmail.com?subject=Anmod%20om%20demonstration%20-%20Ledelse"
         }
-      ]
+      ],
+      "areaLink": {
+        "label": "Se Logistik & Supply Chain",
+        "href": "pages/logistik.html"
+      }
+    },
+    "logistik": {
+      "eyebrow": "Logistik & Supply Chain",
+      "h1": "Fra udfordring til digital løsning.",
+      "lead": "Praktisk forretningsforståelse fra lager, transport og drift – omsat til digitale arbejdsredskaber.",
+      "ctaLabel": "Anmod om demonstration",
+      "caps": [],
+      "competences": {
+        "heading": "Tolv kompetenceområder",
+        "items": [
+          {
+            "icon": "logistics",
+            "title": "Lageroptimering",
+            "text": "Bedre udnyttelse af plads og arbejdsgange.",
+            "status": "prototype",
+            "statusLabel": "Prototype"
+          },
+          {
+            "icon": "dash",
+            "title": "Supply Chain",
+            "text": "Overblik over flow fra leverandør til kunde.",
+            "status": "competence",
+            "statusLabel": "Kompetence"
+          },
+          {
+            "icon": "tools",
+            "title": "Lagerstyring og vareflow",
+            "text": "Orden i beholdning, placeringer og bevægelser.",
+            "status": "competence",
+            "statusLabel": "Kompetence"
+          },
+          {
+            "icon": "dash",
+            "title": "KPI og ledelsesdashboards",
+            "text": "Nøgletal, der kan bruges til at handle på.",
+            "status": "prototype",
+            "statusLabel": "Prototype"
+          },
+          {
+            "icon": "automation",
+            "title": "Kapacitetsstyring",
+            "text": "Planlægning af plads, tid og ressourcer.",
+            "status": "competence",
+            "statusLabel": "Kompetence"
+          },
+          {
+            "icon": "logistics",
+            "title": "Transport og kommunikation",
+            "text": "Tydelig dialog mellem chauffør, lager og administration.",
+            "status": "competence",
+            "statusLabel": "Kompetence"
+          },
+          {
+            "icon": "safety",
+            "title": "Arbejdsmiljø og sikkerhed",
+            "text": "Observationer og opfølgning, der er til at overskue.",
+            "status": "prototype",
+            "statusLabel": "Prototype"
+          },
+          {
+            "icon": "doc",
+            "title": "Digital dokumentation",
+            "text": "Eftersyn og kontrol uden papir.",
+            "status": "prototype",
+            "statusLabel": "Prototype"
+          },
+          {
+            "icon": "ai",
+            "title": "AI-agenter og automatisering",
+            "text": "Regelbaseret AI-rådgiver og automatisering af gentagne opgaver.",
+            "status": "competence",
+            "statusLabel": "Kompetence"
+          },
+          {
+            "icon": "dash",
+            "title": "Markedsanalyse og salgsmuligheder",
+            "text": "Overblik over marked og muligheder.",
+            "status": "competence",
+            "statusLabel": "Kompetence"
+          },
+          {
+            "icon": "doc",
+            "title": "Digital administration",
+            "text": "Mindre manuelt arbejde i dagligdagen.",
+            "status": "competence",
+            "statusLabel": "Kompetence"
+          },
+          {
+            "icon": "dash",
+            "title": "Beslutningsstøtte",
+            "text": "Grundlag for bedre og hurtigere beslutninger.",
+            "status": "prototype",
+            "statusLabel": "Prototype"
+          }
+        ],
+        "legend": "Prototype = demonstrerbar, ikke dokumenteret hos kunder. Kompetence = vi kan udvikle det. Ingen af områderne er her angivet som implementeret hos kunder."
+      },
+      "demo": {
+        "heading": "Sådan kan overblikket se ud",
+        "note": "Anonymiseret illustration med demonstrationsdata. Ingen kundedata.",
+        "kpis": [
+          [
+            "Ordrelinjer pr. dag",
+            "1.240"
+          ],
+          [
+            "Leveringsservice",
+            "97,4 %"
+          ],
+          [
+            "Lagerudnyttelse",
+            "82 %"
+          ],
+          [
+            "Afvigelser i dag",
+            "12"
+          ]
+        ],
+        "flowTitle": "Vareflow pr. ugedag (demo)",
+        "flow": [
+          [
+            "Man",
+            62
+          ],
+          [
+            "Tir",
+            74
+          ],
+          [
+            "Ons",
+            81
+          ],
+          [
+            "Tor",
+            69
+          ],
+          [
+            "Fre",
+            90
+          ],
+          [
+            "Lør",
+            38
+          ],
+          [
+            "Søn",
+            20
+          ]
+        ],
+        "capTitle": "Kapacitet (demo)",
+        "cap": [
+          [
+            "Reolplads",
+            78
+          ],
+          [
+            "Dokke",
+            64
+          ],
+          [
+            "Bemanding",
+            91
+          ]
+        ]
+      },
+      "projects": [],
+      "note": "Ingen detaljerede produktbeskrivelser. Demonstration sker ved personlig kontakt."
     }
   },
   "salesSignature": {
@@ -812,40 +1006,47 @@
     ]
   },
   "competences": {
-    "eyebrow": "Hvad vi kan udvikle",
-    "heading": "Fra idé til løsning, der bliver brugt",
+    "eyebrow": "Fem kompetenceområder",
+    "heading": "Digitale løsninger til den daglige drift",
     "items": [
       {
         "icon": "web",
-        "title": "Hjemmesider",
-        "text": "Skarpe sider, der får besøgende til at handle."
+        "title": "Hjemmesider & apps",
+        "text": "Hjemmesider og apps, der skaber kontakt og nytte i hverdagen.",
+        "status": "existing",
+        "statusLabel": "Eksisterende"
       },
       {
-        "icon": "app",
-        "title": "Apps",
-        "text": "Løsninger til mobil og tablet, der bruges i hverdagen."
-      },
-      {
-        "icon": "ai",
-        "title": "AI",
-        "text": "Praktisk AI, der gør hverdagen enklere."
+        "icon": "tools",
+        "title": "Digitale arbejdsredskaber",
+        "text": "Enkle redskaber til medarbejdere, lagerpersonale og chauffører.",
+        "status": "prototype",
+        "statusLabel": "Prototyper"
       },
       {
         "icon": "logistics",
-        "title": "Logistik",
-        "text": "Overblik og orden i lager og transport."
+        "title": "Logistik & Supply Chain",
+        "text": "Overblik og flow fra lager til transport.",
+        "status": "prototype",
+        "statusLabel": "Prototyper",
+        "href": "pages/logistik.html"
       },
       {
-        "icon": "safety",
-        "title": "Sikkerhed",
-        "text": "Arbejdsmiljø og sikkerhed, der er til at følge."
+        "icon": "dash",
+        "title": "Dashboards & beslutningsstøtte",
+        "text": "Nøgletal og overblik, så ledelsen kan beslutte hurtigere.",
+        "status": "prototype",
+        "statusLabel": "Prototyper"
       },
       {
-        "icon": "automation",
-        "title": "Automatisering",
-        "text": "Mindre manuelt arbejde. Mere tid til kerneopgaven."
+        "icon": "ai",
+        "title": "AI & automatisering",
+        "text": "Regelbaseret AI-rådgiver og automatisering af gentagne opgaver.",
+        "status": "competence",
+        "statusLabel": "Kompetence"
       }
-    ]
+    ],
+    "legend": "Eksisterende løsninger = i brug. Prototyper = demonstrerbare, ikke dokumenteret hos kunder. Kompetence = vi kan udvikle det."
   },
   "homeShowroom": {
     "eyebrow": "Se det i praksis",

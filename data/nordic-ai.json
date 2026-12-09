@@ -34,7 +34,7 @@
     "Hvordan kan AI hjælpe vores virksomhed?",
     "Kan vi selv overtage løsningen?",
     "Kan I udvikle en medlemsløsning?",
-    "Hvad er Corporate Screening?"
+    "Hvad er Driftsscreening?"
   ],
   "mode": {
     "faqLabel": "FAQ-assistent",
@@ -70,14 +70,14 @@
     "contactHref": "pages/kontakt.html",
     "productLink": "Se {name}",
     "statusLabels": {
-      "live": "Demonstration på forespørgsel",
-      "pilot": "Pilotklar",
-      "development": "Under udvikling"
+      "live": "Eksisterende løsning",
+      "pilot": "Prototype",
+      "development": "Udviklingsmulighed"
     },
     "statusNotes": {
       "live": "Kan demonstreres ved personlig kontakt.",
-      "pilot": "Pilotklar: kan afprøves i et pilotforløb, men er endnu ikke en færdig standardløsning.",
-      "development": "Under udvikling: endnu ikke en færdig løsning."
+      "pilot": "Prototype: kan afprøves i et pilotforløb, men er endnu ikke en færdig standardløsning.",
+      "development": "Udviklingsmulighed: endnu ikke en færdig løsning."
     },
     "priceNotStated": "Pris er ikke offentliggjort. Kontakt os for et tilbud.",
     "statusSummary": "Vi har {total} løsninger i produktregisteret: {live} aktive, {pilot} pilotklare og {development} under udvikling.",
@@ -126,10 +126,10 @@
       ],
       "answer": "Ja, eftersyn og inspektioner er et kerneområde. Disse løsninger er relevante, hver med sin status:",
       "productIds": [
-        "reolscan",
-        "safetyscan",
-        "cleantask",
-        "corporate-screening"
+        "eftersyn-inspektion",
+        "sikkerhedsregistrering",
+        "opgavestyring",
+        "driftsscreening"
       ]
     },
     {
@@ -149,12 +149,12 @@
       ],
       "answer": "Ja, lager og logistik er der, Nordic Operations kommer fra. Disse løsninger er relevante. Bemærk statusen på hver, da ikke alle er færdige:",
       "productIds": [
-        "reolscan",
-        "layoutscan",
-        "inventoryscan",
-        "safetyscan",
-        "smartpack-ai",
-        "corporate-screening"
+        "eftersyn-inspektion",
+        "lagerlayout-analyse",
+        "lageroptaelling",
+        "sikkerhedsregistrering",
+        "pakkeplanlaegning",
+        "driftsscreening"
       ]
     },
     {
@@ -201,10 +201,10 @@
       ],
       "answer": "Under AI og beslutningsværktøjer finder du disse løsninger. Jeg kan ikke love konkrete besparelser; det afhænger af jeres situation og vurderes i dialog.",
       "productIds": [
-        "quick-roi",
-        "business-case-engine",
-        "leadradar",
-        "smartpack-ai"
+        "hurtig-gevinstberegning",
+        "beslutningsgrundlag",
+        "markedsanalyse",
+        "pakkeplanlaegning"
       ],
       "links": [
         {
@@ -303,7 +303,7 @@
       ],
       "answer": "Drift & Sikkerhed er en selvstændig vidensportal med guides, artikler og beregnere om drift, sikkerhed og arbejdsmiljø.",
       "productIds": [
-        "corporate-screening"
+        "driftsscreening"
       ],
       "links": [
         {
@@ -326,14 +326,14 @@
       ],
       "answer": "Scanløsningerne er mobilbaserede værktøjer til registrering og dokumentation i hverdagen. Se oversigten, og bemærk statusen på hver:",
       "productIds": [
-        "safetyscan",
-        "freshscan",
-        "cleantask",
-        "reolscan",
-        "layoutscan",
-        "inventoryscan",
-        "notescan",
-        "surveyscan"
+        "sikkerhedsregistrering",
+        "friskvare-overblik",
+        "opgavestyring",
+        "eftersyn-inspektion",
+        "lagerlayout-analyse",
+        "lageroptaelling",
+        "dokumentindsamling",
+        "spoergeskemaer"
       ],
       "links": [
         {

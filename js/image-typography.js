@@ -1,6 +1,6 @@
 /* ==========================================================================
    NORDIC OPERATIONS — image-typography.js (V5.5 demo)
-   TRICKS "Image Typography": ordet NORDIC i store, kraftige bogstaver med
+   Nordic "Image Typography": ordet NORDIC i store, kraftige bogstaver med
    autentiske projektbilleder inde i bogstaverne. Bogstaverne står stille;
    kun billederne bevæger sig diskret. Statisk visning kan altid vælges, og
    reduceret bevægelse giver statisk visning som standard.

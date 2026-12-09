@@ -1,4 +1,4 @@
-/* TRICKS Signature: mørkegrøn som eksklusiv kontrast + tynd guld. Kun i disse komponenter. */
+/* Nordic Signature: mørkegrøn som eksklusiv kontrast + tynd guld. Kun i disse komponenter. */
 .ns { position:relative; overflow:hidden; border-radius:26px; color:#fff; border:1px solid rgba(201,168,76,.35); }
 .ns-inner { position:relative; z-index:1; }
 .ns-eyebrow { margin:0 0 var(--space-3); color:#C9A768; font-size:var(--fs-xs); font-weight:700; letter-spacing:.22em; text-transform:uppercase; }

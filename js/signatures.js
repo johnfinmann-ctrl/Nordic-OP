@@ -1,5 +1,5 @@
 /* ==========================================================================
-   NORDIC OPERATIONS — signatures.js  (V5.2, TRICKS-designbibliotek)
+   NORDIC OPERATIONS — signatures.js  (V5.2, Nordic designbibliotek)
    Genanvendelige signaturkomponenter i HTML/CSS/SVG (ingen flade billeder):
    - Philosophy Signature   NordicSignatures.philosophy(mountId, cfg)
    - Future Ready Signature NordicSignatures.futureReady(mountId, cfg)

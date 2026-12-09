@@ -38,16 +38,16 @@
     {
       "id": "beregner-quick-roi",
       "type": "beregner",
-      "title": "Quick ROI-beregner",
+      "title": "Gevinstberegner",
       "summary": "Se den forventede gevinst ved en digitalisering på få minutter.",
-      "url": "/pages/produkt.html?id=quick-roi"
+      "url": "/pages/produkt.html?id=hurtig-gevinstberegning"
     },
     {
       "id": "beregner-business-case",
       "type": "beregner",
-      "title": "Business Case Engine",
+      "title": "Beslutningsgrundlag",
       "summary": "Simulér flere scenarier og se den fulde økonomiske model.",
-      "url": "/pages/produkt.html?id=business-case-engine"
+      "url": "/pages/produkt.html?id=beslutningsgrundlag"
     }
   ]
 }

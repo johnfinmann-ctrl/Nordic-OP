@@ -1,9 +1,9 @@
 {
   "products": [
     {
-      "id": "corporate-screening",
+      "id": "driftsscreening",
       "icon": "🔍",
-      "name": "Corporate Screening",
+      "name": "Driftsscreening",
       "category": "Drift & Sikkerhed",
       "tagline": "Uvildige eftersyn af drift, sikkerhed og arbejdsmiljø.",
       "pricing": {
@@ -12,8 +12,8 @@
         "priceFrom": null,
         "billingNote": ""
       },
-      "status": "live",
-      "statusLabel": "Demonstration på forespørgsel",
+      "status": "pilot",
+      "statusLabel": "Prototype",
       "featured": false,
       "problem": "Svært at se egne blinde vinkler i driften.",
       "consequence": "Problemer opdages først, når noget går galt.",
@@ -26,12 +26,12 @@
       "features": [],
       "audience": "Velegnet til: Produktions- og lagervirksomheder.",
       "screenshots": [],
-      "contactCta": "Hør nærmere om Corporate Screening"
+      "contactCta": "Anmod om demonstration"
     },
     {
-      "id": "safetyscan",
+      "id": "sikkerhedsregistrering",
       "icon": "🛡️",
-      "name": "SafetyScan",
+      "name": "Sikkerhedsregistrering",
       "category": "Scan-løsninger",
       "tagline": "Færre ulykker, mindre papirarbejde, bedre dokumentation ved audits.",
       "pricing": {
@@ -40,15 +40,15 @@
         "priceFrom": null,
         "billingNote": ""
       },
-      "status": "live",
-      "statusLabel": "Demonstration på forespørgsel",
+      "status": "pilot",
+      "statusLabel": "Prototype",
       "featured": true,
       "problem": "Sikkerhedsobservationer går tabt på papir.",
       "solution": "Enkel indberetning og overblik fra mobilen.",
       "features": [],
       "audience": "Velegnet til: Produktion, lager og logistik.",
       "screenshots": [],
-      "contactCta": "Book en demo af SafetyScan",
+      "contactCta": "Anmod om demonstration",
       "consequence": "Forsinket handling og manglende dokumentation.",
       "benefits": [
         "Færre ulykker",
@@ -57,9 +57,9 @@
       ]
     },
     {
-      "id": "freshscan",
+      "id": "friskvare-overblik",
       "icon": "🍏",
-      "name": "FreshScan",
+      "name": "Friskvare-overblik",
       "category": "Scan-løsninger",
       "tagline": "Mindre madspild og færre akutte bestillinger.",
       "pricing": {
@@ -68,15 +68,15 @@
         "priceFrom": null,
         "billingNote": ""
       },
-      "status": "live",
-      "statusLabel": "Demonstration på forespørgsel",
+      "status": "pilot",
+      "statusLabel": "Prototype",
       "featured": true,
       "problem": "Holdbarhed styres ofte på mavefornemmelse.",
       "solution": "Et enkelt beslutningsgrundlag for bestilling.",
       "features": [],
       "audience": "Velegnet til: Fødevarevirksomheder.",
       "screenshots": [],
-      "contactCta": "Book en demo af FreshScan",
+      "contactCta": "Anmod om demonstration",
       "consequence": "Madspild og tomme hylder.",
       "benefits": [
         "Mindre madspild",
@@ -85,9 +85,9 @@
       ]
     },
     {
-      "id": "layoutscan",
+      "id": "lagerlayout-analyse",
       "icon": "📐",
-      "name": "LayoutScan",
+      "name": "Lagerlayout-analyse",
       "category": "Scan-løsninger",
       "tagline": "Se konsekvensen af en layoutændring, før I flytter en eneste reol.",
       "pricing": {
@@ -96,15 +96,15 @@
         "priceFrom": null,
         "billingNote": ""
       },
-      "status": "development",
-      "statusLabel": "Under udvikling",
+      "status": "pilot",
+      "statusLabel": "Prototype",
       "featured": false,
       "problem": "Lagerlayout følger sjældent virkeligheden.",
       "solution": "Overblik over layout før ændringer.",
       "features": [],
       "audience": "Velegnet til: Lager- og produktionsvirksomheder.",
       "screenshots": [],
-      "contactCta": "Hør nærmere om LayoutScan",
+      "contactCta": "Anmod om demonstration",
       "consequence": "Spildplads og ineffektive arbejdsgange.",
       "benefits": [
         "Bedre pladsudnyttelse",
@@ -113,9 +113,9 @@
       ]
     },
     {
-      "id": "reolscan",
+      "id": "eftersyn-inspektion",
       "icon": "📦",
-      "name": "ReolScan",
+      "name": "Eftersyn og inspektion",
       "category": "Scan-løsninger",
       "tagline": "Dokumenterede reoleftersyn — uden papir og uden bilagsrod.",
       "pricing": {
@@ -125,14 +125,14 @@
         "billingNote": ""
       },
       "status": "pilot",
-      "statusLabel": "Pilotklar",
+      "statusLabel": "Prototype",
       "featured": false,
       "problem": "Reoleftersyn på papir er svære at følge op på.",
       "solution": "Dokumenterede eftersyn uden papir.",
       "features": [],
       "audience": "Velegnet til: Lager og logistik.",
       "screenshots": [],
-      "contactCta": "Book en pilottest af ReolScan",
+      "contactCta": "Anmod om demonstration",
       "consequence": "Svært at placere ansvar efter skader.",
       "benefits": [
         "Ingen papirrod",
@@ -141,9 +141,9 @@
       ]
     },
     {
-      "id": "inventoryscan",
+      "id": "lageroptaelling",
       "icon": "📊",
-      "name": "InventoryScan",
+      "name": "Lageroptælling",
       "category": "Scan-løsninger",
       "tagline": "Vid hvad der faktisk er på lager — ikke hvad systemet tror.",
       "pricing": {
@@ -153,14 +153,14 @@
         "billingNote": ""
       },
       "status": "development",
-      "statusLabel": "Under udvikling",
+      "statusLabel": "Udviklingsmulighed",
       "featured": false,
       "problem": "Optællinger giver et forsinket billede af lageret.",
       "solution": "Løbende overblik over beholdningen.",
       "features": [],
       "audience": "Velegnet til: Virksomheder med fysisk varelager.",
       "screenshots": [],
-      "contactCta": "Hør nærmere om InventoryScan",
+      "contactCta": "Hør nærmere",
       "consequence": "Overraskelser ved næste optælling.",
       "benefits": [
         "Færre fejl i beholdningen",
@@ -169,9 +169,9 @@
       ]
     },
     {
-      "id": "cleantask",
+      "id": "opgavestyring",
       "icon": "📋",
-      "name": "CleanTask",
+      "name": "Opgavestyring",
       "category": "Scan-løsninger",
       "tagline": "Dokumenteret rengøring, uden ekstra administration.",
       "pricing": {
@@ -180,15 +180,15 @@
         "priceFrom": null,
         "billingNote": ""
       },
-      "status": "live",
-      "statusLabel": "Demonstration på forespørgsel",
+      "status": "pilot",
+      "statusLabel": "Prototype",
       "featured": false,
       "problem": "Rengøring og vedligehold dokumenteres sjældent.",
       "solution": "Enkel opgavestyring med dokumentation.",
       "features": [],
       "audience": "Velegnet til: Facility management og produktion.",
       "screenshots": [],
-      "contactCta": "Book en demo af CleanTask",
+      "contactCta": "Anmod om demonstration",
       "consequence": "Svært at vise, at standarder overholdes.",
       "benefits": [
         "Dokumenteret kvalitet",
@@ -197,9 +197,9 @@
       ]
     },
     {
-      "id": "notescan",
+      "id": "dokumentindsamling",
       "icon": "📝",
-      "name": "NoteScan",
+      "name": "Dokumentindsamling",
       "category": "Scan-løsninger",
       "tagline": "Aldrig mere en vigtig seddel, der forsvinder i en lomme.",
       "pricing": {
@@ -209,14 +209,14 @@
         "billingNote": ""
       },
       "status": "development",
-      "statusLabel": "Under udvikling",
+      "statusLabel": "Udviklingsmulighed",
       "featured": false,
       "problem": "Noter og bilag forsvinder i hverdagen.",
       "solution": "Dokumenter samlet og lette at finde.",
       "features": [],
       "audience": "Velegnet til: Virksomheder med meget papir.",
       "screenshots": [],
-      "contactCta": "Hør nærmere om NoteScan",
+      "contactCta": "Hør nærmere",
       "consequence": "Tabt information i driften.",
       "benefits": [
         "Intet papir forsvinder",
@@ -225,9 +225,9 @@
       ]
     },
     {
-      "id": "surveyscan",
+      "id": "spoergeskemaer",
       "icon": "📝",
-      "name": "SurveyScan",
+      "name": "Spørgeskemaer",
       "category": "Scan-løsninger",
       "tagline": "Vid, hvad kunder og medlemmer faktisk mener — ikke kun hvad I tror.",
       "pricing": {
@@ -237,14 +237,14 @@
         "billingNote": ""
       },
       "status": "development",
-      "statusLabel": "Under udvikling",
+      "statusLabel": "Udviklingsmulighed",
       "featured": false,
       "problem": "Tilbagemeldinger kommer i tunge værktøjer.",
       "solution": "Enkle spørgeskemaer og klare svar.",
       "features": [],
       "audience": "Velegnet til: Virksomheder og organisationer.",
       "screenshots": [],
-      "contactCta": "Hør nærmere om SurveyScan",
+      "contactCta": "Hør nærmere",
       "consequence": "Beslutninger på fornemmelser.",
       "benefits": [
         "Løbende indsigt",
@@ -253,9 +253,9 @@
       ]
     },
     {
-      "id": "quick-roi",
+      "id": "hurtig-gevinstberegning",
       "icon": "📈",
-      "name": "Quick ROI",
+      "name": "Hurtig gevinstberegning",
       "category": "AI & Beslutningsværktøjer",
       "tagline": "Se den forventede gevinst på få minutter.",
       "pricing": {
@@ -264,15 +264,15 @@
         "priceFrom": null,
         "billingNote": ""
       },
-      "status": "live",
-      "statusLabel": "Demonstration på forespørgsel",
+      "status": "pilot",
+      "statusLabel": "Prototype",
       "featured": true,
       "problem": "Gevinsten ved digitalisering er svær at sætte tal på.",
       "solution": "Hurtigt overslag som beslutningsgrundlag.",
       "features": [],
       "audience": "Velegnet til: Ledere og indkøbere.",
       "screenshots": [],
-      "contactCta": "Prøv Quick ROI",
+      "contactCta": "Anmod om demonstration",
       "consequence": "Gode idéer bliver aldrig til noget.",
       "benefits": [
         "Klart tal på minutter",
@@ -281,9 +281,9 @@
       ]
     },
     {
-      "id": "business-case-engine",
+      "id": "beslutningsgrundlag",
       "icon": "⚙️",
-      "name": "Business Case Engine",
+      "name": "Beslutningsgrundlag",
       "category": "AI & Beslutningsværktøjer",
       "tagline": "Et solidt regnestykke bag den store beslutning.",
       "pricing": {
@@ -292,15 +292,15 @@
         "priceFrom": null,
         "billingNote": ""
       },
-      "status": "live",
-      "statusLabel": "Demonstration på forespørgsel",
+      "status": "pilot",
+      "statusLabel": "Prototype",
       "featured": true,
       "problem": "Større beslutninger kræver mere end et overslag.",
       "solution": "Scenarier som solidt beslutningsgrundlag.",
       "features": [],
       "audience": "Velegnet til: Direktioner og bestyrelser.",
       "screenshots": [],
-      "contactCta": "Book en gennemgang af Business Case Engine",
+      "contactCta": "Anmod om demonstration",
       "consequence": "Beslutninger på svagt grundlag.",
       "benefits": [
         "Flere scenarier på én gang",
@@ -309,9 +309,9 @@
       ]
     },
     {
-      "id": "leadradar",
+      "id": "markedsanalyse",
       "icon": "🎯",
-      "name": "LeadRadar",
+      "name": "Markedsanalyse",
       "category": "AI & Beslutningsværktøjer",
       "tagline": "Ingen kundeemner, der falder mellem to stole.",
       "pricing": {
@@ -321,14 +321,14 @@
         "billingNote": ""
       },
       "status": "development",
-      "statusLabel": "Under udvikling",
+      "statusLabel": "Udviklingsmulighed",
       "featured": false,
       "problem": "Salgsopfølgning glipper i hverdagen.",
       "solution": "Samlet overblik over kundeemner.",
       "features": [],
       "audience": "Velegnet til: Mindre salgsteams.",
       "screenshots": [],
-      "contactCta": "Hør nærmere om LeadRadar",
+      "contactCta": "Hør nærmere",
       "consequence": "Tabt omsætning.",
       "benefits": [
         "Ingen glemte kundeemner",
@@ -337,9 +337,9 @@
       ]
     },
     {
-      "id": "smartpack-ai",
+      "id": "pakkeplanlaegning",
       "icon": "📦",
-      "name": "SmartPack AI",
+      "name": "Pakkeplanlægning",
       "category": "AI & Beslutningsværktøjer",
       "tagline": "Mindre spildplads, lavere fragtregning.",
       "pricing": {
@@ -349,14 +349,14 @@
         "billingNote": ""
       },
       "status": "development",
-      "statusLabel": "Under udvikling",
+      "statusLabel": "Udviklingsmulighed",
       "featured": false,
       "problem": "Pakkeplanlægning giver spildplads.",
       "solution": "Forslag til effektiv pakning.",
       "features": [],
       "audience": "Velegnet til: Logistik og e-handel.",
       "screenshots": [],
-      "contactCta": "Hør nærmere om SmartPack AI",
+      "contactCta": "Hør nærmere",
       "consequence": "Unødige fragtomkostninger.",
       "benefits": [
         "Mindre spildplads",
@@ -377,7 +377,7 @@
         "billingNote": ""
       },
       "status": "live",
-      "statusLabel": "Demonstration på forespørgsel",
+      "statusLabel": "Eksisterende løsning",
       "featured": false,
       "problem": "Medlemskommunikation er spredt.",
       "solution": "Samlet løsning til den enkelte forening.",
@@ -389,7 +389,7 @@
       ],
       "audience": "Velegnet til: Lokale politiske foreninger.",
       "screenshots": [],
-      "contactCta": "Hør nærmere om Politik App",
+      "contactCta": "Anmod om demonstration",
       "consequence": "Spildt tid op til valg.",
       "benefits": [
         "Samlet kommunikation",
@@ -410,7 +410,7 @@
         "billingNote": ""
       },
       "status": "live",
-      "statusLabel": "Demonstration på forespørgsel",
+      "statusLabel": "Eksisterende løsning",
       "featured": false,
       "problem": "Golfklubber mangler en samlet digital indgang.",
       "solution": "Samlet medlemsoplevelse tilpasset klubben.",
@@ -422,7 +422,7 @@
       ],
       "audience": "Velegnet til: Golfklubber.",
       "screenshots": [],
-      "contactCta": "Hør nærmere om Golf Apps",
+      "contactCta": "Anmod om demonstration",
       "consequence": "Et rodet førstemøde med klubben.",
       "benefits": [
         "Bedre onboarding",
@@ -443,7 +443,7 @@
         "billingNote": ""
       },
       "status": "live",
-      "statusLabel": "Demonstration på forespørgsel",
+      "statusLabel": "Eksisterende løsning",
       "featured": false,
       "problem": "Medlemsadministration æder frivillig tid.",
       "solution": "Samlet løsning til forening og bestyrelse.",
@@ -455,7 +455,7 @@
       ],
       "audience": "Velegnet til: Idræts- og interesseforeninger.",
       "screenshots": [],
-      "contactCta": "Hør nærmere om Foreningsløsninger",
+      "contactCta": "Anmod om demonstration",
       "consequence": "Frivillige bruger tiden på administration.",
       "benefits": [
         "Mindre administration",

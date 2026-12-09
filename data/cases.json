@@ -25,20 +25,20 @@
       "description": "Et eksempel på en digital platform med baneguide og medlemsfunktioner til en golfklub."
     },
     {
-      "id": "safetyscan-suite",
-      "name": "SafetyScan Suite",
+      "id": "sikkerhed-flere-lokationer",
+      "name": "Sikkerhed på flere lokationer",
       "status": "upcoming",
       "statusLabel": "Idé",
       "summary": "Idé under overvejelse.",
-      "description": "Idé: SafetyScan til flere lokationer. Ikke en færdig løsning."
+      "description": "Idé: Sikkerhedsregistrering til flere lokationer. Ikke en færdig løsning."
     },
     {
-      "id": "freshscan-core",
-      "name": "FreshScan Core",
+      "id": "friskvare-videreudvikling",
+      "name": "Friskvare – videreudvikling",
       "status": "upcoming",
       "statusLabel": "Idé",
       "summary": "Idé under overvejelse.",
-      "description": "Idé: videreudvikling af FreshScan. Ikke en færdig løsning."
+      "description": "Idé: videreudvikling af Friskvare-overblik. Ikke en færdig løsning."
     }
   ]
 }
