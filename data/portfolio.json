@@ -179,8 +179,8 @@
       "screenshots": {}
     },
     {
-      "id": "morten-paulsen-tange-so-golf",
-      "name": "Morten Paulsen – Tange Sø Golf",
+      "id": "morten-paulsen",
+      "name": "Morten Paulsen – PGA-professionel",
       "headline": "Undervisning, træningspakker og booking samlet",
       "category": "Golf · undervisning og booking",
       "tone": "petrol",
@@ -329,7 +329,7 @@
     },
     {
       "id": "tange-so-golf",
-      "name": "Tange Sø Golf",
+      "name": "Holdt projekt",
       "visibility": "hold"
     }
   ]

@@ -1,0 +1,35 @@
+/* Competence Showroom (V7.2) */
+.nc-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:var(--space-2); }
+.nc-tile { position:relative; display:flex; flex-direction:column; gap:.45rem; padding:1.3rem 1.3rem 1.4rem; border-radius:20px; background:radial-gradient(circle at 100% 100%,rgba(201,167,104,.16),transparent 55%),linear-gradient(160deg,#0c2038 0%,#112E27 100%); border:1px solid rgba(201,167,104,.28); color:#e7efe9; overflow:hidden; transition:transform .25s ease,border-color .25s ease; }
+.nc-tile:hover { transform:translateY(-3px); border-color:rgba(213,180,117,.65); }
+.nc-ico { display:grid; place-items:center; width:64px; height:64px; border-radius:16px; background:rgba(201,167,104,.1); border:1px solid rgba(201,167,104,.35); color:#D5B475; margin-bottom:.35rem; }
+.nc-ico svg { width:40px; height:40px; }
+.nc-photo { display:block; margin:-1.3rem -1.3rem .5rem; aspect-ratio:16/10; overflow:hidden; }
+.nc-photo img { width:100%; height:100%; object-fit:cover; display:block; }
+.nc-tile h3 { margin:0; font-size:1.15rem; color:#fff; }
+.nc-tile p { margin:0; font-size:var(--fs-sm); color:#c9d6cf; }
+.section-warm .nc-tile p { color:#c9d6cf; }
+@media (max-width:860px) { .nc-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:520px) { .nc-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:.6rem; } .nc-tile { padding:.9rem .9rem 1rem; gap:.3rem; border-radius:16px; } .nc-ico { width:46px; height:46px; border-radius:12px; margin:0 0 .15rem; } .nc-ico svg { width:30px; height:30px; } .nc-tile h3 { font-size:1rem; } .nc-tile p { font-size:.8rem; line-height:1.35; } .ha-ico { display:none; } }
+@media (prefers-reduced-motion:reduce) { .nc-tile { transition:none; } .nc-tile:hover { transform:none; } }
+
+.ha-ico { display:grid; place-items:center; aspect-ratio:16/8; background:linear-gradient(160deg,#0c2038,#112E27); color:#D5B475; }
+.ha-ico svg { width:68px; height:64px; }
+@media (max-width:520px) {
+  #home-showroom .np-eyebrow, #home-showroom .np-showcase > div > p, #home-showroom .np-showcase .btn-primary, #home-showroom .np-md-note { display:none; }
+  #home-showroom .np-showcase h2 { margin-bottom:.4rem; }
+  #malgrupper .ha-card { min-height:0; } #malgrupper .ha-body p { margin:.2rem 0 .4rem; font-size:.85rem; } #malgrupper .ha-body h3 { font-size:1rem; }
+  #malgrupper .ha-img { flex-basis:30%; }
+}
+@media (max-width:520px) {
+  .nc-tile { display:grid; grid-template-columns:auto 1fr; align-items:center; column-gap:.55rem; row-gap:.35rem; padding:.75rem .8rem .85rem; }
+  .nc-ico { width:38px; height:38px; margin:0; } .nc-ico svg { width:24px; height:24px; }
+  .nc-tile p { grid-column:1 / -1; }
+  #kompetencer, #showroom { padding-top:var(--space-2) !important; padding-bottom:var(--space-2) !important; }
+  #malgrupper.hv-sec { padding-top:var(--space-3); padding-bottom:var(--space-3); }
+  #malgrupper .ha-go { font-size:.85rem; }
+}
+@media (max-width:520px) {
+  #malgrupper .ha-ico { display:none; }
+  .nc-tile h3 { font-size:.92rem; min-width:0; overflow-wrap:anywhere; hyphens:auto; }
+}

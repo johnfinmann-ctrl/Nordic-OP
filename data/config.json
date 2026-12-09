@@ -458,21 +458,6 @@
           "label": "Bliv inspireret",
           "href": "pages/projekter.html"
         }
-      },
-      {
-        "type": "devices",
-        "alt": "Computer, tablet og mobil viser samme løsning: Kystforeningen Djursland",
-        "devices": {
-          "pc": "assets/img/showcase/kystforeningen-pc.webp",
-          "ipad": "assets/img/showcase/kystforeningen-ipad.webp",
-          "mobile": "assets/img/showcase/kystforeningen-mobil.webp"
-        },
-        "heading": "Én løsning. Alle skærme.",
-        "sub": "Samme løsning på computer, tablet og mobil.",
-        "cta": {
-          "label": "Bliv inspireret",
-          "href": "pages/foreninger.html"
-        }
       }
     ]
   },
@@ -526,7 +511,7 @@
           "kystforeningen-djursland",
           "ebeltoft-marineforening",
           "peter-kroyer",
-          "morten-paulsen-tange-so-golf"
+          "morten-paulsen"
         ],
         "href": "pages/hjemmeside.html",
         "cta": "Se hjemmesider"
@@ -648,7 +633,8 @@
         "title": "Golfklubber og golfprofessionelle",
         "text": "Trænerhjemmesider, nye medlemmer og klubkommunikation.",
         "href": "pages/golf.html",
-        "cta": "Bliv inspireret"
+        "cta": "Bliv inspireret",
+        "icon": "web"
       },
       {
         "id": "foreninger",
@@ -664,7 +650,8 @@
         "title": "Virksomheder og SMV",
         "text": "Mindre papirarbejde og bedre overblik i hverdagen.",
         "href": "pages/virksomheder.html",
-        "cta": "Bliv inspireret"
+        "cta": "Bliv inspireret",
+        "icon": "logistics"
       }
     ]
   },
@@ -702,7 +689,7 @@
       ],
       "projects": [
         "peter-kroyer",
-        "morten-paulsen-tange-so-golf",
+        "morten-paulsen",
         "golfstart-begyndergolf",
         "lyg-erhvervsklub"
       ],
@@ -823,5 +810,50 @@
       "Fleksibilitet",
       "Ejerskab"
     ]
+  },
+  "competences": {
+    "eyebrow": "Hvad vi kan udvikle",
+    "heading": "Fra idé til løsning, der bliver brugt",
+    "items": [
+      {
+        "icon": "web",
+        "title": "Hjemmesider",
+        "text": "Skarpe sider, der får besøgende til at handle."
+      },
+      {
+        "icon": "app",
+        "title": "Apps",
+        "text": "Løsninger til mobil og tablet, der bruges i hverdagen."
+      },
+      {
+        "icon": "ai",
+        "title": "AI",
+        "text": "Praktisk AI, der gør hverdagen enklere."
+      },
+      {
+        "icon": "logistics",
+        "title": "Logistik",
+        "text": "Overblik og orden i lager og transport."
+      },
+      {
+        "icon": "safety",
+        "title": "Sikkerhed",
+        "text": "Arbejdsmiljø og sikkerhed, der er til at følge."
+      },
+      {
+        "icon": "automation",
+        "title": "Automatisering",
+        "text": "Mindre manuelt arbejde. Mere tid til kerneopgaven."
+      }
+    ]
+  },
+  "homeShowroom": {
+    "eyebrow": "Se det i praksis",
+    "heading": "Én løsning. Alle skærme.",
+    "text": "Et autentisk eksempel fra en forening: computer, tablet og mobil.",
+    "cta": {
+      "label": "Se mulighederne for din forening",
+      "href": "pages/foreninger.html"
+    }
   }
 }
