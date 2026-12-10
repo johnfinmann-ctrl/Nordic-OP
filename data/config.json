@@ -1056,5 +1056,30 @@
       "label": "Se mulighederne for din forening",
       "href": "pages/foreninger.html"
     }
+  },
+  "nordicHero": {
+    "word": "NORDIC",
+    "sub": "Operations",
+    "h1": "Nordic Operations",
+    "alt": "NORDIC med skiftende branchebilleder i bogstaverne",
+    "line": "Vi forstår din forretning. Vi udvikler din løsning.",
+    "cta": {
+      "label": "Se mulighederne",
+      "href": "index.html#kompetencer"
+    },
+    "images": [
+      {
+        "src": "assets/img/hero/erhverv-logistik.webp",
+        "alt": "Virksomheder og logistik"
+      },
+      {
+        "src": "assets/img/hero/golfklub.webp",
+        "alt": "Golfklubber"
+      },
+      {
+        "src": "assets/img/hero/forening.webp",
+        "alt": "Foreninger"
+      }
+    ]
   }
 }

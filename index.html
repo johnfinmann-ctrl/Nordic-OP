@@ -23,7 +23,7 @@
   <link rel="stylesheet" href="css/responsive.css">
   <link rel="stylesheet" href="css/design-library.css">
   <link rel="stylesheet" href="css/portfolio.css">
-  <link rel="stylesheet" href="css/ken-burns-hero.css">
+  <link rel="stylesheet" href="css/nordic-hero.css">
   <link rel="stylesheet" href="css/signatures.css">
   <link rel="stylesheet" href="css/image-typography.css">
   <link rel="stylesheet" href="css/home-v6.css">
@@ -39,7 +39,7 @@
   <main>
     <section style="padding-top:var(--space-4);padding-bottom:var(--space-3);">
       <div class="container">
-        <div id="kb-hero"></div>
+        <div id="nordic-hero"></div>
         <noscript>
           <h1>Digitale løsninger, der gør hverdagen enklere.</h1>
           <p>Nordic Operations udvikler hjemmesider, apps og digitale værktøjer til virksomheder og foreninger.</p>
@@ -92,7 +92,7 @@
   <script src="js/design-library.js"></script>
   <script src="js/portfolio.js"></script>
   <script src="js/image-typography.js"></script>
-  <script src="js/ken-burns-hero.js"></script>
+  <script src="js/nordic-hero.js"></script>
   <script src="js/signatures.js"></script>
   <script src="js/sales-signature.js"></script>
   <script src="js/competences.js"></script>
@@ -104,8 +104,8 @@
       var root = NordicPlatform.ROOT;
 
       // ---- Cinematic Hero (modul 3) ----
-      if (config.kenBurnsHero) {
-        NordicKenBurnsHero.render('kb-hero', config.kenBurnsHero, root);
+      if (config.nordicHero) {
+        NordicHero.render('nordic-hero', config.nordicHero, root);
       }
 
 

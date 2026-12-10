@@ -10,7 +10,7 @@
    ========================================================================== */
 
 const CACHE_PREFIX = 'nordic-ops-';
-const CACHE_VERSION = CACHE_PREFIX + 'v7-3-capability-sales';
+const CACHE_VERSION = CACHE_PREFIX + 'v7-4-visual-identity';
 
 const SHELL_FILES = [
   'js/sales-signature.js', 'js/competences.js', 'js/logistics-demo.js', 'css/competences.css', 'css/sales-signature.css', 'js/image-typography.js', 'css/image-typography.css', 'css/home-v6.css', 'js/solution-circle.js', 'css/solution-circle.css',
@@ -24,10 +24,13 @@ const SHELL_FILES = [
   './css/premium-focus.css',
   './js/premium-focus.js',
   './js/portfolio.js',
-  './js/ken-burns-hero.js',
+  './js/nordic-hero.js',
   './js/signatures.js',
   './css/signatures.css',
-  './css/ken-burns-hero.css',
+  './css/nordic-hero.css',
+  './assets/img/hero/erhverv-logistik.webp',
+  './assets/img/hero/golfklub.webp',
+  './assets/img/hero/forening.webp',
   './data/portfolio.json',
   './assets/img/showcase/kystforeningen-pc.webp',
   './assets/img/showcase/kystforeningen-ipad.webp',
